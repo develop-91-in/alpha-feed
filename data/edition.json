@@ -1,43 +1,63 @@
 {
-  "generatedAt": "2026-11-29T17:29:28.493Z",
+  "generatedAt": "2026-11-29T23:48:36.144Z",
   "articles": [
     {
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "desc": "Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 16:04:53 +0000",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "desc": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "desc": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 19:34:45 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "desc": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 15:30:13 +0000",
+      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "desc": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 19:30:23 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-      "desc": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 15:13:09 +0000",
+      "title": "Saudi-led coalition urges Houthis to return to negotiations",
+      "desc": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 19:14:13 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "France slips into recession: What next for ailing economy as elections loom",
-      "desc": "France&#039;s national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 14:40:04 +0000",
+      "title": "Myanmar air raids kill at least 70 civilians, including children",
+      "desc": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 17:32:53 +0000",
       "image": "",
       "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "desc": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "pubDate": "2026-11-29T12:17:00-05:00",
+      "image": "",
+      "source": "The Verge",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
@@ -62,64 +82,84 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "desc": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 13:40:35 +0000",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "desc": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "pubDate": "2026-11-29T16:43:48-05:00",
       "image": "",
-      "source": "Al Jazeera",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "desc": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "desc": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 20:59:29 GMT",
+      "image": "",
+      "source": "BBC News",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
-      "desc": "SBI Research revised its earlier projection of a 25 bps rate hike to 50 bps ahead of the Monetary Policy Committee (MPC) meeting scheduled for December 2-4, 2026.",
-      "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms",
-      "pubDate": "Sun, 29 Nov 2026 19:07:25 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "desc": "Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 16:04:53 +0000",
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "desc": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 19:34:45 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
     },
     {
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "desc": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 15:30:13 +0000",
+      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "desc": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 19:30:23 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
     },
     {
-      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-      "desc": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 15:13:09 +0000",
+      "title": "Saudi-led coalition urges Houthis to return to negotiations",
+      "desc": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 19:14:13 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
     },
     {
-      "title": "France slips into recession: What next for ailing economy as elections loom",
-      "desc": "France&#039;s national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 14:40:04 +0000",
+      "title": "Myanmar air raids kill at least 70 civilians, including children",
+      "desc": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+      "pubDate": "Sun, 29 Nov 2026 17:32:53 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
+    },
+    {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "desc": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "pubDate": "2026-11-29T12:17:00-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
     },
     {
       "title": "Why solo dining is a rising self-care trend",
@@ -152,16 +192,6 @@
       "sectionLabel": "Indian Economy"
     },
     {
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "desc": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 13:40:35 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
       "desc": "SBI Research revised its earlier projection of a 25 bps rate hike to 50 bps ahead of the Monetary Policy Committee (MPC) meeting scheduled for December 2-4, 2026.",
       "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms",
@@ -172,36 +202,6 @@
       "sectionLabel": "Indian Economy"
     },
     {
-      "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-      "desc": "Thousands of Sudanese have gone missing in a war that has divided the country.",
-      "link": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 13:14:03 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "desc": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's [&#8230;]",
-      "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "pubDate": "2026-11-29T08:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Flames rise from burning ship near Strait of Hormuz",
-      "desc": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 12:55:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Black Friday online shopping rises to $13.1 billion in the US",
       "desc": "The figures edged past Adobe's initial forecast of spending of around $12.9 billion on the key shopping day, as retailers dished out discounts on apparel and appliances in an effort to woo Americans weighed down by inflation and high gas prices.",
       "link": "https://economictimes.indiatimes.com/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us/articleshow/136267417.cms",
@@ -210,16 +210,6 @@
       "source": "Economic Times Industry",
       "section": "business",
       "sectionLabel": "Business"
-    },
-    {
-      "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-      "desc": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 12:05:31 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Why the proposed India-West Asia-Europe trade route remains difficult to realise",
@@ -332,16 +322,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
-      "desc": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 29 Nov 2026 07:16:34 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
       "title": "How to cut the cost of Christmas, from dinners to days out",
       "desc": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
       "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&amp;at_campaign=rss",
@@ -440,30 +420,10 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 23:14:55 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "desc": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 18:01:05 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     }
   ],
   "market": {
-    "generatedAt": "2026-11-29T17:29:28.493Z",
+    "generatedAt": "2026-11-29T23:48:36.143Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -472,7 +432,7 @@
         "price": 25607.2,
         "change": -277.3,
         "changePct": -1.07,
-        "timestamp": "2026-11-29T17:29:28.131Z",
+        "timestamp": "2026-11-29T23:48:35.896Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -480,7 +440,7 @@
         "price": 83339.26,
         "change": -989.34,
         "changePct": -1.17,
-        "timestamp": "2026-11-29T17:29:28.202Z",
+        "timestamp": "2026-11-29T23:48:35.952Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -488,7 +448,7 @@
         "price": 63040.9,
         "change": -494.4,
         "changePct": -0.78,
-        "timestamp": "2026-11-29T17:29:28.255Z",
+        "timestamp": "2026-11-29T23:48:35.990Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -496,33 +456,33 @@
         "price": 92.98,
         "change": 0.55,
         "changePct": 0.59,
-        "timestamp": "2026-11-29T17:29:28.338Z",
+        "timestamp": "2026-11-29T23:48:36.035Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 109665,
-        "change": 3106,
-        "changePct": 2.92,
-        "timestamp": "2026-11-29T17:29:28.395Z",
+        "price": 111265,
+        "change": 1599,
+        "changePct": 1.46,
+        "timestamp": "2026-11-29T23:48:36.072Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 130642,
-        "change": 9458,
-        "changePct": 7.8,
-        "timestamp": "2026-11-29T17:29:28.445Z",
+        "price": 132609,
+        "change": 1967,
+        "changePct": 1.51,
+        "timestamp": "2026-11-29T23:48:36.108Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7725,
-        "change": -56,
-        "changePct": -0.72,
-        "timestamp": "2026-11-29T17:29:28.493Z",
+        "price": 7742,
+        "change": 18,
+        "changePct": 0.23,
+        "timestamp": "2026-11-29T23:48:36.143Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
