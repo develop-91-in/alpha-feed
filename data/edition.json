@@ -1,85 +1,485 @@
 {
-  "generatedAt": "2026-11-29T23:48:36.144Z",
+  "generatedAt": "2026-11-30T07:02:42.815Z",
   "articles": [
     {
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "desc": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT",
+      "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
+      "desc": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
+      "pubDate": "Mon, 30 Nov 2026 12:06:10 +0530",
       "image": "",
-      "source": "BBC World",
+      "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "desc": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 19:34:45 +0000",
+      "title": "India’s richest state said to file $1 billion utility IPO soon",
+      "desc": "Maharashtra State Electricity Distribution Co. (MSEDCL) is likely to file its draft papers for an IPO as early as this week, which could raise up to $1 billion. The proposed offer is expected to be entirely an offer for sale, with its state-owned parent MSEB Holding likely to offload a 10% stake.",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:55:07 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
+      "desc": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:32:25 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Smallcap mutual funds score big with old-economy stock bets",
+      "desc": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:30:01 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Warm hub expecting more users after energy bill rise",
+      "desc": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 05:57:57 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+      "desc": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+      "pubDate": "Mon, 30 Nov 2026 05:41:56 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-      "desc": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 19:30:23 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Saudi-led coalition urges Houthis to return to negotiations",
-      "desc": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 19:14:13 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Myanmar air raids kill at least 70 civilians, including children",
-      "desc": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 17:32:53 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "desc": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
-      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "pubDate": "2026-11-29T12:17:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "desc": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 29 Nov 2026 14:09:46 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "UPI users subsidising credit card customers by up to Rs 29,400 crore: Study",
-      "desc": "A study by two researchers has questioned NPCI's authority to set merchant discount rates on UPI transactions, arguing that the RBI should regulate merchant-facing charges. It estimates that UPI and other non-credit-card users may have subsidised credit card customers by Rs 23,100-29,400 crore in FY26 through embedded merchant costs.",
-      "link": "https://economictimes.indiatimes.com/news/economy/policy/upi-users-subsidising-credit-card-customers-by-up-to-rs-29400-crore-study/articleshow/136268862.cms",
-      "pubDate": "Sun, 29 Nov 2026 19:38:06 +0530",
+      "title": "US team in India for trade pact talks: Official",
+      "desc": "The chief negotiator from the US is currently in India for discussions on a bilateral trade agreement. These negotiations are expected to last for two to three days, and they started this morning. Last week, the Indian Commerce and Industry Minister indicated that the trade deal is nearing completion. Meanwhile, a recent US report proposed significant tariffs on Indian imports that could be affected by this deal.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-team-in-india-for-trade-pact-talks-official/articleshow/136282491.cms",
+      "pubDate": "Mon, 30 Nov 2026 10:34:46 +0530",
       "image": "",
       "source": "Economic Times Economy",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts",
+      "desc": "According to TET, Taiwanese prosecutors said on November 20 that a Chinese online operations team had created around 20,000 Facebook accounts posing as Taiwanese citizens. Some of these accounts were allegedly used to promote a local political candidate and publish posts criticising US military action.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts/articleshow/136282470.cms",
+      "pubDate": "Mon, 30 Nov 2026 10:32:12 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
+      "desc": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
+      "pubDate": "Mon, 30 Nov 2026 12:06:10 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "India’s richest state said to file $1 billion utility IPO soon",
+      "desc": "Maharashtra State Electricity Distribution Co. (MSEDCL) is likely to file its draft papers for an IPO as early as this week, which could raise up to $1 billion. The proposed offer is expected to be entirely an offer for sale, with its state-owned parent MSEB Holding likely to offload a 10% stake.",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:55:07 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "ipo-centre",
+      "sectionLabel": "IPO Centre"
+    },
+    {
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "desc": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 06:07:45 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
+      "desc": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:32:25 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "desc": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 06:02:15 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Smallcap mutual funds score big with old-economy stock bets",
+      "desc": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:30:01 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Warm hub expecting more users after energy bill rise",
+      "desc": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 05:57:57 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "SC Agrotech's digital wellness platform to go live on Nov 27",
+      "desc": "SC Agrotech will unveil its innovative browser-based platform, SC Health Suite, dedicated to promoting wellness. This user-friendly platform features 15 tools for health monitoring, allowing users to assess heart rate, track sleep patterns, and more seamlessly through their smartphones, eliminating the need for extra equipment. SC Agrotech is also looking to integrate this platform into corporate wellness initiatives and healthcare provider services, reinforcing their digital expansion commitment.",
+      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/sc-agrotechs-digital-wellness-platform-to-go-live-on-nov-27/articleshow/136283429.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:16:15 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+      "desc": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+      "pubDate": "Mon, 30 Nov 2026 05:41:56 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Account disabling was mistake, not linked to Gemini and Antigravity: Google",
+      "desc": "US-based technology giant Google on Monday said that a temporary account disabling incident resulted from a security system error and was unrelated to the use of its AI products, including Gemini and Antigravity.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/account-disabling-was-mistake-not-linked-to-gemini-and-antigravity-google/articleshow/136283348.cms",
+      "pubDate": "Mon, 30 Nov 2026 11:11:30 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern?",
+      "desc": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 05:19:34 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US team in India for trade pact talks: Official",
+      "desc": "The chief negotiator from the US is currently in India for discussions on a bilateral trade agreement. These negotiations are expected to last for two to three days, and they started this morning. Last week, the Indian Commerce and Industry Minister indicated that the trade deal is nearing completion. Meanwhile, a recent US report proposed significant tariffs on Indian imports that could be affected by this deal.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-team-in-india-for-trade-pact-talks-official/articleshow/136282491.cms",
+      "pubDate": "Mon, 30 Nov 2026 10:34:46 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts",
+      "desc": "According to TET, Taiwanese prosecutors said on November 20 that a Chinese online operations team had created around 20,000 Facebook accounts posing as Taiwanese citizens. Some of these accounts were allegedly used to promote a local political candidate and publish posts criticising US military action.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts/articleshow/136282470.cms",
+      "pubDate": "Mon, 30 Nov 2026 10:32:12 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+      "desc": "The comments in a press conference by Vincent Liu, a spokesperson for Gigabyte, which assembles Nvidia chips into servers, come amid mounting scrutiny of the diversion of restricted Nvidia chips to China.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms",
+      "pubDate": "Mon, 30 Nov 2026 10:06:44 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Trident among 7 stocks showing RSI trending up",
+      "desc": "Seven Nifty500 stocks that gained over 4% on November 30 featured in StockEdge’s RSI Trending Up scan, with their Relative Strength Index (RSI) crossing above 50 from below, indicating strengthening price momentum.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/trident-among-7-stocks-showing-rsi-trending-up/slideshow/136281810.cms",
+      "pubDate": "Mon, 30 Nov 2026 09:58:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold, silver rise up to 1% on MCX. Check key levels, estimates: Gold Silver Rates Live Updates",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms",
+      "pubDate": "Mon, 30 Nov 2026 09:56:54 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Balrampur Chini Mills among 6 stocks showing White Marubozu pattern",
+      "desc": "Six Nifty500 stocks featured in StockEdge’s White Marubozu bullish scanner on November 30, signalling strong buying momentum during the trading session.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/balrampur-chini-mills-among-6-stocks-showing-white-marubozu-pattern/slideshow/136281648.cms",
+      "pubDate": "Mon, 30 Nov 2026 09:52:32 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Paytm among 8 stocks that close more than 1.5% below VWAP",
+      "desc": "Eight Nifty 500 stocks, including Paytm, Godrej Properties and Oberoi Realty, close more than 1.5% below their respective volume-weighted average prices (VWAPs) on November 27, according to StockEdge data. The technical scan identifies stocks that end the session below their average traded prices, weighted by trading volume.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-8-stocks-that-close-more-than-1-5-below-vwap/slideshow/136281643.cms",
+      "pubDate": "Mon, 30 Nov 2026 09:51:18 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "RBI Policy Meeting: 50 bps December rate hike could trigger bond volatility, shift foreign flows, SBI Research says",
+      "desc": "The Reserve Bank of India's possible 50 basis points increase in the repo rate is likely to affect bond yields significantly, according to SBI Research. This adjustment may lead foreign investors to pivot from equities to debt instruments due to prevailing market volatility. SBI Research predicts a terminal repo rate of 6 percent, highlighting the importance of transparent communication from the central bank to prevent misunderstandings among investors.",
+      "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
+      "pubDate": "Mon, 30 Nov 2026 09:40:32 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "desc": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 04:09:56 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "desc": "Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "pubDate": "Mon, 30 Nov 2026 03:57:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers",
+      "desc": "In the Nifty Smallcap 250 universe, FIIs trimmed their stakes in around 18 companies with market capitalisations above Rs 20,000 crore for four consecutive quarters. Yet, these stocks gained as much as 98% over the past six months.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-18-smallcaps-for-4-straight-quarters-but-shares-soar-up-to-98-in-6-months-here-are-the-chart-toppers/slideshow/136280872.cms",
+      "pubDate": "Mon, 30 Nov 2026 09:12:58 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Negative breakout: These 7 stocks close below their 200 DMAs",
+      "desc": "Seven Nifty 500 stocks, including Adani Energy Solutions, Infosys and Tata Motors, close below their respective 200-day moving averages on November 27, according to StockEdge data. The technical development signals weakness against their long-term price trends, with these stocks falling below a widely tracked indicator used to assess market trends.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-close-below-their-200-dmas/slideshow/136280563.cms",
+      "pubDate": "Mon, 30 Nov 2026 08:56:24 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
+      "desc": "The Indian rupee is set to start the week with a steady outlook against the dollar, confined to a narrow range. Market players will closely monitor foreign portfolio flows for insights into the currency's trajectory, particularly before the Reserve Bank of India's session. With notable foreign equity inflows this month, the rupee's strength has been appreciable.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/traders-gauge-scope-of-rupee-rally-with-equity-flows-rbi-rate-path-in-focus/articleshow/136280225.cms",
+      "pubDate": "Mon, 30 Nov 2026 08:42:38 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "South Korean shares rise over 3% as government expands market support fund",
+      "desc": "In a remarkable turnaround, South Korean shares surged over 3% thanks to critical government measures, particularly the enhancement of the stock market stabilisation fund. The KOSPI index climbed to 5,080.23 as positive investor sentiment surged. Major players like Samsung Electronics and SK Hynix led substantial gains, with foreign investors stepping in as net buyers, fueling the market's optimistic trajectory.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korean-shares-rise-over-3-as-government-expands-market-support-fund/articleshow/136280038.cms",
+      "pubDate": "Mon, 30 Nov 2026 08:34:16 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Sustained government capex crucial to support domestic demand amid global headwinds: EY Report",
+      "desc": "Sustaining government capital expenditure is crucial for maintaining domestic demand while export demand remains strong. Capital expenditure growth has slowed compared to the previous year, prompting the need for continued investment. The report highlights a higher government fiscal deficit during the first half of FY27, emphasizing the importance of spending. Private sector activity shows positive signs, with improved manufacturing and services indices reported.",
+      "link": "https://economictimes.indiatimes.com/news/economy/finance/government-capital-expenditure-vital-for-economic-growth-amid-global-uncertainties-ey-report/articleshow/136279718.cms",
+      "pubDate": "Mon, 30 Nov 2026 08:26:56 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Australia's financial system faces rising risks from AI, central banker says",
+      "desc": "Australia's financial system faces rising operational risks as advances in AI enable more cyberattacks that could trigger broader financial stress, Clare Noone, deputy head of financial stability at the central bank, said on Monday.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australias-financial-system-faces-rising-risks-from-ai-central-banker-says/articleshow/136279939.cms",
+      "pubDate": "Mon, 30 Nov 2026 08:25:12 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "European opposition mounts to AI data centre boom",
+      "desc": "From her back garden in the Irish town of Naas, Louise Finnegan looks out onto green fields where US tech giant Microsoft wants to build a data centre. Later, looking out of her living room window towards the fields beyond her garden hedge, \"The data centres are literally in our back gardens.\" pmu-bur/jkb/tw",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/european-opposition-mounts-to-ai-data-centre-boom/articleshow/136279866.cms",
+      "pubDate": "Mon, 30 Nov 2026 08:22:35 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "desc": "On Monday, oil prices took a dip, recording their first monthly downturn in five months as exports persisted. Brent crude futures slid to $94.94 while US West Texas Intermediate dropped to $82.96 per barrel. Rising tensions in the Middle East emerged as Iran targeted vessels and Saudi operations. Yet, Gulf nations maintained a robust crude export of approximately 15 million barrels daily.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports/articleshow/136279396.cms",
+      "pubDate": "Mon, 30 Nov 2026 07:45:00 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold prices extend recovery as focus shifts to US jobs data",
+      "desc": "Gold prices experienced a significant uptick on Monday, continuing the positive trend from last week as investor focus shifts towards the impending US employment report. Analysts predict an interest rate boost from the Federal Reserve next week, which could enhance gold's allure. In Asia, particularly India, a rebound in demand has been fueled by a recent decline in prices.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-prices-extend-recovery-as-focus-shifts-to-us-jobs-data/articleshow/136279291.cms",
+      "pubDate": "Mon, 30 Nov 2026 07:41:13 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "desc": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+      "pubDate": "Mon, 30 Nov 2026 02:04:11 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
+      "desc": "Japan's 10-year government bond yield rose by 5 basis points, hitting 2.69% on Monday, spurred by Bank of Japan Governor Kazuo Ueda's comments suggesting a potential interest rate hike next month. Ueda underscored the central bank's dedication to sound policy-making in subsequent meetings. Correspondingly, the 30-year bond yield increased to 3.890% and the 40-year yield ascended to 4.12%.",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms",
+      "pubDate": "Mon, 30 Nov 2026 07:34:10 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+      "desc": "The US dollar index climbed to 104.08, indicating heightened capital inflow thanks to a rally in AI stocks. Both the South Korean KOSPI and Japan's Nikkei experienced notable gains, following the bullish trend set by Wall Street. The yen's value was boosted after comments from Bank of Japan Governor Kazuo Ueda hinted at a potential December rate hike.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets/articleshow/136279218.cms",
+      "pubDate": "Mon, 30 Nov 2026 07:32:53 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex zooms over 1,000 pts, Nifty above 25,800; FMCG, financial stocks rally",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-30-november-2026/liveblog/136279200.cms",
+      "pubDate": "Mon, 30 Nov 2026 07:29:16 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Cement companies expect higher H2 growth on housing, infra push",
+      "desc": "Cement manufacturers expect robust growth and margins in the second half of FY27 due to increased construction activity. Companies like UltraTech Cement and Ambuja Cements reported sales growth in Q2 and forecast demand to rise further. Industry experts predict a demand growth rate of around 7-8 percent in H2 FY27. Emerging opportunities in various sectors are driving this anticipated demand for cement.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
+      "pubDate": "Mon, 30 Nov 2026 06:57:16 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Asian market shares extend rally, Nvidia remains a risk",
+      "desc": "Asian share markets are on the mend as investors re-enter the scene after a turbulent month, albeit with ongoing global economic worries. Nvidia is gearing up for a big developer conference, facing governance challenges and public scrutiny. The US jobs report, set for release on Friday, is eagerly awaited, as it may shed light on future interest rate hikes.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/asian-market-shares-extend-rally-nvidia-remains-a-risk/articleshow/136278683.cms",
+      "pubDate": "Mon, 30 Nov 2026 06:41:22 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "desc": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 00:02:13 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "What's a tax code? And why you should check yours",
+      "desc": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 30 Nov 2026 00:01:31 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+      "desc": "Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "desc": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 23:19:35 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -98,56 +498,6 @@
       "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT",
       "image": "",
       "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "desc": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 29 Nov 2026 20:59:29 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "desc": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 19:34:45 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-      "desc": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 19:30:23 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Saudi-led coalition urges Houthis to return to negotiations",
-      "desc": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 19:14:13 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Myanmar air raids kill at least 70 civilians, including children",
-      "desc": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-      "pubDate": "Sun, 29 Nov 2026 17:32:53 +0000",
-      "image": "",
-      "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
     },
@@ -322,16 +672,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "How to cut the cost of Christmas, from dinners to days out",
-      "desc": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-      "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 29 Nov 2026 07:08:06 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
       "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
       "desc": "Jefferies sees opportunities across India's banking, oil refining, hospitality, textile and real estate sectors. Its stock recommendations include BPCL, Indian Oil, IDFC First Bank, Chalet Hotels and Welspun Living. The brokerage highlights attractive valuations, improving earnings prospects and business expansion as potential growth drivers across these companies.",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
@@ -340,149 +680,69 @@
       "source": "Economic Times Markets",
       "section": "earnings-calls",
       "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "What do people think of Translink's off-peak discount ending?",
-      "desc": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
-      "link": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 29 Nov 2026 06:50:21 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
-      "desc": "November witnessed a remarkable rebound in foreign portfolio investments, with FPIs injecting a staggering Rs 1.54 lakh crore into Indian equities. This influx comes on the heels of previous months' outflows exceeding Rs 1 lakh crore. Strong domestic earnings and the impact of AI-related stock dynamics played key roles in revitalizing investor confidence, allowing India to emerge as the top equity market globally for November.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
-      "pubDate": "Sun, 29 Nov 2026 12:11:27 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "earnings-calls",
-      "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
-      "desc": "Archer Hospitality plans to invest around Rs 200 crore to increase its portfolio to 750 keys. The company will focus on expanding its Astor brand into boutique hotels while adding new properties. New hotels are being signed in Goa and a major expansion is planned for the Agra location. They expect revenues to grow to Rs 150 crore in 18 months and Rs 300 crore by 2031.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136261459.cms",
-      "pubDate": "Sun, 29 Nov 2026 12:10:08 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
-      "desc": "India's defence sector is witnessing strong execution, rising indigenisation and a growing order pipeline, keeping Bharat Electronics and Solar Industries in focus. Motilal Oswal highlights opportunities across missile electronics, counter-drone systems, ammunition and major defence platforms. The brokerage has set target prices of Rs 540 for BEL and Rs 24,000 for Solar Industries.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
-      "pubDate": "Sun, 29 Nov 2026 11:52:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India stands as world's most vibrant capital market after the United States: Jefferies",
-      "desc": "Jefferies GREED &amp; fear report says that India has emerged as the most vibrant capital arket in the world after the United States because of its closed capital account which has shielded the country's domestric exchanges from foreign outflows and improved local participation. Portfolios in India show broader diversification, supported by an active mid-cap segment and minimal reliance on passive funds.",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/india-stands-as-worlds-most-vibrant-capital-market-after-the-united-states-jefferies/articleshow/136260989.cms",
-      "pubDate": "Sun, 29 Nov 2026 11:46:50 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&amp;P Global",
-      "desc": "According to S&amp;P Global's report, Vietnam and India will emerge as the fastest-growing economies in the Asia-Pacific region by 2027. S&amp;P Global projected India’s GDP growth at 7 percent in the current and following fiscal years. Strong goods exports and public-sector investment are driving India’s growth despite emerging macroeconomic challenges. Retail inflation in India surpassed the Reserve Bank of India’s tolerance band, raising concerns for future monetary policy.",
-      "link": "https://economictimes.indiatimes.com/news/economy/policy/vietnam-and-india-to-lead-asia-pacific-economic-surge-in-2027-sp-global-reports/articleshow/136260046.cms",
-      "pubDate": "Sun, 29 Nov 2026 10:40:09 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Wall St nears $400M bond suit payout",
-      "desc": "Major Wall Street banks are nearing a settlement of more than $400 million in a long-running lawsuit alleging price-fixing in the municipal bond market. The case, led by municipalities including Philadelphia, involved several major lenders accused of manipulating interest rates. The banks have disputed the allegations.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-nears-400m-bond-suit-payout/articleshow/136259664.cms",
-      "pubDate": "Sun, 29 Nov 2026 10:01:44 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Binance secures in-principle nod to set up Asia hub in Bhutan",
-      "desc": "Binance has received in-principle approval from Bhutan’s Gelephu Central Bank to establish regulated digital-asset operations in the Himalayan kingdom. The move is part of the cryptocurrency exchange’s plans to expand into five Asian markets next year. The approval comes after a security breach linked to North Korea.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/binance-secures-in-principle-nod-to-set-up-asia-hub-in-bhutan/articleshow/136259627.cms",
-      "pubDate": "Sun, 29 Nov 2026 09:59:58 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-11-29T23:48:36.143Z",
+    "generatedAt": "2026-11-30T07:02:42.815Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
       {
         "symbol": "NIFTY 50",
-        "price": 25607.2,
-        "change": -277.3,
-        "changePct": -1.07,
-        "timestamp": "2026-11-29T23:48:35.896Z",
+        "price": 25881.65,
+        "change": 274.45,
+        "changePct": 1.07,
+        "timestamp": "2026-11-30T07:02:42.338Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 83339.26,
-        "change": -989.34,
-        "changePct": -1.17,
-        "timestamp": "2026-11-29T23:48:35.952Z",
+        "price": 84372.51,
+        "change": 1033.25,
+        "changePct": 1.24,
+        "timestamp": "2026-11-30T07:02:42.450Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "NIFTY BANK",
-        "price": 63040.9,
-        "change": -494.4,
-        "changePct": -0.78,
-        "timestamp": "2026-11-29T23:48:35.990Z",
+        "price": 63960.95,
+        "change": 920.05,
+        "changePct": 1.46,
+        "timestamp": "2026-11-30T07:02:42.525Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 92.98,
-        "change": 0.55,
-        "changePct": 0.59,
-        "timestamp": "2026-11-29T23:48:36.035Z",
+        "price": 92.58,
+        "change": -0.41,
+        "changePct": -0.44,
+        "timestamp": "2026-11-30T07:02:42.597Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 111265,
-        "change": 1599,
-        "changePct": 1.46,
-        "timestamp": "2026-11-29T23:48:36.072Z",
+        "price": 109670,
+        "change": 476,
+        "changePct": 0.44,
+        "timestamp": "2026-11-30T07:02:42.670Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 132609,
-        "change": 1967,
-        "changePct": 1.51,
-        "timestamp": "2026-11-29T23:48:36.108Z",
+        "price": 132336,
+        "change": 2256,
+        "changePct": 1.73,
+        "timestamp": "2026-11-30T07:02:42.742Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7742,
-        "change": 18,
-        "changePct": 0.23,
-        "timestamp": "2026-11-29T23:48:36.143Z",
+        "price": 7811,
+        "change": 119,
+        "changePct": 1.55,
+        "timestamp": "2026-11-30T07:02:42.815Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
