@@ -1,121 +1,591 @@
 {
-  "generatedAt": "2026-11-30T20:56:46.436Z",
+  "generatedAt": "2026-12-01T09:48:58.796Z",
   "articles": [
     {
-      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-      "desc": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
-      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "pubDate": "2026-11-30T15:38:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "desc": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
-      "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 19:50:30 +0000",
+      "title": "UN investigation says Israel committed war crimes in Lebanon",
+      "desc": "This is a breaking news story.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 09:17:30 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "desc": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "pubDate": "2026-11-30T14:14:07-05:00",
+      "title": "InvITs, REITs to help channel household savings into infrastructure: DIPAM Secretary",
+      "desc": "The importance of Infrastructure Investment Trusts and Real Estate Investment Trusts as vehicles for channeling household savings into infrastructure projects cannot be overstated. Arunish Chawla underscored their effectiveness in linking savings with economic growth at a recent summit. The government is set to broaden these investment models into various sectors, supported by both domestic and foreign capital.",
+      "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/invits-reits-to-help-channel-household-savings-into-infrastructure-dipam-secretary/articleshow/136322484.cms",
+      "pubDate": "Tue, 01 Dec 2026 14:38:58 +0530",
       "image": "",
-      "source": "The Verge",
+      "source": "Economic Times Economy",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "desc": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 18:23:03 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-      "desc": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
-      "link": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 17:50:11 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
-      "desc": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality.",
-      "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 17:19:22 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "desc": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 16:49:35 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
-      "desc": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired shares worth approximately Rs 400 crore. ITC Hotels operates over 150 hotels across the Indian subcontinent, holding significant shares by various institutional investors.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
-      "pubDate": "Mon, 30 Nov 2026 22:18:14 +0530",
+      "title": "Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks",
+      "desc": "From hotel stay discounts and jewellery offers to shopping vouchers and free meals, these seven listed companies offer shareholders exclusive perks beyond conventional returns from dividends and capital appreciation.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-dividends-7-stocks-that-offer-shareholders-exclusive-discounts-and-other-perks/slideshow/136321775.cms",
+      "pubDate": "Tue, 01 Dec 2026 14:08:24 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-      "desc": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
-      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "pubDate": "2026-11-30T15:38:00-05:00",
+      "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
+      "desc": "The rupee has staged a sharp turnaround, building on its nearly 3% jump in November, after having fallen nearly 8% to a record low of 96.9650 in May.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms",
+      "pubDate": "Tue, 01 Dec 2026 13:39:22 +0530",
       "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
     },
     {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "desc": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "pubDate": "2026-11-30T15:32:52-05:00",
+      "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+      "desc": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 07:53:19 +0000",
       "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
     },
     {
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "desc": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
-      "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 19:50:30 +0000",
+      "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
+      "desc": "The former military chief discusses Iran in first known conversation with the US president.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 07:49:53 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
+      "desc": "Bitcoin, Ethereum and major altcoins faced a turbulent 2026, with losses ranging from 30% to nearly 49%. While Bitcoin showed greater resilience amid institutional buying and ETF adoption, Ether and other tokens struggled with outflows and weaker demand. The divergence highlights changing investor preferences and challenges for crypto markets.",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-and-altcoins-how-did-their-performance-compare-in-2026/articleshow/136317320.cms",
+      "pubDate": "Tue, 01 Dec 2026 12:28:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+      "desc": "Attack brings the number of people killed in such boat strikes since September last year to at least 246.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:29:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "desc": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 09:43:07 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "desc": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 09:37:26 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+      "desc": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 09:19:50 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "UN investigation says Israel committed war crimes in Lebanon",
+      "desc": "This is a breaking news story.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 09:17:30 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
     },
     {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "desc": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "pubDate": "2026-11-30T14:14:07-05:00",
+      "title": "India's sugar output rises 41% in first two months of 2026/27 season",
+      "desc": "India's sugar production rose about 41% to nearly 6 million metric tons in October and November. Production in Maharashtra more than doubled to 3.44 million tons, leading the rise in output. Karnataka's sugar production saw a 14.6% increase, reaching 940,000 tons during this period. Meanwhile, Uttar Pradesh experienced a decline of 24.5%, producing 1.06 million tons.",
+      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms",
+      "pubDate": "Tue, 01 Dec 2026 14:41:06 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "InvITs, REITs to help channel household savings into infrastructure: DIPAM Secretary",
+      "desc": "The importance of Infrastructure Investment Trusts and Real Estate Investment Trusts as vehicles for channeling household savings into infrastructure projects cannot be overstated. Arunish Chawla underscored their effectiveness in linking savings with economic growth at a recent summit. The government is set to broaden these investment models into various sectors, supported by both domestic and foreign capital.",
+      "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/invits-reits-to-help-channel-household-savings-into-infrastructure-dipam-secretary/articleshow/136322484.cms",
+      "pubDate": "Tue, 01 Dec 2026 14:38:58 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "desc": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks",
+      "desc": "From hotel stay discounts and jewellery offers to shopping vouchers and free meals, these seven listed companies offer shareholders exclusive perks beyond conventional returns from dividends and capital appreciation.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-dividends-7-stocks-that-offer-shareholders-exclusive-discounts-and-other-perks/slideshow/136321775.cms",
+      "pubDate": "Tue, 01 Dec 2026 14:08:24 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
+      "desc": "The rupee has staged a sharp turnaround, building on its nearly 3% jump in November, after having fallen nearly 8% to a record low of 96.9650 in May.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms",
+      "pubDate": "Tue, 01 Dec 2026 13:39:22 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth",
+      "desc": "India's weak monsoon and El Nino have hit farm output, disrupted winter sowing and squeezed rural incomes, raising fears of a broader consumption slowdown. Farmers are cutting spending as crop losses, rising food prices and higher input costs deepen distress. Slowing rural wages, falling tractor sales and rising demand for government jobs signal mounting pressure ahead of key state elections.",
+      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/unfavourable-weather-sows-uncertainty-for-indias-farmers-economic-growth-el-nino-monsoon-deficit-impact-on-agriculture/articleshow/136319364.cms",
+      "pubDate": "Tue, 01 Dec 2026 13:32:33 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "desc": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 07:59:30 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+      "desc": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 07:53:19 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
+      "desc": "The former military chief discusses Iran in first known conversation with the US president.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 07:49:53 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+      "desc": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+      "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 07:19:57 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "​SpaceX and Tesla could merge before the end of 2026. 5 key things to know",
+      "desc": "​SpaceX, which went public earlier this year, is valued at around $1.8 trillion, while Tesla’s valuation stands at approximately $1.6 trillion.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/spacex-and-tesla-could-merge-before-2026-ends-5-things-you-need-to-know/slideshow/136317867.cms",
+      "pubDate": "Tue, 01 Dec 2026 12:31:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
+      "desc": "Bitcoin, Ethereum and major altcoins faced a turbulent 2026, with losses ranging from 30% to nearly 49%. While Bitcoin showed greater resilience amid institutional buying and ETF adoption, Ether and other tokens struggled with outflows and weaker demand. The divergence highlights changing investor preferences and challenges for crypto markets.",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-and-altcoins-how-did-their-performance-compare-in-2026/articleshow/136317320.cms",
+      "pubDate": "Tue, 01 Dec 2026 12:28:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+      "desc": "Attack brings the number of people killed in such boat strikes since September last year to at least 246.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:29:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "More islanders struggling financially, report says",
+      "desc": "Citizen Advice Guernsey says more people are going through financial hardship, especially families.",
+      "link": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:23:23 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+      "desc": "He is seen by industry backers as indispensable to Nvidia, one of the most valuable publicly traded companies in the world whose high-powered chips are fuelling the AI boom. But he's under intensifying scrutiny over whether Nvidia's most advanced technology has been making its way to China, in violation of US export controls.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/articleshow/136316216.cms",
+      "pubDate": "Tue, 01 Dec 2026 11:50:24 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "'I should've been grieving - I was left homeless'",
+      "desc": "Jane Louvet was told she had no right to live in her home after her partner of 11 years died.",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx144grx4ko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:12:49 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "desc": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:12:20 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow",
+      "desc": "OpenAI is struggling to close its $20 billion funding round, as investors are increasingly concerned about the ChatGPT-maker's valuation and ability to raise cash, the Financial Times reported on Tuesday, citing people with knowledge of the matter.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-struggles-to-close-20-billion-fundraise-as-investor-doubts-grow-ft-reports/articleshow/136316093.cms",
+      "pubDate": "Tue, 01 Dec 2026 11:39:47 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Christmas gift campaign to also give out blankets",
+      "desc": "Stripey Stork is supplying blankets during its Christmas gift campaign as energy bills are rising.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d014yp5mjko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:05:40 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+      "desc": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+      "link": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 06:00:29 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
+      "desc": "Indian government bonds regained most initial losses due to falling oil prices and a strengthened rupee. The yield on the benchmark bond slightly decreased after rising earlier in the day. The rupee gained against the dollar on heavy foreign investment in Indian equities. Concerns about a central bank rate hike have fostered cautious sentiment among investors. Economic growth figures may influence the Reserve Bank of India's upcoming policy decisions.",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
+      "pubDate": "Tue, 01 Dec 2026 11:28:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
+      "desc": "HDFC Bank, Max Healthcare and Mahindra &amp; Mahindra led the Nifty 50 gainers in November, with 10 index constituents delivering returns ranging from 16% to 26%.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
+      "pubDate": "Tue, 01 Dec 2026 11:24:35 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Bloom Energy shares soar 18% after SpaceX AI data centre deal",
+      "desc": "Bloom Energy shares jumped 18% after reports that SpaceX plans to deploy 4.3 GW of its fuel-cell capacity at a proposed $24 billion AI data centre in Texas.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/bloom-energy-shares-soar-18-after-spacex-ai-data-centre-deal/slideshow/136315616.cms",
+      "pubDate": "Tue, 01 Dec 2026 11:16:52 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Coal India Share Price Live Updates: Coal India Ltd Dividend Updates",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-share-price-today-live-01-dec-2026/liveblog/136313915.cms",
+      "pubDate": "Tue, 01 Dec 2026 10:05:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Reliance, Adani Power among 10 stocks with sharpest fall in promoter holdings in Q2. Own any?",
+      "desc": "The value of private promoter holdings declined 0.26% quarter-on-quarter to Rs 192.07 lakh crore as of September 30, 2026.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-adani-power-among-10-stocks-with-sharpest-fall-in-promoter-holdings-in-q2-own-any/slideshow/136313419.cms",
+      "pubDate": "Tue, 01 Dec 2026 09:34:16 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+      "desc": "Foreign minister says Canada&#039;s trade portal was temporarily suspended following a security breach.",
+      "link": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 04:01:01 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "TD Power Systems among 4 stocks showing RSI trending up",
+      "desc": "Four Nifty 500 stocks gained over 5.5% on December 1 and featured in StockEdge's RSI Trending Up scan. Samvardhana Motherson International, Syrma SGS Technology, One97 Communications and TD Power Systems recorded RSI readings above 50, indicating improving price momentum. Here is a look at their RSI levels and closing prices.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/td-power-systems-among-4-stocks-showing-rsi-trending-up/slideshow/136313254.cms",
+      "pubDate": "Tue, 01 Dec 2026 09:29:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "desc": "Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 03:47:08 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "ICICI Bank among 4 stocks showing White Marubozu Pattern",
+      "desc": "The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow. It reflects strong upward price movement during the session, with the price moving from the opening level toward the session high by the close. The pattern is commonly studied in technical analysis as an indicator of price momentum.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/icici-bank-among-4-stocks-showing-white-marubozu-pattern/slideshow/136312843.cms",
+      "pubDate": "Tue, 01 Dec 2026 09:10:45 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Ather Energy among 4 stocks to close over 2.5% above VWAP",
+      "desc": "Four Nifty 500 stocks closed more than 2.5% above their respective volume-weighted average prices (VWAPs) on November 30. Samvardhana Motherson International, Divi's Laboratories, Ather Energy and Syrma SGS Technology featured in StockEdge's technical scan, highlighting their closing prices relative to their average traded prices during the session.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ather-energy-among-4-stocks-to-close-over-2-5-above-vwap/slideshow/136312663.cms",
+      "pubDate": "Tue, 01 Dec 2026 09:04:49 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold, silver starts December on weak note as dollar strengthens: Gold Silver Rates Live Updates",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-1st-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136312470.cms",
+      "pubDate": "Tue, 01 Dec 2026 09:02:25 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Positive breakout as these 4 stocks close above their 200-DMA",
+      "desc": "Four Nifty 500 stocks gained over 5% on November 30, 2026, and closed above their respective 200-day moving averages. JSW Cement, Siemens Energy India, NHPC and Sobha featured in the technical scan, indicating a positive shift in their long-term price trends based on this widely tracked technical indicator.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-as-these-4-stocks-close-above-their-200-dma/slideshow/136312586.cms",
+      "pubDate": "Tue, 01 Dec 2026 09:00:07 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "desc": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy), and brown (Amazon, Best [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "pubDate": "2026-11-30T22:12:56-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Can an AI shopping assistant make Santa's job easier?",
+      "desc": "When Reuters asked Meta's popular AI agent Muse to find holiday gifts for friends and family, it immediately responded with a can-do spirit, inquiring about the recipients and budget.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/can-an-ai-shopping-assistant-make-santas-job-easier/articleshow/136311971.cms",
+      "pubDate": "Tue, 01 Dec 2026 08:24:42 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Anthropic delays training of its latest AI model over safety concerns",
+      "desc": "Amodei said the delay will allow Anthropic to beef up security and improve model alignment, referring to the process of making AI systems behave in a way that is in parallel with human values and intent.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-delays-training-of-its-latest-ai-model-over-safety-concerns/articleshow/136311764.cms",
+      "pubDate": "Tue, 01 Dec 2026 08:08:26 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Anthropic says it found theoretical way to crack encryption that protects internet",
+      "desc": "The findings cannot currently be exploited to carry out practical attacks, but researchers are looking to strengthen defences in anticipation of the development of more advanced quantum computing.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-it-found-theoretical-way-to-crack-encryption-that-protects-internet/articleshow/136311687.cms",
+      "pubDate": "Tue, 01 Dec 2026 08:06:34 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
+      "desc": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. Any shutdowns would be precautionary while security patches are installed, it said.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/articleshow/136311594.cms",
+      "pubDate": "Tue, 01 Dec 2026 07:56:48 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
+      "desc": "Yemen&#039;s ruling body faces growing calls for restructuring after failing to reverse the Houthis&#039; military gains.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 02:10:27 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+      "desc": "Oil prices have experienced a modest uptick as ongoing assaults in the Strait of Hormuz continue to influence the market dynamics. Brent crude futures spiked by 22 cents, reaching $90.66 a barrel. Meanwhile, West Texas Intermediate crude saw a smaller rise of 12 cents. Intense attacks by Yemen's Houthis on Saudi energy sites are impacting key operational areas, leading analysts to highlight a growing risk premium amid ongoing supply worries.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms",
+      "pubDate": "Tue, 01 Dec 2026 07:38:52 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Dollar hovers near 20-month high ahead of US labour data",
+      "desc": "With traders on edge for significant labor data and an upcoming Federal Reserve meeting, the US dollar is close to touching a 20-month high. The euro has fallen to its lowest level since early April 2025, now at $1.0885, while the Japanese yen is under significant strain, approaching the critical 160 mark prior to the anticipated Bank of Japan rate hike. The dollar index has surged by 2.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms",
+      "pubDate": "Tue, 01 Dec 2026 07:36:57 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold eases as firm dollar, Fed-hike bets weigh",
+      "desc": "Gold prices edged lower as the dollar strengthened, seeing a decline of 0.4% in spot gold and 0.8% in futures, amidst fluctuating market conditions. Meanwhile, global stock markets ended November on a mildly optimistic note despite facing recent setbacks. The Bank of Japan's comments on inflation vigilance suggest forthcoming policy adjustments. Attention now turns to the upcoming US employment report, which could provide crucial insights into monetary policy directions.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms",
+      "pubDate": "Tue, 01 Dec 2026 07:34:18 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US issues rare warning over risks of doing business in China",
+      "desc": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 01 Dec 2026 01:55:03 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex drops 400 pts, Nifty below 26,000; ICICI Bank, Infosys top drags",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
+      "pubDate": "Tue, 01 Dec 2026 07:14:30 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
+      "desc": "MSCI Inc.’s index for Asia Pacific shares rose 0.4%, led by gains in South Korean equities. Sentiment toward stocks remained firm as US equity-index futures climbed 0.2% early Tuesday. That came after the S&amp;P 500 Index and the Nasdaq 100 Index advanced, with a key gauge of semiconductor-related stocks rallying 2.7%.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-update-asian-stocks-rise-on-ai-trade-bonds-hold-losses/articleshow/136310759.cms",
+      "pubDate": "Tue, 01 Dec 2026 06:30:13 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Iran war live: IRGC Navy says 2 tankers struck by naval mines off Oman",
+      "desc": "IRGC Navy says vessels were &#039;relying on support and air cover of the aggressor US military... via  unauthorised route&#039;.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+      "desc": "Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual price of $69.99. With TMR joysticks, adjustable trigger pull distances, and customizable back buttons, [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+      "pubDate": "2026-11-30T19:00:00-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "desc": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "pubDate": "2026-11-30T18:06:28-05:00",
       "image": "",
       "source": "The Verge",
       "section": "technology",
@@ -152,56 +622,6 @@
       "sectionLabel": "Technology"
     },
     {
-      "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-      "desc": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 17:50:11 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-      "desc": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
-      "link": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 17:50:11 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
-      "desc": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality.",
-      "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 17:19:22 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Who are Spain's People's Party and what do they stand for?",
-      "desc": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
-      "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 17:08:12 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "desc": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 16:49:35 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
       "desc": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired shares worth approximately Rs 400 crore. ITC Hotels operates over 150 hotels across the Indian subcontinent, holding significant shares by various institutional investors.",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
@@ -210,26 +630,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Watch: Melania Trump unveils White House Christmas decorations",
-      "desc": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary.",
-      "link": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 16:39:28 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-      "desc": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 16:23:48 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Some Scots in higher council tax bands to get £100 energy payment",
@@ -250,16 +650,6 @@
       "source": "Economic Times Markets",
       "section": "ipo-centre",
       "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-      "desc": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don&#039;t see peace on the horizon.",
-      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-      "pubDate": "Mon, 30 Nov 2026 15:20:40 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
@@ -292,7 +682,7 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
+      "title": "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
       "pubDate": "Mon, 30 Nov 2026 18:45:57 +0530",
@@ -342,16 +732,6 @@
       "sectionLabel": "Indian Economy"
     },
     {
-      "title": "Why Senegal's president is threatening to dissolve parliament",
-      "desc": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
-      "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 11:35:34 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "India-Canada trade pact negotiations at advanced stage, says Commerce Secretary",
       "desc": "Advanced negotiations for a free trade agreement are currently underway between India and Canada, with the goal of greatly increasing bilateral trade. Key topics include trade in goods, services, and encouraging investments. Both nations hope to wrap up these discussions by year-end, highlighting Prime Minister Narendra Modi's scheduled visit to Canada on December 11 and 12 as a pivotal moment.",
       "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-negotiations-at-advanced-stage-says-commerce-secretary/articleshow/136292659.cms",
@@ -394,12 +774,12 @@
     {
       "title": "SpaceX and Tesla near merger deal: WSJ",
       "desc": "Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The two companies \"have been discussing an all-stock merger and could come to an agreement before the end of the year or soon after,\" the Wall Street Journal said, citing people familiar with the matter.",
-      "link": "https://economictimes.indiatimes.com/tech/startups/spacex-and-tesla-near-merger-deal-wsj/articleshow/136290725.cms",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/spacex-and-tesla-near-merger-deal-wsj/articleshow/136311671.cms",
       "pubDate": "Mon, 30 Nov 2026 15:40:40 +0530",
       "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
     },
     {
       "title": "Government schemes in fisheries sector playing pivotal role in promoting self-employment",
@@ -420,659 +800,69 @@
       "source": "Economic Times Economy",
       "section": "indian-economy",
       "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
-      "desc": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature among the major unlocks.",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-      "pubDate": "Mon, 30 Nov 2026 15:11:26 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "Are you paying too much tax? Here's how to check",
-      "desc": "Millions of people will receive their tax code digitally rather than through the post from February.",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 09:33:20 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
-      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 09:30:36 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
-      "desc": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 550 crore, while Tata Steel’s rose 55% to Rs 1,160 crore. The episode highlights the growing role of margin trading in amplifying retail exposure to volatile stocks.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
-      "pubDate": "Mon, 30 Nov 2026 14:16:04 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
-      "desc": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceutical industry tempered overall market performance, highlighting the complexities shaped by domestic and global influences.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
-      "pubDate": "Mon, 30 Nov 2026 14:04:50 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "European shares gain on tech boost, Spain election optimism",
-      "desc": "European shares experienced gains following a significant weekly rise that was last observed in mid-May. The STOXX 600 index increased by 0.6%, boosted by technology and banking stocks. Spain's financial market outperformed others after the centre-right People's Party's election victory. Technology stocks continued to rebound after a previous selloff, indicating renewed investor optimism. However, Verisure's shares declined in contrast to the broader market trends due to negative ratings.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
-      "pubDate": "Mon, 30 Nov 2026 14:03:59 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
-      "desc": "US stock exchanges Nasdaq and NYSE Arca are preparing to introduce 23-hour trading, five days a week, from December 6, 2026. The extended hours could allow Indian investors to trade US stocks during daytime hours. Here is how the new schedule will work and what it means for investors.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
-      "pubDate": "Mon, 30 Nov 2026 13:51:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "US team in India for trade pact talks: Official",
-      "desc": "India and the US began negotiations on the first phase of their bilateral trade agreement on Monday, with talks expected to continue for two to three days. The discussions come after a US Trade Representative report proposed a 25% tariff on Indian imports, which could be capped at 17% if the two countries reach a trade deal.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-team-in-india-for-trade-pact-talks-official/articleshow/136287420.cms",
-      "pubDate": "Mon, 30 Nov 2026 13:45:11 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
-      "desc": "Seven IPOs, including Encube Ethicals, Swara Baby Products and Integris Medtech, will open for subscription this week, seeking to raise a combined Rs 5,122 crore across mainboard and SME segments.",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
-      "pubDate": "Mon, 30 Nov 2026 13:38:49 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "India-Canada trade pact talks at advanced stage: Commerce Secretary",
-      "desc": "India and Canada are in advanced-stage negotiations for a proposed free trade agreement, Commerce Secretary Rajesh Agrawal said on Monday. The two countries concluded the sixth round of talks on November 20, covering goods, services, investment and intellectual property.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-talks-at-advanced-stage-commerce-secretary/articleshow/136286107.cms",
-      "pubDate": "Mon, 30 Nov 2026 12:54:44 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "HUL Share Price Live Updates: HUL Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136285202.cms",
-      "pubDate": "Mon, 30 Nov 2026 12:18:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
-      "desc": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
-      "pubDate": "Mon, 30 Nov 2026 12:06:10 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India’s richest state said to file $1 billion utility IPO soon",
-      "desc": "Maharashtra State Electricity Distribution Co. (MSEDCL) is likely to file its draft papers for an IPO as early as this week, which could raise up to $1 billion. The proposed offer is expected to be entirely an offer for sale, with its state-owned parent MSEB Holding likely to offload a 10% stake.",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
-      "pubDate": "Mon, 30 Nov 2026 11:55:07 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "desc": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 06:07:45 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
-      "desc": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
-      "pubDate": "Mon, 30 Nov 2026 11:32:25 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Smallcap mutual funds score big with old-economy stock bets",
-      "desc": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms",
-      "pubDate": "Mon, 30 Nov 2026 11:30:01 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Warm hub expecting more users after energy bill rise",
-      "desc": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 05:57:57 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "SC Agrotech's digital wellness platform to go live on Nov 27",
-      "desc": "SC Agrotech will unveil its innovative browser-based platform, SC Health Suite, dedicated to promoting wellness. This user-friendly platform features 15 tools for health monitoring, allowing users to assess heart rate, track sleep patterns, and more seamlessly through their smartphones, eliminating the need for extra equipment. SC Agrotech is also looking to integrate this platform into corporate wellness initiatives and healthcare provider services, reinforcing their digital expansion commitment.",
-      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/sc-agrotechs-digital-wellness-platform-to-go-live-on-nov-27/articleshow/136283429.cms",
-      "pubDate": "Mon, 30 Nov 2026 11:16:15 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Account disabling was mistake, not linked to Gemini and Antigravity: Google",
-      "desc": "US-based technology giant Google on Monday said that a temporary account disabling incident resulted from a security system error and was unrelated to the use of its AI products, including Gemini and Antigravity.",
-      "link": "https://economictimes.indiatimes.com/tech/technology/account-disabling-was-mistake-not-linked-to-gemini-and-antigravity-google/articleshow/136283348.cms",
-      "pubDate": "Mon, 30 Nov 2026 11:11:30 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts",
-      "desc": "According to TET, Taiwanese prosecutors said on November 20 that a Chinese online operations team had created around 20,000 Facebook accounts posing as Taiwanese citizens. Some of these accounts were allegedly used to promote a local political candidate and publish posts criticising US military action.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts/articleshow/136282470.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:32:12 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-stock-price-today-live-30-nov-2026/liveblog/136282020.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:07:22 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "ITC Share Price Live Updates: ITC Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-share-price-live-30-nov-2026/liveblog/136282018.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:07:14 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:56 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-stock-price-live-updates-30-nov-2026/liveblog/136282012.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:53 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
-      "desc": "The comments in a press conference by Vincent Liu, a spokesperson for Gigabyte, which assembles Nvidia chips into servers, come amid mounting scrutiny of the diversion of restricted Nvidia chips to China.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:44 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "TCS Share Price Highlights: TCS Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tcs-stock-price-today-live-30-nov-2026/liveblog/136282009.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:43 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Nestle India Share Price Highlights: Nestle India Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-today-live-updates-30-nov-2026/liveblog/136282008.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:41 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-steel-stock-price-live-updates-30-nov-2026/liveblog/136281999.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-share-price-live-updates-30-nov-2026/liveblog/136281998.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:27 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-stock-price-today-live-30-nov-2026/liveblog/136281997.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:26 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Hero MotoCorp Share Price Highlights: Hero MotoCorp Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hero-motocorp-share-price-today-live-30-nov-2026/liveblog/136281995.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:24 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "M&amp;M Share Price Highlights: M&amp;M Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/mm-stock-price-live-updates-30-nov-2026/liveblog/136281988.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:16 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-live-updates-30-nov-2026/liveblog/136281986.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:13 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finance-stock-price-live-updates-30-nov-2026/liveblog/136281985.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:13 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "RIL Share Price Highlights: RIL Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ril-share-price-live-updates-30-nov-2026/liveblog/136281976.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:03 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Cipla Share Price Highlights: Cipla Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-live-30-nov-2026/liveblog/136281971.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:00 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Hindalco Share Price Highlights: Hindalco Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-share-price-live-updates-30-nov-2026/liveblog/136281970.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:06:00 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281963.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:51 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-today-live-30-nov-2026/liveblog/136281961.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:48 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Titan Company Share Price Highlights: Titan Company Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/titan-company-share-price-today-live-updates-30-nov-2026/liveblog/136281960.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:48 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Sun Pharma Share Price Highlights: Sun Pharma Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-30-nov-2026/liveblog/136281959.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:47 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Infosys Share Price Highlights: Infosys Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-updates-30-nov-2026/liveblog/136281953.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:37 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Power Grid Share Price Highlights: Power Grid Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/power-grid-share-price-today-live-updates-30-nov-2026/liveblog/136281948.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:31 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-share-price-today-live-updates-30-nov-2026/liveblog/136281947.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:31 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "ONGC Share Price Highlights: ONGC Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281946.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-30-nov-2026/liveblog/136281944.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-share-price-live-30-nov-2026/liveblog/136281933.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:24 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "UPL Share Price Highlights: UPL Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/upl-share-price-today-live-30-nov-2026/liveblog/136281928.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-30-nov-2026/liveblog/136281927.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281926.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "SBI Share Price Highlights: SBI Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-share-price-live-30-nov-2026/liveblog/136281916.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:10 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "SBI Life Share Price Highlights: SBI Life Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-stock-price-live-updates-30-nov-2026/liveblog/136281914.cms",
-      "pubDate": "Mon, 30 Nov 2026 10:05:06 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "RBI Policy Meeting: 50 bps December rate hike could trigger bond volatility, shift foreign flows, SBI Research says",
-      "desc": "The Reserve Bank of India's possible 50 basis points increase in the repo rate is likely to affect bond yields significantly, according to SBI Research. This adjustment may lead foreign investors to pivot from equities to debt instruments due to prevailing market volatility. SBI Research predicts a terminal repo rate of 6 percent, highlighting the importance of transparent communication from the central bank to prevent misunderstandings among investors.",
-      "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
-      "pubDate": "Mon, 30 Nov 2026 09:40:32 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Sustained government capex crucial to support domestic demand amid global headwinds: EY Report",
-      "desc": "Sustaining government capital expenditure is crucial for maintaining domestic demand while export demand remains strong. Capital expenditure growth has slowed compared to the previous year, prompting the need for continued investment. The report highlights a higher government fiscal deficit during the first half of FY27, emphasizing the importance of spending. Private sector activity shows positive signs, with improved manufacturing and services indices reported.",
-      "link": "https://economictimes.indiatimes.com/news/economy/finance/government-capital-expenditure-vital-for-economic-growth-amid-global-uncertainties-ey-report/articleshow/136279718.cms",
-      "pubDate": "Mon, 30 Nov 2026 08:26:56 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Australia's financial system faces rising risks from AI, central banker says",
-      "desc": "Australia's financial system faces rising operational risks as advances in AI enable more cyberattacks that could trigger broader financial stress, Clare Noone, deputy head of financial stability at the central bank, said on Monday.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australias-financial-system-faces-rising-risks-from-ai-central-banker-says/articleshow/136279939.cms",
-      "pubDate": "Mon, 30 Nov 2026 08:25:12 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "European opposition mounts to AI data centre boom",
-      "desc": "From her back garden in the Irish town of Naas, Louise Finnegan looks out onto green fields where US tech giant Microsoft wants to build a data centre. Later, looking out of her living room window towards the fields beyond her garden hedge, \"The data centres are literally in our back gardens.\" pmu-bur/jkb/tw",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/european-opposition-mounts-to-ai-data-centre-boom/articleshow/136279866.cms",
-      "pubDate": "Mon, 30 Nov 2026 08:22:35 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-      "desc": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 00:20:52 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-      "desc": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 30 Nov 2026 00:02:13 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-11-30T20:56:46.436Z",
+    "generatedAt": "2026-12-01T09:48:58.796Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
       {
         "symbol": "NIFTY 50",
-        "price": 26150.55,
-        "change": 543.35,
-        "changePct": 2.12,
-        "timestamp": "2026-11-30T20:56:45.802Z",
+        "price": 25989.7,
+        "change": -160.85,
+        "changePct": -0.61,
+        "timestamp": "2026-12-01T09:48:58.385Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 85021.02,
-        "change": 1681.77,
-        "changePct": 2.02,
-        "timestamp": "2026-11-30T20:56:45.944Z",
+        "price": 84646.79,
+        "change": -374.23,
+        "changePct": -0.44,
+        "timestamp": "2026-12-01T09:48:58.492Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "NIFTY BANK",
-        "price": 64787.15,
-        "change": 1746.25,
-        "changePct": 2.77,
-        "timestamp": "2026-11-30T20:56:46.046Z",
+        "price": 64437.45,
+        "change": -349.7,
+        "changePct": -0.54,
+        "timestamp": "2026-12-01T09:48:58.571Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 92.29,
-        "change": -0.69,
-        "changePct": -0.74,
-        "timestamp": "2026-11-30T20:56:46.141Z",
+        "price": 92.47,
+        "change": 0.18,
+        "changePct": 0.2,
+        "timestamp": "2026-12-01T09:48:58.633Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 108501,
-        "change": -350,
-        "changePct": -0.32,
-        "timestamp": "2026-11-30T20:56:46.238Z",
+        "price": 109465,
+        "change": 482,
+        "changePct": 0.44,
+        "timestamp": "2026-12-01T09:48:58.704Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 128420,
-        "change": -1252,
-        "changePct": -0.97,
-        "timestamp": "2026-11-30T20:56:46.339Z",
+        "price": 131896,
+        "change": 2806,
+        "changePct": 2.17,
+        "timestamp": "2026-12-01T09:48:58.764Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7642,
-        "change": -26,
-        "changePct": -0.34,
-        "timestamp": "2026-11-30T20:56:46.436Z",
+        "price": 7704,
+        "change": 84,
+        "changePct": 1.1,
+        "timestamp": "2026-12-01T09:48:58.796Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
