@@ -1,95 +1,235 @@
 {
-  "generatedAt": "2026-12-04T16:42:37.111Z",
+  "generatedAt": "2026-12-04T23:40:16.350Z",
   "articles": [
     {
-      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-      "desc": "Haunted by October 7, the Gaza war and domestic division, Israel&#039;s longest-serving leader faces his toughest reckoning.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 16:16:53 +0000",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "desc": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "pubDate": "2026-12-04T17:57:28-05:00",
       "image": "",
-      "source": "Al Jazeera",
+      "source": "The Verge",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
-      "desc": "In a noteworthy shift, withdrawal requests for the Blackstone Private Credit Fund saw a minor decline in the fourth quarter's tender offer, with investors looking to redeem approximately 9% of shares compared to the previous quarter's 10%. As the world's largest private credit fund at $74.5 billion, BCRED signals a broader trend of decreasing withdrawal pressures in the private credit market, reflecting a stabilizing sentiment post-market fluctuations.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms",
-      "pubDate": "Fri, 04 Dec 2026 21:29:42 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
-      "desc": "The US Securities and Exchange Commission charged Nasdaq for not adhering to its listing rules. This charge involved over 50 microcap IPO applications that faced scrutiny for volatility risks. Nasdaq reportedly had prior knowledge of concerning trading activities related to some of the companies. The exchange has settled by agreeing to pay an $8 million civil penalty without admitting wrongdoing.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
-      "pubDate": "Fri, 04 Dec 2026 21:28:06 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-      "desc": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 15:30:01 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "desc": "Economists had expected the economy to add 90,000 in the month.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 14:59:42 GMT",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
-      "desc": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies then experienced volatile trading, raising concerns about possible market manipulation. Nasdaq stated it did not admit wrongdoing and disputes the SEC's findings.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
-      "pubDate": "Fri, 04 Dec 2026 20:26:19 +0530",
+      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "desc": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+      "desc": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual withdrawal from the crypto space without major disruptions. Although the stablecoin market has expanded swiftly, it is still modest when compared to the extensive $7 trillion Treasury market.",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
+      "pubDate": "Sat, 05 Dec 2026 02:15:00 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
-      "desc": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval will also be sought for changes in the Memorandum of Association. Additionally, the board discussed the appointment of Jatin Kumar Nayak as Chairman and Managing Director.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
-      "pubDate": "Fri, 04 Dec 2026 20:01:16 +0530",
+      "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff",
+      "desc": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the firm’s considerable debt. With $1.4 billion in bonds maturing in 2027, the company's refinancing outlook remains bleak, further compounded by rising bond yields that illustrate investor anxiety over its financial health.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms",
+      "pubDate": "Sat, 05 Dec 2026 02:10:36 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
-      "desc": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits effectively. Investments made prior to April 1, 2017, still enjoy protections under these amendments. Assessing Officers may only examine residency claims under specific circumstances with appropriate approvals. This amendment aims to enhance clarity and reduce unnecessary scrutiny for foreign investors.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
-      "pubDate": "Fri, 04 Dec 2026 19:59:07 +0530",
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "desc": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:33:25 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+      "desc": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unprecedented levels, raising alarm among investors. The company's stock took a significant hit, plummeting to its lowest price point in over three years.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+      "pubDate": "Sat, 05 Dec 2026 01:53:42 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-      "desc": "Haunted by October 7, the Gaza war and domestic division, Israel&#039;s longest-serving leader faces his toughest reckoning.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 16:16:53 +0000",
+      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "desc": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:05:19 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "desc": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "pubDate": "2026-12-04T18:32:35-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "desc": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "pubDate": "2026-12-04T17:57:28-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 21:13:36 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "desc": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
+    },
+    {
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "desc": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:51:29 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+      "desc": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual withdrawal from the crypto space without major disruptions. Although the stablecoin market has expanded swiftly, it is still modest when compared to the extensive $7 trillion Treasury market.",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
+      "pubDate": "Sat, 05 Dec 2026 02:15:00 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff",
+      "desc": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the firm’s considerable debt. With $1.4 billion in bonds maturing in 2027, the company's refinancing outlook remains bleak, further compounded by rising bond yields that illustrate investor anxiety over its financial health.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms",
+      "pubDate": "Sat, 05 Dec 2026 02:10:36 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "desc": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:33:25 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+      "desc": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unprecedented levels, raising alarm among investors. The company's stock took a significant hit, plummeting to its lowest price point in over three years.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+      "pubDate": "Sat, 05 Dec 2026 01:53:42 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "desc": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:05:19 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "desc": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 19:29:18 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "desc": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "pubDate": "2026-12-04T13:45:03-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "desc": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 18:26:00 GMT",
+      "image": "",
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Race to find new home for town centre post office",
+      "desc": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close.",
+      "link": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 18:04:45 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
@@ -120,16 +260,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-      "desc": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 15:30:01 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Jensen Huang’s testimony does not compute",
@@ -202,27 +332,7 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "The Kindle is finally a great gadget",
-      "desc": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) [&#8230;]",
-      "link": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "pubDate": "2026-12-04T09:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "desc": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "pubDate": "2026-12-04T08:57:34-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Nasdaq tumbles 500 pts, S&amp;P drops 1% as Nvidia, OpenAI fuel fresh AI jitters: Stock Market Live Updates",
+      "title": "US market records sharp drop as Nvidia sparks fresh AI worries: Stock Market Highlights",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
       "pubDate": "Fri, 04 Dec 2026 18:56:12 +0530",
@@ -240,16 +350,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "desc": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 13:17:20 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
@@ -332,24 +432,14 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
-      "desc": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 12:27:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
       "desc": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
       "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 04 Dec 2026 12:17:21 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
@@ -360,26 +450,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-      "desc": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 12:02:10 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "desc": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "pubDate": "2026-12-04T07:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
@@ -402,16 +472,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Googlebooks now let you remap Caps Lock",
-      "desc": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the [&#8230;]",
-      "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-      "pubDate": "2026-12-04T06:02:49-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
       "desc": "The Indian rupee closed nearly unchanged against the dollar following a larger than expected rate hike. The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6%. This decision reflected ongoing inflationary pressures and an open-ended policy path moving forward. Economists now anticipate upcoming US non-farm payroll data that could impact Federal Reserve rate hike expectations.",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms",
@@ -420,16 +480,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
-      "desc": "UK and France say &#039;transcript&#039; of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 10:24:28 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Bitcoin hits two-year low over AI encryption fears",
@@ -832,36 +882,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-share-price-today-live-updates-04-dec-2026/liveblog/136440381.cms",
-      "pubDate": "Fri, 04 Dec 2026 10:02:11 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-share-price-today-live-updates-04-dec-2026/liveblog/136440380.cms",
-      "pubDate": "Fri, 04 Dec 2026 10:02:11 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/apollo-hospital-share-price-live-updates-04-dec-2026/liveblog/136440378.cms",
-      "pubDate": "Fri, 04 Dec 2026 10:02:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
       "title": "LIVE | RBI Governor Sanjay Malhotra delivers monetary Policy statement",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/news/economy/policy/live-rbi-governor-sanjay-malhotra-delivers-monetary-policy-statement/videoshow/136440312.cms",
@@ -960,80 +980,10 @@
       "source": "BBC News",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "desc": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
-      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "pubDate": "2026-12-03T19:06:25-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 22:51:27 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Licence fee decision will be made with cost of living in mind, PM says",
-      "desc": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 21:29:18 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
-      "desc": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Previous attempts to finalize the deal were impacted by changing circumstances in the US policy framework. Goyal emphasized the importance of obtaining a preferential rate of duty for Indian goods. Additionally, India has finalized a free trade agreement with the EU, which is expected to be signed soon.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
-      "pubDate": "Fri, 04 Dec 2026 00:46:48 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-      "desc": "A guide to how your tax bill will affected by the latest Scottish government budget.",
-      "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 19:07:34 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "desc": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 18:53:03 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "desc": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 17:49:22 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-04T16:42:37.111Z",
+    "generatedAt": "2026-12-04T23:40:16.350Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -1042,7 +992,7 @@
         "price": 25698.9,
         "change": 50.4,
         "changePct": 0.2,
-        "timestamp": "2026-12-04T16:42:36.784Z",
+        "timestamp": "2026-12-04T23:40:16.004Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -1050,7 +1000,7 @@
         "price": 83796.94,
         "change": 429.57,
         "changePct": 0.52,
-        "timestamp": "2026-12-04T16:42:36.845Z",
+        "timestamp": "2026-12-04T23:40:16.073Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -1058,7 +1008,7 @@
         "price": 64118.75,
         "change": 843.05,
         "changePct": 1.33,
-        "timestamp": "2026-12-04T16:42:36.897Z",
+        "timestamp": "2026-12-04T23:40:16.141Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -1066,33 +1016,33 @@
         "price": 92.96,
         "change": 0.09,
         "changePct": 0.09,
-        "timestamp": "2026-12-04T16:42:36.956Z",
+        "timestamp": "2026-12-04T23:40:16.196Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 112825,
-        "change": 123,
-        "changePct": 0.11,
-        "timestamp": "2026-12-04T16:42:37.006Z",
+        "price": 114173,
+        "change": 1470,
+        "changePct": 1.3,
+        "timestamp": "2026-12-04T23:40:16.240Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 137392,
-        "change": -1234,
-        "changePct": -0.89,
-        "timestamp": "2026-12-04T16:42:37.061Z",
+        "price": 138976,
+        "change": 350,
+        "changePct": 0.25,
+        "timestamp": "2026-12-04T23:40:16.303Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7705,
-        "change": -138,
-        "changePct": -1.75,
-        "timestamp": "2026-12-04T16:42:37.111Z",
+        "price": 7722,
+        "change": -120,
+        "changePct": -1.53,
+        "timestamp": "2026-12-04T23:40:16.350Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
