@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-05T22:56:49.278Z",
+  "generatedAt": "2026-12-06T03:47:40.848Z",
   "articles": [
+    {
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "desc": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "pubDate": "Sun, 06 Dec 2026 02:28:16 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "desc": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 00:04:01 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "desc": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country&#039;s highest court.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "desc": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "pubDate": "Sat, 05 Dec 2026 23:39:45 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "desc": "IRGC&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "pubDate": "Sat, 05 Dec 2026 23:34:18 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
       "desc": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
@@ -32,54 +82,64 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Is Iran’s influence weakening in Iraq?",
-      "desc": "Drive for state control of oil and arms rises tension with Tehran.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 20:06:41 +0000",
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "desc": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "pubDate": "Sun, 06 Dec 2026 02:28:16 +0000",
       "image": "",
       "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "desc": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 00:57:49 GMT",
+      "image": "",
+      "source": "BBC News",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-      "desc": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 19:56:43 +0000",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "desc": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 00:04:01 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "desc": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country&#039;s highest court.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-      "desc": "Hasan’s execution was the US military’s first by firing squad since 1945.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 19:24:53 +0000",
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "desc": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "pubDate": "Sat, 05 Dec 2026 23:39:45 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 19:04:15 GMT",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "desc": "IRGC&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "pubDate": "Sat, 05 Dec 2026 23:34:18 +0000",
       "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
-      "desc": "According to data from Vested Finance, 11 S&amp;P 500 stocks have generated returns ranging from 110.66% to 759.07% in 2026.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
-      "pubDate": "Sat, 05 Dec 2026 15:04:37 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
@@ -150,16 +210,6 @@
       "source": "The Verge",
       "section": "technology",
       "sectionLabel": "Technology"
-    },
-    {
-      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-      "desc": "Hasan’s execution was the US military’s first by firing squad since 1945.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 19:24:53 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -390,70 +440,10 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-      "desc": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges such as US tariffs and global tensions, India's economic strength may bolster this recovery. However, risks like soaring oil prices and inflation could hinder this positive outlook.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
-      "pubDate": "Sat, 05 Dec 2026 09:17:38 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "earnings-calls",
-      "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-      "desc": "Next week, the Federal Reserve is expected to raise interest rates to combat high inflation pressures. The stock market has faced volatility, especially in AI-related shares, which have started to raise doubts. Recent economic indicators suggest a cautious approach by investors as they await further Federal Reserve signals. Federal Reserve Chair Kevin Warsh's comments will be closely monitored for insights into future rate hikes.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
-      "pubDate": "Sat, 05 Dec 2026 09:13:11 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 02:34:15 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 02:08:26 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "desc": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 01:32:28 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "desc": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "pubDate": "2026-12-04T18:32:35-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-05T22:56:49.278Z",
+    "generatedAt": "2026-12-06T03:47:40.848Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -462,7 +452,7 @@
         "price": 25698.9,
         "change": 50.4,
         "changePct": 0.2,
-        "timestamp": "2026-12-05T22:56:48.998Z",
+        "timestamp": "2026-12-06T03:47:40.043Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -470,7 +460,7 @@
         "price": 83796.94,
         "change": 429.54,
         "changePct": 0.52,
-        "timestamp": "2026-12-05T22:56:49.034Z",
+        "timestamp": "2026-12-06T03:47:40.212Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -478,7 +468,7 @@
         "price": 64118.75,
         "change": 843.05,
         "changePct": 1.33,
-        "timestamp": "2026-12-05T22:56:49.079Z",
+        "timestamp": "2026-12-06T03:47:40.312Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -486,7 +476,7 @@
         "price": 92.98,
         "change": 0.11,
         "changePct": 0.11,
-        "timestamp": "2026-12-05T22:56:49.130Z",
+        "timestamp": "2026-12-06T03:47:40.413Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -494,7 +484,7 @@
         "price": 113097,
         "change": 371,
         "changePct": 0.33,
-        "timestamp": "2026-12-05T22:56:49.182Z",
+        "timestamp": "2026-12-06T03:47:40.577Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
@@ -503,7 +493,7 @@
         "price": 137879,
         "change": -777,
         "changePct": -0.56,
-        "timestamp": "2026-12-05T22:56:49.231Z",
+        "timestamp": "2026-12-06T03:47:40.670Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
@@ -512,7 +502,7 @@
         "price": 7731,
         "change": -113,
         "changePct": -1.43,
-        "timestamp": "2026-12-05T22:56:49.278Z",
+        "timestamp": "2026-12-06T03:47:40.848Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
