@@ -1,95 +1,325 @@
 {
-  "generatedAt": "2026-12-08T16:22:00.359Z",
+  "generatedAt": "2026-12-09T02:21:09.605Z",
   "articles": [
     {
-      "title": "Venture Catalysts launches Rs 300-cr listed equities investment fund",
-      "desc": "Venture Catalysts has introduced Ashv Holdings, a Rs 300-crore alternative investment fund focused on listed equities. This fund is its first venture into public markets following a decade in private investment. Ashv Holdings will invest primarily in small- and micro-cap companies, aiming to build a robust portfolio of 20-25 high-conviction stocks. InVed Research will provide research support and portfolio construction for the fund.",
-      "link": "https://economictimes.indiatimes.com/markets/aif-pms/venture-catalysts-launches-rs-300-cr-listed-equities-investment-fund/articleshow/136567141.cms",
-      "pubDate": "Tue, 08 Dec 2026 21:29:25 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-      "desc": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:51:59 +0000",
+      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+      "desc": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 02:02:52 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-      "desc": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:39:31 +0000",
+      "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+      "desc": "US Treasury Secretary Scott Bessent says the world can live without Iranian oil.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 01:54:20 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "India-Canada CEPA to target $50 billion trade by 2030, MEA says New Delhi eyes long-term LNG, LPG supply deals",
-      "desc": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA) to expand trade and achieve a bilateral trade target of $50 billion by 2030, the Ministry of External Affairs said on Tuesday.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-to-target-50-billion-trade-by-2030-mea-says-new-delhi-eyes-long-term-lng-lpg-supply-deals/articleshow/136565642.cms",
-      "pubDate": "Tue, 08 Dec 2026 20:56:23 +0530",
+      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+      "desc": "India is seeking a significant investment commitment from Canada in exchange for better access to its agricultural market. Prime Minister Narendra Modi's upcoming visit may facilitate the conclusion of the Comprehensive Economic Partnership Agreement. The countries are also discussing zero-duty imports for Canadian lentils and yellow peas. Furthermore, talks are ongoing regarding other sectors, including defense and security agreements.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/articleshow/136577008.cms",
+      "pubDate": "Wed, 09 Dec 2026 06:35:28 +0530",
       "image": "",
       "source": "Economic Times Economy",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Could China hold the key to ending the Russia-Ukraine war?",
-      "desc": "Could China hold the key to ending the Russia-Ukraine war?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:25:05 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
-      "desc": "Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
-      "pubDate": "Tue, 08 Dec 2026 20:50:14 +0530",
+      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+      "desc": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+      "pubDate": "Wed, 09 Dec 2026 06:21:02 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Indonesia’s military evacuates thousands from Papua after riots",
-      "desc": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:04:42 +0000",
+      "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+      "desc": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 00:02:21 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "UN Security Council demands end to attacks on hospitals in war",
-      "desc": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:00:12 +0000",
+      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "desc": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "desc": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "pubDate": "2026-12-08T11:00:00-05:00",
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "desc": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 21:09:23 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "A data center trade group set new standards for companies",
+      "desc": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "pubDate": "2026-12-08T13:46:52-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+      "desc": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 02:02:52 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+      "desc": "US Treasury Secretary Scott Bessent says the world can live without Iranian oil.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 01:54:20 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "desc": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 01:52:49 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+      "desc": "Several front pages discuss BBC funding and many have pictures of Dame Helen Mirren being honoured.",
+      "link": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 01:10:04 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+      "desc": "India is seeking a significant investment commitment from Canada in exchange for better access to its agricultural market. Prime Minister Narendra Modi's upcoming visit may facilitate the conclusion of the Comprehensive Economic Partnership Agreement. The countries are also discussing zero-duty imports for Canadian lentils and yellow peas. Furthermore, talks are ongoing regarding other sectors, including defense and security agreements.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/articleshow/136577008.cms",
+      "pubDate": "Wed, 09 Dec 2026 06:35:28 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+      "desc": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+      "pubDate": "Wed, 09 Dec 2026 06:21:02 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+      "desc": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 00:02:21 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "desc": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 00:00:11 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "A resurgence for the soap that grows on trees",
+      "desc": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 00:00:08 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "desc": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "desc": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 23:21:10 GMT",
+      "image": "",
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "pubDate": "2026-12-08T16:31:00-05:00",
       "image": "",
       "source": "The Verge",
       "section": "technology",
       "sectionLabel": "Technology"
+    },
+    {
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "desc": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 21:09:23 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Tech Life",
+      "desc": "AI is helping to provide essential government services to the people of Ukraine.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 21:00:00 GMT",
+      "image": "",
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "desc": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "pubDate": "2026-12-08T15:31:25-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Prince William serves beers at Christmas market in Birmingham",
+      "desc": "The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.",
+      "link": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 20:21:34 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "desc": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "pubDate": "2026-12-08T14:40:46-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "desc": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer [&#8230;]",
+      "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "pubDate": "2026-12-08T14:23:46-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "desc": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "A data center trade group set new standards for companies",
+      "desc": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "pubDate": "2026-12-08T13:46:52-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "desc": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "pubDate": "2026-12-08T13:21:20-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "desc": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "desc": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 17:18:43 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "desc": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 16:56:50 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Venture Catalysts launches Rs 300-cr listed equities investment fund",
@@ -100,16 +330,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-      "desc": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:51:59 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
@@ -122,16 +342,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-      "desc": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:39:31 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "India-Canada CEPA to target $50 billion trade by 2030, MEA says New Delhi eyes long-term LNG, LPG supply deals",
       "desc": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA) to expand trade and achieve a bilateral trade target of $50 billion by 2030, the Ministry of External Affairs said on Tuesday.",
       "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-to-target-50-billion-trade-by-2030-mea-says-new-delhi-eyes-long-term-lng-lpg-supply-deals/articleshow/136565642.cms",
@@ -140,16 +350,6 @@
       "source": "Economic Times Economy",
       "section": "indian-economy",
       "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Could China hold the key to ending the Russia-Ukraine war?",
-      "desc": "Could China hold the key to ending the Russia-Ukraine war?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:25:05 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
@@ -162,76 +362,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Indonesia’s military evacuates thousands from Papua after riots",
-      "desc": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:04:42 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "UN Security Council demands end to attacks on hospitals in war",
-      "desc": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:00:12 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "desc": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 15:00:06 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-      "desc": "Iran says it is still committed to its civilian nuclear programme while reiterating openness to diplomacy.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:33:38 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Amazon’s testing delivery robots that will carry packages to your door",
-      "desc": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus [&#8230;]",
-      "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-      "pubDate": "2026-12-08T09:30:34-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
-      "desc": "Former British diplomat Craig Murray has shared a video showing him smoking shisha at Iran’s port of Bandar Abbas.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 14:09:07 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Roblox’s AI game-making tool is rolling out in the US",
-      "desc": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings. Roblox announced Build earlier this year, initially making it [&#8230;]",
-      "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-      "pubDate": "2026-12-08T09:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "'Don't go without', says council in festive food offer",
       "desc": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
       "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&amp;at_campaign=rss",
@@ -242,16 +372,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-      "desc": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-      "pubDate": "Tue, 08 Dec 2026 13:43:34 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
       "desc": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
       "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&amp;at_campaign=rss",
@@ -260,16 +380,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "The Verge’s 2026 in review",
-      "desc": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
-      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "pubDate": "2026-12-08T08:35:49-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "SC Agrotech to raise up to Rs 300 crore for business expansion",
@@ -302,16 +412,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Household levy being considered for BBC funding, minister confirms",
-      "desc": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
-      "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 12:39:40 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
       "title": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
       "desc": "Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting continued weakness across several market segments.",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms",
@@ -340,16 +440,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "desc": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "pubDate": "2026-12-08T06:35:34-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "India to release bulk whisky held in trade tariff row",
@@ -562,7 +652,7 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "US stocks edge higher after AI-led drop; Nvidia gains: Stock Market Live Updates",
+      "title": "US stocks end higher as big technology companies shake off a two-day sell-off: Stock Market Live Updates",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms",
       "pubDate": "Tue, 08 Dec 2026 08:51:15 +0530",
@@ -620,130 +710,10 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
-      "desc": "India's retail inflation is estimated to have risen to 6.33% in November from 6.09% in October, driven by higher food prices, according to Union Bank of India. The report expects inflation to remain at 6.3% through the third and fourth quarters of FY27, potentially complicating the RBI's policy outlook.",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms",
-      "pubDate": "Tue, 08 Dec 2026 07:43:27 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield",
-      "desc": "Adani Enterprises is set to open its fourth public issue of non-convertible debentures on December 9. The company aims to raise ₹1,000 crore with effective annual yields up to 9.25%. This issue features a base size of ₹500 crore and an option for additional ₹500 crore in oversubscription. The NCDs will offer six series with various maturities and interest-payment options.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms",
-      "pubDate": "Tue, 08 Dec 2026 07:40:46 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Wall Street extends the trading day, faces test of overnight liquidity",
-      "desc": "Wall Street's new venture into 23-hour trading days is set to reshape how investors engage with the market. This revolutionary move enables quicker reactions to breaking news, hinting at a global trend toward continuous trading. While initial results from Asia show high interest in US stocks during off-hours, experts caution that maintaining liquidity will be crucial for long-term viability.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-extends-the-trading-day-faces-test-of-overnight-liquidity/articleshow/136545707.cms",
-      "pubDate": "Tue, 08 Dec 2026 07:39:48 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
-      "desc": "The Australian dollar is on a downward trajectory as traders await crucial announcements from the Reserve Bank of Australia and the Federal Reserve. A new survey highlights that Australian business conditions are now at their lowest since the pandemic, affecting market sentiment considerably. Speculation suggests that the Reserve Bank will maintain its interest rate at 4.85% in today's discussions.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms",
-      "pubDate": "Tue, 08 Dec 2026 07:38:53 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "desc": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 02:05:35 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Gold holds steady as investors await Fed decision",
-      "desc": "Gold prices experienced a slight stabilization in early Asian trading following a recent surge. Investors are keenly anticipating the Federal Reserve's interest rate decision scheduled for Wednesday. Spot gold remained close to its previous high, while US gold futures also showed minor gains. Recent data indicated a decline in US employment figures, raising concerns about the economy.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms",
-      "pubDate": "Tue, 08 Dec 2026 07:34:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Stock Market Live Updates: Nifty gains over 100 points on expiry day, but Sensex tanks 600 points in CAS",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms",
-      "pubDate": "Tue, 08 Dec 2026 07:05:52 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "More than 10,000 homes built on flood-risk land this year",
-      "desc": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 01:30:12 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
-      "desc": "Asian stocks fell for a third consecutive day as Nvidia's issues raised concerns about the artificial intelligence sector. Wall Street benchmarks also retreated, with Nvidia declining and Tesla dropping significantly after merger talks ended. Economic uncertainty remains high, especially with upcoming Federal Reserve decisions impacting market stability. Japan's economy contracted more than expected, and its currency showed slight strength against the dollar.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
-      "pubDate": "Tue, 08 Dec 2026 06:25:15 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Social media to be banned for under-16s from May",
-      "desc": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 22:30:03 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "desc": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 21:16:30 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
-      "desc": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Notable incidents included a battery maker in South Korea halting production and a Japanese firm withdrawing its IPO. Additionally, South Africa's logistics operator faced port operation suspensions as a result of cyberattacks over the weekend. Concerns are rising about the sophistication of these attacks amid technological advancements.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms",
-      "pubDate": "Tue, 08 Dec 2026 00:01:57 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-08T16:22:00.359Z",
+    "generatedAt": "2026-12-09T02:21:09.605Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -752,7 +722,7 @@
         "price": 25935.35,
         "change": 14.15,
         "changePct": 0.06,
-        "timestamp": "2026-12-08T16:21:59.929Z",
+        "timestamp": "2026-12-09T02:21:08.981Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -760,7 +730,7 @@
         "price": 84539.02,
         "change": 60.89,
         "changePct": 0.07,
-        "timestamp": "2026-12-08T16:22:00.005Z",
+        "timestamp": "2026-12-09T02:21:09.124Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -768,41 +738,41 @@
         "price": 64155.65,
         "change": -109.95,
         "changePct": -0.17,
-        "timestamp": "2026-12-08T16:22:00.087Z",
+        "timestamp": "2026-12-09T02:21:09.222Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
         "price": 92.53,
-        "change": -0.19,
-        "changePct": -0.2,
-        "timestamp": "2026-12-08T16:22:00.140Z",
+        "change": 0,
+        "changePct": 0,
+        "timestamp": "2026-12-09T02:21:09.316Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 113038,
-        "change": 443,
-        "changePct": 0.39,
-        "timestamp": "2026-12-08T16:22:00.221Z",
+        "price": 112258,
+        "change": -702,
+        "changePct": -0.62,
+        "timestamp": "2026-12-09T02:21:09.416Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 134362,
-        "change": 306,
-        "changePct": 0.23,
-        "timestamp": "2026-12-08T16:22:00.275Z",
+        "price": 134005,
+        "change": -913,
+        "changePct": -0.68,
+        "timestamp": "2026-12-09T02:21:09.509Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7538,
-        "change": -11,
-        "changePct": -0.15,
-        "timestamp": "2026-12-08T16:22:00.359Z",
+        "price": 7625,
+        "change": 11,
+        "changePct": 0.15,
+        "timestamp": "2026-12-09T02:21:09.605Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
