@@ -1,111 +1,641 @@
 {
-  "generatedAt": "2026-12-09T16:07:01.884Z",
+  "generatedAt": "2026-12-10T06:37:08.751Z",
   "articles": [
     {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "desc": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:57:11 GMT",
+      "title": "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
+      "desc": "SEALSQ shares surged 29% after signing long-term technology and supply agreements with Texas Instruments, potentially generating $50 million in revenue over seven years through post-quantum cryptography semiconductor solutions.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sealsq-shares-surge-29-on-texas-instruments-deal-7-things-to-know-about-laes-stock/slideshow/136612550.cms",
+      "pubDate": "Thu, 10 Dec 2026 11:17:48 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Inventiva stock crashes 84%: What went wrong with its MASH drug trial?",
+      "desc": "Inventiva shares plunged 84% after unreliable liver biopsy assessments delayed Phase III trial results for its MASH drug candidate lanifibranor, raising concerns over regulatory prospects, funding requirements and financial stability.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/inventiva-stock-crashes-84-what-went-wrong-with-its-mash-drug-trial/slideshow/136612062.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:54:55 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Indian bonds lose steam ahead of new 10-year supply",
+      "desc": "Indian government bonds saw an initial uptick but soon stabilized ahead of the anticipated 10-year bond auction. The benchmark yield for the 6.94% 2036 India bond climbed to 7.259%, highlighting previous two-week lows. Traders are exercising caution due to liquidity challenges and the Reserve Bank of India's absence of supportive measures.",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:44:51 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+      "desc": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 05:06:15 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28",
+      "desc": "Nuvama identifies 11 stocks that could offer dividend yields of over 3.5% in FY28, backed by low business cyclicality, improving free cash flow and ongoing capital expenditure cycles.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/dividend-stocks-nuvama-lists-11-stocks-that-can-offer-good-dividend-comfort-in-fy28/slideshow/136612522.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:33:58 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+      "desc": "Analysts say the row reflects longstanding tensions, heightened by the US-Israel war on Iran.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 05:03:17 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "India-EU FTA benefits hinge on exporters meeting European standards: Deloitte",
+      "desc": "The India-European Union free trade agreement is expected to provide significant opportunities for Indian businesses. Exporters will need to comply with European standards and regulatory requirements to benefit from this pact. The focus on product-specific regulations, sustainability, and Digital Product Passports is crucial for market access. Government support and sector-specific initiatives will enhance awareness among Indian MSMEs.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-benefits-hinge-on-exporters-meeting-european-standards-deloitte/articleshow/136611207.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:29:58 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+      "desc": "Broadcom designs custom AI processors for large cloud companies and AI labs. It also makes the networking chips that link those processors inside data centers.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/articleshow/136610705.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:54:48 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Can you trim your Christmas food bill?",
+      "desc": "With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune.",
+      "link": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 06:19:52 GMT",
       "image": "",
       "source": "BBC Business",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
-      "title": "Does the world still need OPEC?",
-      "desc": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:41:33 +0000",
+      "title": "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
+      "desc": "SEALSQ shares surged 29% after signing long-term technology and supply agreements with Texas Instruments, potentially generating $50 million in revenue over seven years through post-quantum cryptography semiconductor solutions.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sealsq-shares-surge-29-on-texas-instruments-deal-7-things-to-know-about-laes-stock/slideshow/136612550.cms",
+      "pubDate": "Thu, 10 Dec 2026 11:17:48 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "AI exposes weakness in existing encryption algorithms; India must move to quantum-safe systems:  C-DOT CEO",
+      "desc": "Artificial intelligence (AI) is increasingly capable of identifying weaknesses in existing encryption algorithms, making the transition to quantum-safe cybersecurity systems urgent, Centre for Development of Telematics (C-DOT)in an exclusive interview.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms",
+      "pubDate": "Thu, 10 Dec 2026 11:05:02 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Inventiva stock crashes 84%: What went wrong with its MASH drug trial?",
+      "desc": "Inventiva shares plunged 84% after unreliable liver biopsy assessments delayed Phase III trial results for its MASH drug candidate lanifibranor, raising concerns over regulatory prospects, funding requirements and financial stability.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/inventiva-stock-crashes-84-what-went-wrong-with-its-mash-drug-trial/slideshow/136612062.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:54:55 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Indian bonds lose steam ahead of new 10-year supply",
+      "desc": "Indian government bonds saw an initial uptick but soon stabilized ahead of the anticipated 10-year bond auction. The benchmark yield for the 6.94% 2036 India bond climbed to 7.259%, highlighting previous two-week lows. Traders are exercising caution due to liquidity challenges and the Reserve Bank of India's absence of supportive measures.",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:44:51 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+      "desc": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 05:06:15 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
-      "desc": "In addition, Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a 0.12 per cent stake in the fintech company, as per the data.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms",
-      "pubDate": "Wed, 09 Dec 2026 21:07:54 +0530",
+      "title": "Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28",
+      "desc": "Nuvama identifies 11 stocks that could offer dividend yields of over 3.5% in FY28, backed by low business cyclicality, improving free cash flow and ongoing capital expenditure cycles.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/dividend-stocks-nuvama-lists-11-stocks-that-can-offer-good-dividend-comfort-in-fy28/slideshow/136612522.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:33:58 +0530",
       "image": "",
       "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
     },
     {
-      "title": "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
-      "desc": "The National Stock Exchange (NSE) has raised Rs 50 crore through its Social Stock Exchange (NSE-SSE) to support 19 projects, marking a milestone in fundraising for social impact initiatives.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-social-stock-exchange-raises-rs-50-crore-for-19-projects/articleshow/136598110.cms",
-      "pubDate": "Wed, 09 Dec 2026 21:05:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
-      "desc": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
-      "pubDate": "Wed, 09 Dec 2026 21:02:55 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "NSE to introduce F&amp;O contracts on seven individual securities from December 30",
-      "desc": "The National Stock Exchange (NSE) will introduce futures and options (F&amp;O) contracts on seven individual securities from December 30, 2026, subject to fulfilment of eligibility criteria under the December 2026 Quarter Sigma computation cycle.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms",
-      "pubDate": "Wed, 09 Dec 2026 21:01:44 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Activist disrupts defence contractors forum over ‘US war machine’",
-      "desc": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:22:45 +0000",
+      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+      "desc": "Analysts say the row reflects longstanding tensions, heightened by the US-Israel war on Iran.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 05:03:17 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
-      "desc": "The Indian government is planning to sell a stake worth up to 42.79 billion rupees ($462.44 million) in state-run Steel Authority of India, via an offer for sale, with the floor price set at 148 rupees per share, CNBC-TV18 reported on Wednesday.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms",
-      "pubDate": "Wed, 09 Dec 2026 20:12:13 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Microsoft is on a mission to improve PC gaming with Windows",
-      "desc": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded to those frustrations with a promise to fix Windows earlier this year, and it has been gradually improving various parts of the OS [&#8230;]",
-      "link": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
-      "pubDate": "2026-12-09T11:00:00-05:00",
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+      "desc": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn't [&#8230;]",
+      "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "pubDate": "2026-12-10T00:00:00-05:00",
       "image": "",
       "source": "The Verge",
       "section": "technology",
       "sectionLabel": "Technology"
     },
     {
-      "title": "US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means",
-      "desc": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:57:11 GMT",
+      "title": "India-EU FTA benefits hinge on exporters meeting European standards: Deloitte",
+      "desc": "The India-European Union free trade agreement is expected to provide significant opportunities for Indian businesses. Exporters will need to comply with European standards and regulatory requirements to benefit from this pact. The focus on product-specific regulations, sustainability, and Digital Product Passports is crucial for market access. Government support and sector-specific initiatives will enhance awareness among Indian MSMEs.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-benefits-hinge-on-exporters-meeting-european-standards-deloitte/articleshow/136611207.cms",
+      "pubDate": "Thu, 10 Dec 2026 10:29:58 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+      "desc": "Broadcom designs custom AI processors for large cloud companies and AI labs. It also makes the networking chips that link those processors inside data centers.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/articleshow/136610705.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:54:48 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Rupee rises 12 paise to 92.46 against US dollar in early trade",
+      "desc": "In early trading on Thursday, the rupee gained 12 paise, bringing it to 92.46 per US dollar as lower crude oil prices and diminished demand for the dollar influenced its value. The US Federal Reserve's recent decision to hike key interest rates by 25 basis points has set the tone for the markets.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:54:05 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Nscale funding squeeze halts work on giant US data center",
+      "desc": "Construction on one of the largest AI data center projects in the United States is being paused for lack of funding, its developer said Wednesday, as talks with chip giant Nvidia over a key loan guarantee reportedly drag on. Nscale has been trying to arrange a bridge loan for the project backed by credit guarantees from Nvidia.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nscale-funding-squeeze-halts-work-on-giant-us-data-center/articleshow/136610451.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:40:19 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "desc": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 03:59:52 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Australia calls for global response to wave of AI-fuelled hacks",
+      "desc": "Australian Prime Minister Anthony Albanese called on Thursday for a global response to AI-driven cyberattacks after a wave of hacks on some of the country's best-known companies.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/articleshow/136610266.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:24:48 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Godrej Industries among 5 stocks showing RSI Trending Up",
+      "desc": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/godrej-industries-among-5-stocks-showing-rsi-trending-up/slideshow/136610353.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:19:25 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "desc": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 03:42:56 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
+      "desc": "When the closing price is above the VWAP, it means the stock closed at a price higher than its volume-weighted average traded price during the day. The VWAP gives greater weight to prices at which higher trading volumes occurred.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
+      "pubDate": "Thu, 10 Dec 2026 09:12:19 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:57:10 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Britain to boost offensive cyber capabilities with £2.5 billion investment",
+      "desc": "Britain said on Wednesday it would boost its offensive cyber capabilities to confront adversaries and raise the cost of attacks on the country, backed by £2.5 billion ($3.25 billion) of investment over four years.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/britain-to-boost-offensive-cyber-capabilities-with-2-5-billion-investment/articleshow/136609901.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:55:23 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Positive breakout: These 4 stocks close above their 200 DMA",
+      "desc": "Four Nifty 500 stocks, HFCL, Endurance Technologies, Exide Industries and Hexaware Technologies, gained over 3.5% on December 9, 2026, and crossed above their respective 200-day moving averages. The technical indicator is widely tracked by traders to assess the broader price trend and identify potential changes in a stock's direction.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-close-above-their-200-dma/slideshow/136609533.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:24:23 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "India-EU 'mother of all deals' clears key hurdle; 90% of tariffs set for cuts",
+      "desc": "The Council of the European Union has authorized the signing of a Free Trade Agreement with India. This agreement will facilitate the elimination of over 90% of tariffs and enhance bilateral trade. On December 16, Prime Minister Narendra Modi will sign the pact in Brussels during his European tour. The annual trade between the EU and India currently stands at €180 billion, showing significant growth.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/mother-of-all-deals-cleared-for-takeoff-eu-council-authorises-landmark-india-eu-fta-ahead-of-pm-modis-visit/articleshow/136609394.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:22:08 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
+      "desc": "OpenAI on Wednesday unveiled its first detailed study on ChatGPT's energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:17:05 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+      "desc": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 02:38:14 GMT",
       "image": "",
       "source": "BBC News",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+      "desc": "The Nvidia filing did not disclose the name of the Taiwanese customer under investigation or any other details.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/articleshow/136609292.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:06:57 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Takeaways from Nvidia's delayed quarterly filing and CEO Jensen Huang's pay cut",
+      "desc": "Nvidia filed on Wednesday a delayed quarterly report and a notice that CEO Jensen Huang's pay had been slashed to $1, giving investors the fullest account yet of the fallout from the scandal involving Huang and Singapore-based customer Megaspeed.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-jensen-huangs-pay-cut/articleshow/136609269.cms",
+      "pubDate": "Thu, 10 Dec 2026 08:05:31 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Rupee buoyed by flows, retreat in US yields despite hawkish Fed",
+      "desc": "The Indian rupee is anticipated to open with modest gains as it benefits from lower US Treasury yields. Following the recent Federal Reserve interest rate increase, the dollar saw initial strength but has since stabilized. Notable foreign inflows and increased dollar selling by exporters are likely to influence the rupee positively. As market dynamics unfold, actual financial flows will be pivotal in shaping the rupee's trajectory.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-buoyed-by-flows-retreat-in-us-yields-despite-hawkish-fed/articleshow/136609171.cms",
+      "pubDate": "Thu, 10 Dec 2026 07:58:54 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold slips from 3-week high as markets assess Fed decision",
+      "desc": "Gold prices have seen a dip after reaching a peak not seen in three weeks, largely due to recent moves from the US Federal Reserve. Investors are now piecing together the effects of the Fed's interest-rate raise and the hints of future tightening actions. Currently, spot gold is down 0.5% at $3,815.42 per ounce, while US gold futures show a 1% increase.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision/articleshow/136608934.cms",
+      "pubDate": "Thu, 10 Dec 2026 07:39:25 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "desc": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face &#039;significant challenges&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 02:05:53 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+      "desc": "In a pivotal move on Wednesday, the Federal Reserve lifted interest rates by 25 basis points, indicating potential further increases ahead. This decision led to a surge in the US dollar against significant currencies, especially the Japanese yen, marking its peak since July. While the euro faced a brief decline, it quickly bounced back following insights from Fed Chair Kevin Warsh.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/us-dollar-jumps-against-yen-after-fed-delivers-hawkish-rate-hike/articleshow/136608890.cms",
+      "pubDate": "Thu, 10 Dec 2026 07:35:38 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "desc": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 02:00:56 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 150 pts, Nifty below 25,900; IT index drops 2%",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms",
+      "pubDate": "Thu, 10 Dec 2026 07:08:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "KKR’s Wood sees pig-in-a-python problem in private equity",
+      "desc": "KKR &amp; Co partner Alisa Wood highlighted the exit difficulties faced by private equity firms amid current market conditions. There are approximately 32,000 unrealized private equity-backed companies valued at around $4 trillion currently. Despite uncertainty in the macroeconomic environment, record levels of deal-making and capital raising have been observed recently. November marked a successful month for mergers and acquisitions, reaching the highest total since 1999.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms",
+      "pubDate": "Thu, 10 Dec 2026 07:04:56 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
+      "desc": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 01:28:27 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
+      "desc": "Investors welcomed the positive tone of Federal Reserve Chair Kevin Warsh after the recent interest-rate hike. This led to a surge in tech stocks, notably Nvidia Corp., which gained ground after releasing its latest earnings. Broadcom Inc.'s optimistic revenue outlook added to the favorable tech atmosphere. While the Fed's decision included hints at future rate increases, worries linger about Nvidia's compliance challenges, which could affect overall investor sentiment.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms",
+      "pubDate": "Thu, 10 Dec 2026 06:25:53 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+      "desc": "Nvidia's stock prices rose after the release of its quarterly earnings report, coinciding with a drastic cut in CEO Jensen Huang's salary to just $1 annually. Amid scrutiny over personal and governance issues, the company initially postponed filing its report due to financial control lapses. Despite facing share drops, Nvidia is actively addressing these challenges.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
+      "pubDate": "Thu, 10 Dec 2026 06:15:26 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "desc": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 00:28:17 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Who are the foreign military contractors operating in eastern DRC?",
+      "desc": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 00:06:18 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "desc": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 00:00:10 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+      "desc": "US President Trump says US is &quot;winning the war with Iran&quot; and cannot &quot;bring home the troops and quit&quot;.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Canada’s Mark Carney to skip Indian PM Modi’s rally in Toronto",
+      "desc": "The visit by Modi marks a thaw in relations ahead of a new trade agreement as many in Canada&#039;s Sikh community object.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
+      "pubDate": "Wed, 09 Dec 2026 23:55:30 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "desc": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "pubDate": "2026-12-09T18:19:04-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Can £26,000 buy you a decent job in China? This family thought so",
+      "desc": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 23:05:22 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "desc": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 23:05:22 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
+      "desc": "He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 22:53:02 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+      "desc": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 21:52:36 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
       "desc": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
       "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:57:11 GMT",
+      "pubDate": "Wed, 09 Dec 2026 21:05:59 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "desc": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 21:02:37 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "desc": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a [&#8230;]",
+      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "pubDate": "2026-12-09T16:00:00-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "desc": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 20:30:14 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "desc": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 19:25:51 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "National Insurance numbers stolen in Hargreaves Lansdown cyber-attack",
+      "desc": "Other personal information including names and dates of birth was compromised in the incident.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 19:19:54 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "desc": "Other personal information including names and dates of birth was compromised in the incident.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 19:19:54 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "desc": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 19:12:42 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "desc": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 19:05:08 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "desc": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 17:45:48 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "global-markets",
@@ -122,14 +652,14 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Does the world still need OPEC?",
-      "desc": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:41:33 +0000",
+      "title": "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
+      "desc": "​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bullish breakouts and strengthening momentum.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms",
+      "pubDate": "Wed, 09 Dec 2026 21:10:09 +0530",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
     },
     {
       "title": "Living wage campaign sets higher rate for 2027",
@@ -140,16 +670,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "desc": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:39:22 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     },
     {
       "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
@@ -190,26 +710,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Activist disrupts defence contractors forum over ‘US war machine’",
-      "desc": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:22:45 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-      "desc": "Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. \"We got that wrong. Full stop,\" Vigna said, speaking to Italian outlet Il Sole 24 Ore, as reported earlier by Reuters. Vigna added, \"I would have chosen darker, more elegant [&#8230;]",
-      "link": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
-      "pubDate": "2026-12-09T10:00:52-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "How could you get a £10 Christmas bonus?",
@@ -232,36 +732,6 @@
       "sectionLabel": "IPO Centre"
     },
     {
-      "title": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
-      "desc": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 14:31:30 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "desc": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "pubDate": "2026-12-09T09:30:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-      "desc": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles. Rivian describes the D2 as a vehicle [&#8230;]",
-      "link": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-      "pubDate": "2026-12-09T09:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "AllCargo Logistics among 5 stocks with high 12-month forward upside, data shows",
       "desc": "Trendlyne data identifies five stocks with estimated 12-month upside potential ranging from 95% to 346%. Allcargo Logistics leads with 346% upside, followed by Sterlite Technologies, Zaggle Prepaid Ocean, Camlin Fine Sciences and PNC Infratech.",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/allcargo-logistics-among-5-stocks-with-high-12-month-forward-upside-data-shows/slideshow/136595507.cms",
@@ -270,16 +740,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-      "desc": "Analysts warn that protectionism alone cannot restore Europe&#039;s competitiveness.",
-      "link": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 13:31:14 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Deepinder Goyal, Radhakishan Damani among Hurun’s top 10 self-made entrepreneurs. Who else made it to the list?",
@@ -312,26 +772,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-      "desc": "Security minister warns states &#039;increasingly willing&#039; to wield cyberattacks outside conflict.",
-      "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 13:05:41 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
-      "desc": "Iran’s Revolutionary Guards spokesperson says Tehran will maintain control of the Strait of Hormuz ‘forever’.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 13:05:31 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "desc": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
       "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
@@ -360,16 +800,6 @@
       "source": "Economic Times Economy",
       "section": "indian-economy",
       "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
-      "desc": "Iran shuts offices for the day as soaring flu infections and winter fuel disruptions test the strained economy.",
-      "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 12:22:26 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
@@ -480,439 +910,69 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Could climate change push up sugar prices?",
-      "desc": "Slough sugar factory warns climate change could drive up prices.",
-      "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 06:25:53 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "SAT orders Sebi to share additional documents with Jane Street",
-      "desc": "SAT mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested crucial documents for its defense through India's Securities Appellate Tribunal. The firm asserts that these documents play a significant role in resolving the case.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms",
-      "pubDate": "Wed, 09 Dec 2026 11:44:27 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India's inflation likely rose in November on elevated food prices: Reuters poll",
-      "desc": "India's consumer inflation is projected to increase beyond the RBI's target as food prices remain high. Economists predict that inflation will rise to 6.30% in November from 6.09% in October. The increase in prices for food items like milk and eggs is contributing significantly to this inflation. Core inflation, which excludes volatile categories like food, is expected to maintain a consistent rate at 4.50%.",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms",
-      "pubDate": "Wed, 09 Dec 2026 11:41:52 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Opinion | Why China's stock market can't keep up with India's",
-      "desc": "Indian equities have consistently outperformed Chinese stocks over the past three decades, despite China's larger economy and stronger manufacturing base. The key difference, argues this analysis, lies in how the two governments approach their stock markets. While India allows market forces greater freedom, China's repeated interventions have struggled to deliver lasting gains.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/opinion-why-chinas-stock-market-cant-keep-up-with-indias/articleshow/136582120.cms",
-      "pubDate": "Wed, 09 Dec 2026 11:37:42 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India bonds bolted in place as Fed decision looms",
-      "desc": "Indian government bond yields remained steady while traders anticipated the Federal Reserve's policy decision. The Reserve Bank of India recently raised rates, which affects market expectations. Elevated oil prices and upcoming bond auctions create cautious sentiment among investors. Central banks globally are tightening policies due to the US-Iran war's impact on inflation and fiscal pressures. The upcoming November CPI data will provide important insights into the domestic economic climate.",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
-      "pubDate": "Wed, 09 Dec 2026 11:14:17 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Claude helped find dwarf planet candidate, Anthropic says",
-      "desc": "After months of recent AI-driven breakthroughs in mathematics, Anthropic's Claude was used to discover a potential dwarf planet, the company said in a blog post on Tuesday.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms",
-      "pubDate": "Wed, 09 Dec 2026 10:53:42 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
-      "desc": "The Indian rupee appreciated by 3 paise, reaching 92.61 against the US dollar during the morning trading session. This movement can be attributed to a decline in crude oil prices and US Treasury yields, with a weaker dollar further benefiting the rupee. The dollar index saw a minor dip to 104.70, even as foreign institutional investor (FII) inflows increased, amid some caution as the FOMC meeting approaches.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
-      "pubDate": "Wed, 09 Dec 2026 10:36:31 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report",
-      "desc": "Wholesale price inflation in India is projected to ease slightly to 12.09 percent in November. This moderation is attributed to a favorable base effect and decreasing fuel inflation. Despite this, core inflation is likely to rise above 10 percent, indicating persistent underlying price pressures.",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/wholesale-inflation-likely-to-remain-in-double-digits-in-fy27-despite-nov-moderation-report/articleshow/136580635.cms",
-      "pubDate": "Wed, 09 Dec 2026 10:34:05 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "AI agents overtake humans, account for 79% of OpenRouter token usage in November",
-      "desc": "Artificial intelligence agents accounted for 79 per cent of tokens processed on the OpenRouter platform in November 2026, overtaking human users as the dominant source of activity and highlighting the growing use of systems that can independently plan tasks, use tools and execute multi-step operations, OpenRouter said in its latest report.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms",
-      "pubDate": "Wed, 09 Dec 2026 10:02:34 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
-      "desc": "Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
-      "pubDate": "Wed, 09 Dec 2026 10:00:10 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Waaree Energies among 3 stocks showing White Marubozu Pattern",
-      "desc": "Three Nifty 200 stocks, including Polycab India, Waaree Energies and Voltas, featured on StockEdge's White Marubozu bullish scanner on December 9, indicating strong buying momentum during the trading session.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-3-stocks-showing-white-marubozu-pattern/slideshow/136579635.cms",
-      "pubDate": "Wed, 09 Dec 2026 09:32:22 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Crompton Greaves among 4 stocks closing below VWAP",
-      "desc": "Four Nifty 500 stocks, including Crompton Greaves Consumer Electricals, BEML and Godrej Consumer Products, closed more than 2% below their respective volume-weighted average prices (VWAPs) on December 8, indicating weakness in their trading performance during the session.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/crompton-greaves-among-4-stocks-closing-below-vwap/slideshow/136579529.cms",
-      "pubDate": "Wed, 09 Dec 2026 09:26:25 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Polycab India among four stocks showing RSI Trending Up",
-      "desc": "Polycab India was among four Nifty500 stocks featuring in StockEdge's RSI Trending Up scan on December 9. Gabriel India, Afcons Infrastructure and KEI Industries were the other stocks on the list. The scan identifies stocks whose Relative Strength Index crosses above 50 from below, signalling improving price momentum.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/polycab-india-among-four-stocks-showing-rsi-trending-up/slideshow/136579520.cms",
-      "pubDate": "Wed, 09 Dec 2026 09:24:44 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Australia latest victim in global surge of AI-fuelled hacks",
-      "desc": "(Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) * Woolworths says first of two attacks affected 14 million customers * Australia Post says hack exposed data of",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/articleshow/136579374.cms",
-      "pubDate": "Wed, 09 Dec 2026 09:20:20 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%",
-      "desc": "Despite the recent recovery, the benchmark index remains down about 2% this year.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-multibaggers-of-2026-10-stocks-clock-gains-of-up-to-220/slideshow/136579456.cms",
-      "pubDate": "Wed, 09 Dec 2026 08:55:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "US market climbs higher after tech recovery; Fed meeting in focus: Fed Rate Meeting Live Updates",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
-      "pubDate": "Wed, 09 Dec 2026 08:41:02 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "More rice, less relief! Fresh harvests fail to ease food bills as Asia faces a weather threat it can't ignore",
-      "desc": "Asia’s rice prices are surging despite fresh harvests as extreme weather, drought, floods and high fertiliser and fuel costs hit production in major exporters India, Thailand and Vietnam. Asian benchmark prices have reached a two-year high, while Chicago rice futures have climbed over 90%. An intensifying El Niño threatens further crop losses, tighter supplies and higher global food inflation through 2027.",
-      "link": "https://economictimes.indiatimes.com/news/economy/agriculture/more-rice-less-relief-fresh-harvests-fail-to-ease-food-bills-as-asia-faces-a-weather-threat-it-cant-ignore-asian-rice-prices-indian-rice-el-nio-impact-on-rice-production-rice-supply-shortage/articleshow/136578314.cms",
-      "pubDate": "Wed, 09 Dec 2026 08:33:24 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Negative Breakout: These 4 stocks closed below their 200 DMA",
-      "desc": "Four Nifty 500 stocks, including Gillette India, Bharat Electronics and LT Foods, closed below their respective 200-day moving averages on December 8, signalling a potential weakening in their long-term price trends.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dma/slideshow/136578616.cms",
-      "pubDate": "Wed, 09 Dec 2026 08:25:27 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse",
-      "desc": "Smith will call on the US government to require major US cloud providers to monitor the activities of their customers more closely.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/articleshow/136578338.cms",
-      "pubDate": "Wed, 09 Dec 2026 08:14:45 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "BAT sees profit growth at lower end of target as taxes, inflation bite",
-      "desc": "British American Tobacco is forecasting a profit growth of 4% to 6% for the current fiscal year. The company is facing challenges from rising costs and a decline in smoking rates globally. It will also implement a £1.5 billion share buyback program in the upcoming year. Demand for traditional cigarettes is decreasing, prompting a shift towards smokeless products like vapes and nicotine pouches.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/bat-sees-profit-growth-at-lower-end-of-target-as-taxes-inflation-bite/articleshow/136578089.cms",
-      "pubDate": "Wed, 09 Dec 2026 08:07:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Ethereum Foundation targets early 2027 for quantum security upgrade",
-      "desc": "The Ethereum Foundation on Tuesday said it aims to upgrade the software underlying Ethereum in the first quarter of next year to protect users against security threats posed by advances in quantum computing and artificial intelligence.",
-      "link": "https://economictimes.indiatimes.com/tech/technology/ethereum-foundation-targets-early-2027-for-quantum-security-upgrade/articleshow/136578070.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:59:03 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Junk bond investors call it a year after suffering bruising losses",
-      "desc": "Investors are currently reluctant to engage in leveraged finance due to economic uncertainties. There has been a notable decline in the bonds of various telecom companies and airlines. The situation leads to increased risk premiums across both European and US markets, reflecting investor caution. Banks are also postponing risky corporate debt sales until next year to mitigate potential losses.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/junk-bond-investors-call-it-a-year-after-suffering-bruising-losses/articleshow/136577788.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:58:34 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Nobel laureates urge AI lab employees to define limits of AI development",
-      "desc": "Nobel Peace Prize laureate Dmitry Muratov and the leaders of four Nobel Peace Prize-winning anti-nuclear groups are urging employees of AI labs to define their \"red lines\" for AI development.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:49:24 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Anthropic prohibits use of Claude to break encryption",
-      "desc": "Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit the use of its model, Claude, for breaking encryption amid growing concerns about vulnerabilities in current cyber security standards.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:46:47 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Meta board ends Bosworth's officer status, retains as CTO",
-      "desc": "Bosworth joined Facebook in 2006 and has been Meta's chief technology officer since January 2022, having previously led Reality Labs, which he established in 2017.",
-      "link": "https://economictimes.indiatimes.com/tech/technology/meta-board-ends-bosworths-officer-status-retains-as-cto/articleshow/136577741.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:44:02 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Oil edges lower as US crude and fuel inventories rise",
-      "desc": "Oil prices have taken a hit as US crude stockpiles soared, raising alarms about a potential oversupply. Investors are on high alert for forthcoming EIA inventory reports, which might sway market movements. Meanwhile, drone strikes by Iran-aligned Houthis have added volatility in the Middle East, although Gulf oil exports maintain their strength, making adjustments amidst escalating tensions.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise/articleshow/136577596.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:38:06 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
-      "desc": "The dollar continues to trade near a 21-month high ahead of the Federal Reserve's interest rate decision. Analysts expect a small rate hike, but the projections could influence currency movements significantly. The Japanese yen has slightly weakened against the dollar, while the euro remains stable. Additionally, the Reserve Bank of New Zealand has raised its cash rate, signaling potential future increases.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:35:08 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Gold subdued as US Fed rate decision looms",
-      "desc": "Gold prices remained steady as investors looked towards the upcoming decision from the US Federal Reserve. While spot gold showed minimal fluctuations, futures dipped slightly ahead of the announcement. The market is bracing for a potential 25-basis-point rate hike, which has influenced trading dynamics. Notably, November saw significant outflows from global gold-backed ETFs, signaling a shift in investment strategies as anticipation builds for the upcoming US consumer price index report.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-fed-rate-decision-looms/articleshow/136577533.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:32:57 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms",
-      "pubDate": "Wed, 09 Dec 2026 07:27:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says",
-      "desc": "India is seeking a significant investment commitment from Canada in exchange for better access to its agricultural market. Prime Minister Narendra Modi's upcoming visit may facilitate the conclusion of the Comprehensive Economic Partnership Agreement. The countries are also discussing zero-duty imports for Canadian lentils and yellow peas. Furthermore, talks are ongoing regarding other sectors, including defense and security agreements.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/articleshow/136577008.cms",
-      "pubDate": "Wed, 09 Dec 2026 06:35:28 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
-      "desc": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
-      "pubDate": "Wed, 09 Dec 2026 06:21:02 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-      "desc": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 00:00:11 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "desc": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 00:00:08 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Tech Life",
-      "desc": "AI is helping to provide essential government services to the people of Ukraine.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 21:00:00 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "desc": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 18:58:15 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "desc": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 17:47:05 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "desc": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 17:18:43 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-09T16:07:01.883Z",
+    "generatedAt": "2026-12-10T06:37:08.751Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
       {
         "symbol": "NIFTY 50",
-        "price": 25963.35,
-        "change": 28,
-        "changePct": 0.11,
-        "timestamp": "2026-12-09T16:07:01.298Z",
+        "price": 25877.35,
+        "change": -86,
+        "changePct": -0.33,
+        "timestamp": "2026-12-10T06:37:08.201Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 84492.79,
-        "change": 85.85,
-        "changePct": 0.1,
-        "timestamp": "2026-12-09T16:07:01.471Z",
+        "price": 84353.17,
+        "change": -159.28,
+        "changePct": -0.19,
+        "timestamp": "2026-12-10T06:37:08.312Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "NIFTY BANK",
-        "price": 64295.95,
-        "change": 140.3,
-        "changePct": 0.22,
-        "timestamp": "2026-12-09T16:07:01.544Z",
+        "price": 64356.7,
+        "change": 60.75,
+        "changePct": 0.09,
+        "timestamp": "2026-12-10T06:37:08.388Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 92.43,
-        "change": -0.1,
-        "changePct": -0.11,
-        "timestamp": "2026-12-09T16:07:01.695Z",
+        "price": 92.73,
+        "change": 0.3,
+        "changePct": 0.33,
+        "timestamp": "2026-12-10T06:37:08.462Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 113480,
-        "change": 642,
-        "changePct": 0.57,
-        "timestamp": "2026-12-09T16:07:01.703Z",
+        "price": 113282,
+        "change": -63,
+        "changePct": -0.06,
+        "timestamp": "2026-12-10T06:37:08.535Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 137337,
-        "change": 2565,
-        "changePct": 1.9,
-        "timestamp": "2026-12-09T16:07:01.815Z",
+        "price": 135815,
+        "change": -1005,
+        "changePct": -0.73,
+        "timestamp": "2026-12-10T06:37:08.609Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7604,
-        "change": -2,
-        "changePct": -0.02,
-        "timestamp": "2026-12-09T16:07:01.883Z",
+        "price": 7615,
+        "change": 10,
+        "changePct": 0.13,
+        "timestamp": "2026-12-10T06:37:08.751Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
