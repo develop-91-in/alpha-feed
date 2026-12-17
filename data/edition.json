@@ -1,63 +1,43 @@
 {
-  "generatedAt": "2026-12-17T00:47:34.146Z",
+  "generatedAt": "2026-12-17T06:57:10.171Z",
   "articles": [
     {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:10:30 GMT",
+      "title": "Rising food prices deepen pressure on families",
+      "desc": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:15:52 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "desc": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:07:29 GMT",
+      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+      "desc": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "pubDate": "Thu, 17 Dec 2026 11:17:44 +0530",
       "image": "",
-      "source": "BBC Business",
+      "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "desc": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "desc": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at 92.13 on Wednesday. Sensex and Nifty fell, despite foreign investors buying Rs 1,984.41 crore in shares.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "pubDate": "Thu, 17 Dec 2026 11:15:17 +0530",
       "image": "",
-      "source": "Al Jazeera",
+      "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "desc": "UK maritime agency reports &#039;multiple casualties&#039; but does not say who was behind the attack in the key waterway.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 23:57:32 +0000",
+      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
+      "desc": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investors focused on growth prospects and chip pricing.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+      "pubDate": "Thu, 17 Dec 2026 10:24:55 +0530",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "desc": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 22:32:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "desc": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 21:04:10 +0000",
-      "image": "",
-      "source": "Al Jazeera",
+      "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
@@ -65,21 +45,471 @@
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT",
+      "pubDate": "Thu, 17 Dec 2026 04:43:02 GMT",
       "image": "",
       "source": "BBC World",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "pubDate": "2026-12-16T13:20:59-05:00",
+      "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+      "desc": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore—about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and Rs 49,500 crore, respectively. Hindustan Unilever, Bandhan Bank, SBI Cards, Berger Paints, Asian Paints, Shree Cement, and Aditya Birla Fashion rounded out the ten biggest eroders.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+      "pubDate": "Thu, 17 Dec 2026 10:09:31 +0530",
       "image": "",
-      "source": "The Verge",
+      "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+      "desc": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:59:21 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "How crypto markets evolved between 2025 and 2026",
+      "desc": "After Bitcoin’s strong 2025 and sharp 2026 correction, the article argues that crypto markets are maturing through cycles and becoming more tied to broader economic conditions. It highlights future cryptography risks, blockchain applications such as stablecoins and tokenisation, and the need for careful research, risk management and reliable information.",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:55:06 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "'Life saver' soft play centres close as costs rise",
+      "desc": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:31:34 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:22:05 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Rising food prices deepen pressure on families",
+      "desc": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:15:52 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "'The moment I realised I couldn't feed my family'",
+      "desc": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+      "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:09:28 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+      "desc": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+      "pubDate": "Thu, 17 Dec 2026 11:30:24 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+      "desc": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "pubDate": "Thu, 17 Dec 2026 11:17:44 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "desc": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at 92.13 on Wednesday. Sensex and Nifty fell, despite foreign investors buying Rs 1,984.41 crore in shares.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "pubDate": "Thu, 17 Dec 2026 11:15:17 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "The Papers: 'Two-tier BBC tax' and 'Burnham's Big Call'",
+      "desc": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 05:29:45 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 05:13:55 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
+      "desc": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investors focused on growth prospects and chip pricing.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+      "pubDate": "Thu, 17 Dec 2026 10:24:55 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 04:43:02 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+      "desc": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore—about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and Rs 49,500 crore, respectively. Hindustan Unilever, Bandhan Bank, SBI Cards, Berger Paints, Asian Paints, Shree Cement, and Aditya Birla Fashion rounded out the ten biggest eroders.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+      "pubDate": "Thu, 17 Dec 2026 10:09:31 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+      "desc": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:59:21 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "How crypto markets evolved between 2025 and 2026",
+      "desc": "After Bitcoin’s strong 2025 and sharp 2026 correction, the article argues that crypto markets are maturing through cycles and becoming more tied to broader economic conditions. It highlights future cryptography risks, blockchain applications such as stablecoins and tokenisation, and the need for careful research, risk management and reliable information.",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:55:06 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Nestle India among 5 stocks showing RSI Trending Up",
+      "desc": "Five Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, indicating strengthening price momentum as their RSI values crossed above 50 from below.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nestle-india-among-5-stocks-showing-rsi-trending-up/slideshow/136808965.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:30:16 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Laurus Labs among 5 stocks close crossing below VWAP",
+      "desc": "Five Nifty500 stocks closed more than 1.5% below their volume-weighted average prices on December 16, signalling intraday weakness, according to StockEdge technical scan data.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:27:50 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "New York attorney general is investigating Nvidia",
+      "desc": "Attorney General Letitia James' office issued subpoenas to Nvidia in mid-November seeking information about what the company knew about Huang's activities and any communications the company may have had with the Trump administration regarding the situation, the person said.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-new-york-attorney-general-is-investigating-nvidia/articleshow/136808748.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:26:59 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Meta bringing AI token budgets in January to rein in costs",
+      "desc": "Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending, the Information reported on Wednesday, citing an internal memo it reviewed.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs/articleshow/136808696.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:19:22 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
+      "desc": "Jefferies expects Indian equities to outperform emerging markets in 2027, citing earnings growth and resilient domestic demand. Its December 2027 Nifty target of 29,500 signals roughly 12% upside, with foreign investor inflows offering further support. The brokerage favors financials, telecom and power utilities, highlighting HDFC Bank, Bharti Airtel, Adani Energy and others, while maintaining a slight underweight position in materials.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
+      "pubDate": "Thu, 17 Dec 2026 09:06:10 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "India and EU sign trade deal covering 2 billion people",
+      "desc": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 03:35:09 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "desc": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 03:28:01 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack",
+      "desc": "Anthropic has suspended work with Mercor after a cyberattack hit the startup, which provides data to train AI models, Forbes reported on Wednesday, citing people familiar with the matter.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:44:45 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+      "desc": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+      "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 03:09:13 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Character.AI gets court approval to sell its business for $25 million",
+      "desc": "A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot business for $24.7 million, overruling an objection from a bidder that offered more money but was disqualified from the company's bankruptcy auction.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:38:15 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+      "desc": "Six Nifty500 stocks closed below their 200-day moving averages on December 16, signalling weakness in their long-term price trends, according to StockEdge technical scan data.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/136807926.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:35:52 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
+      "desc": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture’s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but bookings and forecast changes will matter. Exporters face risks from staff furloughs, currency strain and competition, while cybersecurity upside may be tempered even as encryption could support future demand.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:26:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "Anthropic eyes $17 billion debt for Nvidia chips",
+      "desc": "Anthropic is reportedly in talks with lenders to secure roughly $17 billion for buying Nvidia chips, according to Bloomberg News, which cited people familiar with the discussions. Goldman Sachs, Apollo Global Management and Blackstone are reportedly exploring ways to arrange the financing. The deal would be the first under Nvidia’s $500 billion partnership announced earlier this year; CEO Jensen Huang said Nvidia could backstop up to 25% of transactions.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:17:25 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "TSMC confirms new $22.6 billion factory in Texas",
+      "desc": "TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:14:18 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "EU Photo-op session becomes statement of future growth | India-EU FTA",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/eu-photo-op-session-becomes-statement-of-future-growth-india-eu-fta/videoshow/136807271.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:01:02 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "US states sue AI companies to require safety measures before release of 'high-risk' models",
+      "desc": "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico said in the lawsuit that they're not against AI but want to protect their states from the risks posed by the leading-edge artificial intelligence models under development.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/articleshow/136807220.cms",
+      "pubDate": "Thu, 17 Dec 2026 08:00:02 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA",
+      "desc": "Investors entered December wary of an AI bubble and hyperscaler credit exposure, both identified as key market risks. Fifty-six per cent predicted an AI hyperscaler would curb spending within six months. A soft landing remained the consensus at 59 per cent, versus four per cent expecting a hard landing. Portfolios tilted toward equities and balance-sheet strength, while cash fell to 3.5 per cent of assets under management.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-bubble-hyperscaler-credit-risks-top-market-concerns-56-expect-capex-cuts-bofa/articleshow/136807152.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:59:30 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "desc": "US President Donald Trump said on Wednesday that Amazon and Microsoft will sign the White House Accord on Super Intelligence.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/articleshow/136807121.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:56:41 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "desc": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 02:23:09 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
+      "desc": "The dollar strengthened as markets priced in a more hawkish Federal Reserve, leaving the euro and pound near recent lows. The yen slipped beyond 162 per dollar ahead of Friday’s Bank of Japan decision. The Fed’s rate increase and 2027 outlook fueled bets on another January hike, while softer European and UK data tempered expectations for rate increases from the ECB and Bank of England.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:51:57 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "desc": "Oil prices climbed Thursday as tanker attacks across the Middle East revived fears of crude supply disruptions. Brent and U.S. crude futures extended Wednesday’s gains after rebounding from four-month lows. Iran said four tankers were burning in the Strait of Hormuz, while vessels near Iraq’s Basra port were also attacked. Saudi defences intercepted a Houthi missile near Riyadh, and U.S. inventories unexpectedly fell by 2.1 million barrels.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:33:15 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold holds steady as markets assess Fed rate outlook",
+      "desc": "Gold steadied after a two-week low as a stronger dollar and rate expectations pressured bullion. Spot gold held steady, while US futures rose after the dollar reached a 21-month high. Retail sales were flat, but spending elsewhere could soften the slowdown. Officials said data would guide policy, as traders saw an 80% chance of January hikes.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:31:09 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "India seals 3 trade deals in 6 days, links 30 nations accounting for 50% of global GDP: Piyush Goyal",
+      "desc": "India concluded pacts with Canada, America and the European Union within six days, Goyal said. The agreements covered 30 countries, nearly 2.5 billion people, and half of global GDP combined. Canada talks were substantially completed December 12, followed by an initial US trade agreement tranche. India and EU signed legal documents completing their trade agreement on December 16, Goyal said.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seals-3-trade-deals-in-6-days-links-30-nations-accounting-for-50-of-global-gdp-piyush-goyal/articleshow/136806637.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:19:45 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "'Need patience and coffee...': Piyush Goyal on how India-EU FTA was sealed",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/need-patience-and-coffee-piyush-goyal-on-how-india-eu-fta-was-sealed/videoshow/136806595.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:11:02 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "India-EU FTA to benefit nearly 2 billion people, represents 25% of global GDP: Italian PM",
+      "desc": "Italian Prime Minister Giorgia Meloni welcomed the India-European Union trade agreement, citing opportunities for commerce and growth across both regions. She said the combined economies represent nearly two billion people and around one-quarter of global gross domestic product. The agreement accounts for concerns among industries and includes measures to address imbalances, Meloni said. She connected Italy and India through democracy, cooperation, respect for identities, freedom, and human dignity.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-benefit-nearly-2-billion-people-represents-25-of-global-gdp-italian-pm/articleshow/136806472.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:06:35 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex trades flat, Nifty below 25,600; tech stocks among top laggards",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
+      "pubDate": "Thu, 17 Dec 2026 07:02:40 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 01:19:32 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "desc": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 01:02:48 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
+      "desc": "Asian markets rallied as gains in US chip stocks revived optimism about artificial intelligence, lifting South Korean tech shares. Japan's shares advanced, and the Kospi climbed 2.1%, led by SK Hynix and Samsung. Investors feared Federal Reserve hikes, volatility and doubts about AI spending's durability. Oil rose on Middle East tensions, Treasuries steadied and Bitcoin hovered near $44,000 as dealmaking weakened ahead of US data and Micron results.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
+      "pubDate": "Thu, 17 Dec 2026 06:23:03 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
     },
     {
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -97,9 +527,9 @@
       "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 00:10:30 GMT",
       "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
     },
     {
       "title": "Interest rate vote on knife-edge ahead of decision",
@@ -107,9 +537,9 @@
       "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 00:07:29 GMT",
       "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
     },
     {
       "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
@@ -132,26 +562,6 @@
       "sectionLabel": "Global News"
     },
     {
-      "title": "'Two-tier BBC tax' and 'Burnham's Big Call'",
-      "desc": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 23:23:52 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "desc": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 22:32:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
       "desc": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
       "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&amp;at_campaign=rss",
@@ -162,7 +572,7 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
       "desc": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
       "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 21:27:42 GMT",
@@ -182,26 +592,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "desc": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 21:04:10 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Alexa is coming to the Amazon Photos app",
       "desc": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]",
       "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
@@ -210,16 +600,6 @@
       "source": "The Verge",
       "section": "technology",
       "sectionLabel": "Technology"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 19:05:16 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     },
     {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -302,16 +682,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "What does the new BBC funding plan mean for you?",
-      "desc": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
-      "link": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:00:47 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
       "title": "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
       "desc": "US stocks advanced Wednesday as semiconductor shares drove a tech rebound. Micron climbed after an Apple manufacturing agreement, and the chip index gained; Nvidia, AMD and Jabil rose, while Apple and Amazon fell. Potential US chip exports to China buoyed sentiment. Investors weighed inflation and borrowing costs as November retail sales were flat and December business activity slowed.",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms",
@@ -320,16 +690,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "desc": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:30:12 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     },
     {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
@@ -522,16 +882,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Is Christmas more expensive this year?",
-      "desc": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
-      "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:50:47 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
       "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
       "desc": "The rupee slipped 12 paise to 92.11 per US dollar on Wednesday, pressured by rising oil prices, a firmer dollar and losses in domestic shares. Brent crude advanced 0.85 per cent and the dollar index climbed 0.47 per cent. Foreign institutional buying and optimism over a trade agreement softened the decline, though analysts expect US yields and dollar strength to weigh.",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
@@ -540,16 +890,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-      "desc": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-      "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 10:58:13 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     },
     {
       "title": "Warren Buffett’s will explained: Who gets what from legendary investor’s fortune?",
@@ -570,16 +910,6 @@
       "source": "Economic Times Economy",
       "section": "indian-economy",
       "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "desc": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
@@ -607,9 +937,9 @@
       "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 09:11:30 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "India-US trade deal to boost food processing, labour-intensive sector exports: TPCI",
@@ -652,16 +982,6 @@
       "sectionLabel": "Business"
     },
     {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "desc": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 07:38:40 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
       "desc": "On December 4, the supermarket chain said hackers accessed personal data of 14 million Australian customers and members without authorisation, including first name and surname, date of birth, address, email and phone number",
       "link": "https://economictimes.indiatimes.com/tech/technology/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year/articleshow/136781235.cms",
@@ -670,369 +990,69 @@
       "source": "Economic Times Industry",
       "section": "business",
       "sectionLabel": "Business"
-    },
-    {
-      "title": "Rentomojo, UltraTech Cement among 5 stocks on Motilal Oswal's radar. Check target price",
-      "desc": "Motilal Oswal has initiated coverage on Rentomojo and reiterated its Buy call on UltraTech Cement. The brokerage also maintained Neutral ratings on three other stocks, with revised targets.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rentomojo-ultratech-cement-among-5-stocks-on-motilal-oswals-radar-check-target-price/slideshow/136780803.cms",
-      "pubDate": "Wed, 16 Dec 2026 12:07:46 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "desc": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "‘Striving for 13 years’: Gadkari says human behaviour must change to reduce road accidents",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/striving-for-13-years-gadkari-says-human-behaviour-must-change-to-reduce-road-accidents/videoshow/136779643.cms",
-      "pubDate": "Wed, 16 Dec 2026 11:42:01 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "India's once-in-a-decade government pay revision could force a rethink of its fiscal deficit plans",
-      "desc": "Morgan Stanley expects India to pause fiscal consolidation in FY28 and retain the deficit target at 4.3% of GDP as the Eighth Pay Commission adds pressure to government spending. The brokerage estimates the salary and pension revision could cost 0.3%-0.5% of GDP, though stronger tax revenues, lower subsidies and spending adjustments may help absorb the impact without widening the deficit.",
-      "link": "https://economictimes.indiatimes.com/news/economy/finance/indias-once-in-a-decade-government-pay-revision-could-force-a-rethink-of-its-fiscal-deficit-plans/articleshow/136778424.cms",
-      "pubDate": "Wed, 16 Dec 2026 11:18:38 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
-      "desc": "Nvidia shares have fallen nearly 50% from their October peak, wiping out about $2.9 trillion in market value amid concerns over regulation, governance, export restrictions and the durability of AI spending.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
-      "pubDate": "Wed, 16 Dec 2026 11:09:52 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Indian bonds tiptoe as oil, US yields turn higher",
-      "desc": "Indian bonds halted Wednesday’s rally as rising crude prices and US Treasury yields pressured thin trading. The benchmark 2036 bond yield ticked up after dropping six basis points across the previous three sessions. Brent touched $84 a barrel, while the 10-year US yield advanced in Asia. With year-end activity expected to stay light, global cues dominated as fiscal concerns persisted and overnight swap rates rose.",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms",
-      "pubDate": "Wed, 16 Dec 2026 11:03:26 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
-      "desc": "Absci shares plunge despite promising hair-loss trial results, as limited data sparks investor concerns. ARK Invest buys $49.8 million in shares, while rival Veradermics gains.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms",
-      "pubDate": "Wed, 16 Dec 2026 10:53:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India business growth hits 7-month high, but confidence dips, PMI shows",
-      "desc": "India's business growth accelerated to a seven-month high in December as stronger demand boosted manufacturing and services, a survey showed, although hiring remained modest and confidence was not as strong as in November.",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows/articleshow/136778300.cms",
-      "pubDate": "Wed, 16 Dec 2026 10:45:32 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-      "desc": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research and assess suitability independently.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-      "pubDate": "Wed, 16 Dec 2026 10:30:56 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
-      "desc": "The rupee fell 11 paise to 92.10 against the US dollar in Wednesday trading, after reaching a nine-month high Tuesday on hopes for an India-US interim trade agreement. A stronger dollar and crude prices weighed on the currency, while foreign inflows limited losses. Brent was USD 84.02 a barrel and the dollar index rose 0.26 per cent. Indian shares opened lower; FIIs bought Rs 1,068.20 crore Tuesday.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
-      "pubDate": "Wed, 16 Dec 2026 10:27:33 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
-      "desc": "Five Nifty 500 companies, including Abbott India and Bharti Hexacom, have increased their dividend per share every year from 2024 to 2026, rewarding shareholders with steadily rising payouts.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
-      "pubDate": "Wed, 16 Dec 2026 10:27:03 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "desc": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits. Consumer and auto additions reflect earnings growth and expected domestic demand, while higher weights in Kotak Mahindra Bank and Axis Bank reinforce its bank preference.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-      "pubDate": "Wed, 16 Dec 2026 10:04:30 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "earnings-calls",
-      "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
-      "desc": "The Nifty is nearing the end of a 26-month consolidation phase, according to ICICI Direct.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
-      "pubDate": "Wed, 16 Dec 2026 09:33:57 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
-      "desc": "​VWAP represents a stock’s average traded price during the day, weighted by volume. A close below VWAP indicates that the stock ended the session below its volume-weighted average price.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
-      "pubDate": "Wed, 16 Dec 2026 09:28:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
-      "desc": "Six Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, signalling strengthening price momentum after their RSI crossed above 50.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
-      "pubDate": "Wed, 16 Dec 2026 09:21:39 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
-      "desc": "Commissioner Julie Inman Grant said the findings of the report, which tracked Apple, Discord, Google, Meta, Microsoft, Snap and WhatsApp, were \"deeply concerning\".",
-      "link": "https://economictimes.indiatimes.com/tech/technology/australia-says-big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material/articleshow/136776899.cms",
-      "pubDate": "Wed, 16 Dec 2026 09:13:44 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
-      "pubDate": "Wed, 16 Dec 2026 09:12:00 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "desc": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 03:00:46 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Negative Breakout: These 8 stocks closed below their 200-DMAs",
-      "desc": "Eight Nifty500 stocks closed below their 200-day moving averages on December 15, signalling weakness in their long-term price trends, according to StockEdge technical scan data.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms",
-      "pubDate": "Wed, 16 Dec 2026 08:29:17 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-      "desc": "A Russian software firm misused AI models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine, the AI companies said on Tuesday.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/articleshow/136776188.cms",
-      "pubDate": "Wed, 16 Dec 2026 08:22:48 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
-      "desc": "Nvidia shares fell Tuesday as reports about CEO Jensen Huang’s conduct and ongoing investigations unsettled investors. The stock closed at $119.18, roughly half its October peak. Lawmakers intensified scrutiny, while export restrictions and control concerns added uncertainty. After delaying its filing, Nvidia submitted the report; analysts still anticipate revenue and profit growth, with some investors viewing the valuation as attractive.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
-      "pubDate": "Wed, 16 Dec 2026 08:21:37 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "desc": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 02:42:29 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
-      "desc": "Oracle disclosed the secured facility on Monday during its second-quarter earnings call without naming the supplier. Chief Financial Officer Hilary Maxson said the borrowing would carry a 5.5% fixed rate, be repaid over five years and be backed by the financed equipment, and that Oracle is not required to use it.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/articleshow/136775838.cms",
-      "pubDate": "Wed, 16 Dec 2026 08:02:22 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "earnings-calls",
-      "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "OpenAI says it has solved another million-dollar math problem",
-      "desc": "OpenAI said Tuesday that its artificial intelligence (AI) had proved the Beal conjecture, one of the seven Millennium Prize math problems that each come with a $1 million prize, following two other such claims since September.  The American Mathematical Society (AMS) offers anyone who solves one of the problems a $1 million prize.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-it-has-solved-another-million-dollar-math-problem/articleshow/136775801.cms",
-      "pubDate": "Wed, 16 Dec 2026 08:00:35 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Dollar holds ground as traders brace for more rate rises",
-      "desc": "The dollar stayed high as inflation data reinforced expectations of a January Fed hike. Investors awaited decisions from three central banks in Europe and Japan later this week. Fed futures signaled a hike, while Williams said inflation might take longer to ease. The yen was steady; Australian and New Zealand dollars fell on weak activity. Euro and sterling stayed weak, while Bitcoin and ether fell for a fourth day.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms",
-      "pubDate": "Wed, 16 Dec 2026 07:48:18 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Gold eases on prospects of further Fed rate hikes",
-      "desc": "Gold prices fell on Wednesday as expectations of more Federal Reserve rate increases weakened demand for non-yielding bullion. Spot gold dropped 0.5% to $3,686.46 per ounce, while US futures declined 0.8% to $3,708.20. A firm dollar near a 21-month high and persistent inflation concerns strengthened bets on a January hike. Silver, platinum and palladium also fell as G20 leaders sought closer ties without Washington.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms",
-      "pubDate": "Wed, 16 Dec 2026 07:32:52 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Svatantra Microfin raises Rs 631 crore from anchor investors ahead of IPO",
-      "desc": "Ananya Birla-led Svatantra Microfin on Tuesday raised ₹631 crore from anchor investors including SBI MF, ICICI Prudential MF, International Finance (IFC), ahead of its ₹2,115-crore IPO opening for subscription on December 16.",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms",
-      "pubDate": "Wed, 16 Dec 2026 07:26:20 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "desc": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 01:44:27 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
-      "pubDate": "Wed, 16 Dec 2026 07:03:07 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "‘India charged us a lot’: Trump’s tariff remark comes after India-US trade agreement",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms",
-      "pubDate": "Wed, 16 Dec 2026 06:47:01 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-17T00:47:34.145Z",
+    "generatedAt": "2026-12-17T06:57:10.171Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
       {
         "symbol": "NIFTY 50",
-        "price": 25666.7,
-        "change": -233.9,
-        "changePct": -0.9,
-        "timestamp": "2026-12-17T00:47:33.868Z",
+        "price": 25633.2,
+        "change": -33.5,
+        "changePct": -0.13,
+        "timestamp": "2026-12-17T06:57:09.931Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 83528.36,
-        "change": -931.55,
-        "changePct": -1.1,
-        "timestamp": "2026-12-17T00:47:33.940Z",
+        "price": 83573.43,
+        "change": 36.11,
+        "changePct": 0.04,
+        "timestamp": "2026-12-17T06:57:09.986Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "NIFTY BANK",
-        "price": 63250.95,
-        "change": -830.8,
-        "changePct": -1.3,
-        "timestamp": "2026-12-17T00:47:33.976Z",
+        "price": 63546.25,
+        "change": 295.3,
+        "changePct": 0.47,
+        "timestamp": "2026-12-17T06:57:09.993Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 92.08,
-        "change": 0,
-        "changePct": 0,
-        "timestamp": "2026-12-17T00:47:34.015Z",
+        "price": 92.18,
+        "change": 0.1,
+        "changePct": 0.11,
+        "timestamp": "2026-12-17T06:57:10.058Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 109080,
-        "change": 1356,
-        "changePct": 1.26,
-        "timestamp": "2026-12-17T00:47:34.055Z",
+        "price": 109729,
+        "change": 1888,
+        "changePct": 1.75,
+        "timestamp": "2026-12-17T06:57:10.104Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 126648,
-        "change": 2996,
-        "changePct": 2.42,
-        "timestamp": "2026-12-17T00:47:34.108Z",
+        "price": 128504,
+        "change": 4718,
+        "changePct": 3.81,
+        "timestamp": "2026-12-17T06:57:10.138Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7251,
-        "change": 38,
-        "changePct": 0.52,
-        "timestamp": "2026-12-17T00:47:34.145Z",
+        "price": 7347,
+        "change": 125,
+        "changePct": 1.74,
+        "timestamp": "2026-12-17T06:57:10.171Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
