@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-16T18:43:47.662Z",
+  "generatedAt": "2026-12-17T00:47:34.146Z",
   "articles": [
+    {
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:10:30 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "desc": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:07:29 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "desc": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "desc": "UK maritime agency reports &#039;multiple casualties&#039; but does not say who was behind the attack in the key waterway.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 23:57:32 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "desc": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:32:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "desc": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:04:10 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
       "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
@@ -12,74 +82,144 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:18:13 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:10:30 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "desc": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:07:29 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "desc": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "desc": "UK maritime agency reports &#039;multiple casualties&#039; but does not say who was behind the attack in the key waterway.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 23:57:32 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "'Two-tier BBC tax' and 'Burnham's Big Call'",
+      "desc": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 23:23:52 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "desc": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:32:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "desc": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:31:12 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "desc": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:27:42 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "desc": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:15:58 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "desc": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:04:10 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 18:08:21 GMT",
+      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT",
       "image": "",
       "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "From Helsinki to Brussels: The long road to India-EU trade pact",
-      "desc": "India and the European Union signed a free trade agreement in Brussels on December 16, 2026. Negotiations began in 2007, stalled in 2013, and resumed in 2022 after disputes blocked progress. Leaders agreed to restart talks in 2021, paving the way for negotiations the following year. Talks covered goods, services, investment, procurement, intellectual property, customs and sustainable development among other subjects.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/from-helsinki-to-brussels-the-long-road-to-india-eu-trade-pact/articleshow/136799555.cms",
-      "pubDate": "Wed, 16 Dec 2026 23:13:40 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
-      "desc": "Carlsberg India has raised Rs 1,102 crore from 98 anchor investors, including BlackRock, Goldman Sachs and Morgan Stanley, ahead of its Rs 3,673-crore IPO opening December 17. The offer is entirely an offer for sale, with no fresh issue.",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
-      "pubDate": "Wed, 16 Dec 2026 23:09:11 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "desc": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "pubDate": "2026-12-16T11:33:19-05:00",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "desc": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]",
+      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "pubDate": "2026-12-16T15:06:29-05:00",
       "image": "",
       "source": "The Verge",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "technology",
+      "sectionLabel": "Technology"
     },
     {
-      "title": "International coalition appeals to church leaders to act on Palestine",
-      "desc": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:14:11 +0000",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 19:05:16 GMT",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
-      "desc": "Indian equities corrected sharply amid global risk aversion, technology stock weakness, inflation concerns and monetary tightening fears. Against this uncertain backdrop, analysts recommend five stocks for Thursday, including Lupin, Allied Blenders, Lotus Developers, Swan Corp and Britannia, with specified targets and stop-loss levels.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
-      "pubDate": "Wed, 16 Dec 2026 21:31:21 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Beyond politics: Viral moments from this year’s G20 summit",
-      "desc": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:47:14 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -92,16 +232,6 @@
       "sectionLabel": "Technology"
     },
     {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 18:25:15 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
       "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
       "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
@@ -110,26 +240,6 @@
       "source": "The Verge",
       "section": "technology",
       "sectionLabel": "Technology"
-    },
-    {
-      "title": "New BBC licence fee plan for every household set out by Nandy",
-      "desc": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 18:20:26 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 18:08:21 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "From Helsinki to Brussels: The long road to India-EU trade pact",
@@ -172,16 +282,6 @@
       "sectionLabel": "Technology"
     },
     {
-      "title": "International coalition appeals to church leaders to act on Palestine",
-      "desc": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:14:11 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Messy politics of funding the BBC far from over",
       "desc": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
       "link": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss",
@@ -212,36 +312,6 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Beyond politics: Viral moments from this year’s G20 summit",
-      "desc": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:47:14 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "desc": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "pubDate": "2026-12-16T10:45:27-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-      "desc": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:42:52 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
       "desc": "US stocks advanced Wednesday as semiconductor shares drove a tech rebound. Micron climbed after an Apple manufacturing agreement, and the chip index gained; Nvidia, AMD and Jabil rose, while Apple and Amazon fell. Potential US chip exports to China buoyed sentiment. Investors weighed inflation and borrowing costs as November retail sales were flat and December business activity slowed.",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms",
@@ -250,46 +320,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "desc": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what [&#8230;]",
-      "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "pubDate": "2026-12-16T09:59:53-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-      "desc": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:53:16 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Why has Australia sold half of its gold reserves?",
-      "desc": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:34:41 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
-      "desc": "Analysts say spending public funds in Trump&#039;s private venues &#039;creates undue influence opportunities&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:34:16 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -317,9 +347,9 @@
       "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 14:12:01 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
@@ -330,16 +360,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-      "desc": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:04:07 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Meta launches changes for teens in US following $18bn settlement",
@@ -412,7 +432,7 @@
       "sectionLabel": "IPO Centre"
     },
     {
-      "title": "Dow Jones Live Updates: S&amp;P 500, Nasdaq rise as chip stocks lead AI rebound; Micron jumps 6%",
+      "title": "Dow Jones Highlights: Nasdaq, S&amp;P surge 1% as semiconductor stocks lift US markets",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
       "pubDate": "Wed, 16 Dec 2026 18:32:52 +0530",
@@ -622,6 +642,16 @@
       "sectionLabel": "Global Markets"
     },
     {
+      "title": "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
+      "desc": "The companies supplied about 40% of the $11 billion in servers imported by TikTok owner ByteDance into Southeast Asia since Washington began restricting advanced chip exports to China in 2022, a Reuters analysis of shipping records found. Most shipments took place in 2024 and 2025.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136781602.cms",
+      "pubDate": "Wed, 16 Dec 2026 13:12:53 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
       "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
       "desc": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
       "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&amp;at_campaign=rss",
@@ -812,16 +842,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-      "desc": "Companies linked to Chinese server maker Inspur Group shipped at least $4 billion of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.",
-      "link": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms",
-      "pubDate": "Wed, 16 Dec 2026 08:59:42 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
       "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
       "desc": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
       "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss",
@@ -950,50 +970,10 @@
       "source": "Economic Times Economy",
       "section": "indian-economy",
       "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
-      "desc": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares. The S&amp;P 500 neared erasing gains, while Nasdaq stayed below its October peak. Treasury yields hovered near 4.82%, oil below $76, and investors awaited retail sales. Fed officials signaled hikes as banks in Europe, Britain and Japan faced increases.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
-      "pubDate": "Wed, 16 Dec 2026 06:16:57 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "desc": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 23:08:57 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Tech Life",
-      "desc": "A music streaming platform is banning fully AI-generated content.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 21:00:00 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Credit union closes as members' savings returned",
-      "desc": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 20:12:06 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-16T18:43:47.662Z",
+    "generatedAt": "2026-12-17T00:47:34.145Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -1002,7 +982,7 @@
         "price": 25666.7,
         "change": -233.9,
         "changePct": -0.9,
-        "timestamp": "2026-12-16T18:43:47.408Z",
+        "timestamp": "2026-12-17T00:47:33.868Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -1010,7 +990,7 @@
         "price": 83528.36,
         "change": -931.55,
         "changePct": -1.1,
-        "timestamp": "2026-12-16T18:43:47.460Z",
+        "timestamp": "2026-12-17T00:47:33.940Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -1018,41 +998,41 @@
         "price": 63250.95,
         "change": -830.8,
         "changePct": -1.3,
-        "timestamp": "2026-12-16T18:43:47.498Z",
+        "timestamp": "2026-12-17T00:47:33.976Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
         "price": 92.08,
-        "change": 0.1,
-        "changePct": 0.11,
-        "timestamp": "2026-12-16T18:43:47.532Z",
+        "change": 0,
+        "changePct": 0,
+        "timestamp": "2026-12-17T00:47:34.015Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 107710,
-        "change": -2955,
-        "changePct": -2.67,
-        "timestamp": "2026-12-16T18:43:47.571Z",
+        "price": 109080,
+        "change": 1356,
+        "changePct": 1.26,
+        "timestamp": "2026-12-17T00:47:34.055Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 123702,
-        "change": -4586,
-        "changePct": -3.58,
-        "timestamp": "2026-12-16T18:43:47.610Z",
+        "price": 126648,
+        "change": 2996,
+        "changePct": 2.42,
+        "timestamp": "2026-12-17T00:47:34.108Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7215,
-        "change": 210,
-        "changePct": 3,
-        "timestamp": "2026-12-16T18:43:47.662Z",
+        "price": 7251,
+        "change": 38,
+        "changePct": 0.52,
+        "timestamp": "2026-12-17T00:47:34.145Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
