@@ -1,85 +1,425 @@
 {
-  "generatedAt": "2026-12-17T06:57:10.171Z",
+  "generatedAt": "2026-12-17T14:08:19.024Z",
   "articles": [
     {
-      "title": "Rising food prices deepen pressure on families",
-      "desc": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
-      "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:15:52 GMT",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "desc": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:43:08 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "desc": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "pubDate": "Thu, 17 Dec 2026 11:17:44 +0530",
+      "title": "Staff and customers relieved budget retailer Poundland saved",
+      "desc": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
+      "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:35:42 GMT",
       "image": "",
-      "source": "Economic Times Markets",
+      "source": "BBC Business",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "desc": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at 92.13 on Wednesday. Sensex and Nifty fell, despite foreign investors buying Rs 1,984.41 crore in shares.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-      "pubDate": "Thu, 17 Dec 2026 11:15:17 +0530",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "pubDate": "2026-12-17T08:30:00-05:00",
       "image": "",
-      "source": "Economic Times Markets",
+      "source": "The Verge",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
-      "desc": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investors focused on growth prospects and chip pricing.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
-      "pubDate": "Thu, 17 Dec 2026 10:24:55 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 04:43:02 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-      "desc": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore—about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and Rs 49,500 crore, respectively. Hindustan Unilever, Bandhan Bank, SBI Cards, Berger Paints, Asian Paints, Shree Cement, and Aditya Birla Fashion rounded out the ten biggest eroders.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
-      "pubDate": "Thu, 17 Dec 2026 10:09:31 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
-      "desc": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
-      "pubDate": "Thu, 17 Dec 2026 09:59:21 +0530",
+      "title": "82% of Indian Organisations Report Higher Storage Costs Amid NAND Flash Price Hikes, Finds Dell-IDC Study",
+      "desc": "87% of organisations in India expect annual data growth of 10–30%, while 89% anticipate an increase in storage budgets over the next 12–24 months, even as efficiency is emerging as a key purchase consideration. 66% of the businesses are prioritising storage efficiency features. Read more!",
+      "link": "https://economictimes.indiatimes.com/tech/internet/82-of-indian-organisations-report-higher-storage-costs-amid-nand-flash-price-hikes-finds-dell-idc-study/articleshow/136823330.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:59:22 +0530",
       "image": "",
       "source": "Economic Times Industry",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "How crypto markets evolved between 2025 and 2026",
-      "desc": "After Bitcoin’s strong 2025 and sharp 2026 correction, the article argues that crypto markets are maturing through cycles and becoming more tied to broader economic conditions. It highlights future cryptography risks, blockchain applications such as stablecoins and tokenisation, and the need for careful research, risk management and reliable information.",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
-      "pubDate": "Thu, 17 Dec 2026 09:55:06 +0530",
+      "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+      "desc": "European Union says the &#039;landmark decision&#039; sends a &#039;very, very strong signal to all online platforms&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:20:28 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Poland's Orlen hit by cyberattack, halts gas trading",
+      "desc": "Poland has repeatedly accused Russia of waging a campaign of sabotage, cyberattacks and disinformation since Moscow's 2022 invasion of Ukraine. Russia has denied the accusations.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/polands-orlen-hit-by-cyberattack-halts-gas-trading/articleshow/136823019.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:48:47 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US Stock Market Live: US stock futures extend rally as chipmakers climb, Micron earnings in focus",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:36:35 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the ‘mother of all trade deals’",
+      "desc": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1, while opening opportunities across manufacturing, agriculture and services.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:35:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "desc": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 14:04:59 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 14:03:48 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "desc": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:43:08 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Staff and customers relieved budget retailer Poundland saved",
+      "desc": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
+      "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:35:42 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "pubDate": "2026-12-17T08:30:00-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "82% of Indian Organisations Report Higher Storage Costs Amid NAND Flash Price Hikes, Finds Dell-IDC Study",
+      "desc": "87% of organisations in India expect annual data growth of 10–30%, while 89% anticipate an increase in storage budgets over the next 12–24 months, even as efficiency is emerging as a key purchase consideration. 66% of the businesses are prioritising storage efficiency features. Read more!",
+      "link": "https://economictimes.indiatimes.com/tech/internet/82-of-indian-organisations-report-higher-storage-costs-amid-nand-flash-price-hikes-finds-dell-idc-study/articleshow/136823330.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:59:22 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+      "desc": "European Union says the &#039;landmark decision&#039; sends a &#039;very, very strong signal to all online platforms&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:20:28 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Poland's Orlen hit by cyberattack, halts gas trading",
+      "desc": "Poland has repeatedly accused Russia of waging a campaign of sabotage, cyberattacks and disinformation since Moscow's 2022 invasion of Ukraine. Russia has denied the accusations.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/polands-orlen-hit-by-cyberattack-halts-gas-trading/articleshow/136823019.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:48:47 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "US Stock Market Live: US stock futures extend rally as chipmakers climb, Micron earnings in focus",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:36:35 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the ‘mother of all trade deals’",
+      "desc": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1, while opening opportunities across manufacturing, agriculture and services.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:35:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "How the Government of India’s top 10 stock holdings performed in 2026 so far",
+      "desc": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank leads the top 10 with 29.54% gains in 2026.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:17:06 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "India-EU Trade Deal: 50+ Stocks That Could Win Big",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-trade-deal-50-stocks-that-could-win-big/videoshow/136821802.cms",
+      "pubDate": "Thu, 17 Dec 2026 18:04:02 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "desc": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:30:24 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+      "desc": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
+      "link": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:23:30 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+      "desc": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:20:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "desc": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:18:37 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
+      "desc": "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike. Easing energy prices have reduced inflation concerns amid geopolitical tensions.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms",
+      "pubDate": "Thu, 17 Dec 2026 17:47:53 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Accenture reports $19.44 billion quarterly revenue, beats estimates on consulting demand",
+      "desc": "Consulting revenue rose 5% to $9.82 billion, topping analysts' average estimate of $9.63 billion, while managed services revenue gained 4% to $9.62 billion, slightly shy of the $9.65 billion estimate.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
+      "pubDate": "Thu, 17 Dec 2026 17:36:34 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:02:26 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+      "desc": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+      "pubDate": "Thu, 17 Dec 2026 11:56:50 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month",
+      "desc": "Five BSE 200 stocks, including Apollo Hospitals, Marico, NSE, Sun Pharma and Zydus Lifesciences, touched fresh 52-week highs as Sensex gained 49 points. NSE led monthly gains at nearly 27%, followed by Sun Pharma and Apollo Hospitals.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-27-in-a-month/slideshow/136819912.cms",
+      "pubDate": "Thu, 17 Dec 2026 17:03:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "desc": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on [&#8230;]",
+      "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "pubDate": "2026-12-17T06:26:21-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details",
+      "desc": "Stablecoins emerged as the top first investment choice among crypto investors in 2026, attracting 42%, followed by altcoins at 29%, Bitcoin at 15% and Ethereum at 5%, according to WazirX's crypto trends report. Memecoin data requires clarification.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-and-memecoins-among-5-asset-categories-investors-choose-as-their-first-investment-check-details/slideshow/136819696.cms",
+      "pubDate": "Thu, 17 Dec 2026 16:56:08 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "desc": "Tencent and Alibaba have both looked into using US data centers, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computing power overseas data centers can provide Chinese customers without US approval.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
+      "pubDate": "Thu, 17 Dec 2026 16:50:28 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+      "desc": "US President Donald Trump\" has repeatedly said they can't have our best things. They can't have our crown jewels,\" Bessent said during an on-stage conversation at the America Business Forum in Miami.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/articleshow/136819186.cms",
+      "pubDate": "Thu, 17 Dec 2026 16:46:59 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Rupee edges down, volatility expectations dampen",
+      "desc": "The rupee ended Thursday 0.2% lower at 92.2925 per dollar, weighed down by rising oil prices, a firm dollar and corporate demand. Although the dollar index slipped after approaching a 21-month peak, markets still anticipated Federal Reserve tightening next year. Brent climbed 2% to $87.8 a barrel amid tanker-fire concerns near the Strait of Hormuz, while traders saw the rupee trading between 91.50 and 93 through year-end.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
+      "pubDate": "Thu, 17 Dec 2026 16:40:59 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:58:14 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "desc": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:55:00 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "desc": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:07:16 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Rising demand for charity's food and fuel vouchers",
+      "desc": "The charity Caring Cooks says an increasing number of working families are asking for support.",
+      "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:36:04 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "desc": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:58:48 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "India-EU FTA, the 'mother of all deals': What India gets, what it gives and what it means for you",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-the-mother-of-all-deals-what-india-gets-what-it-gives-and-what-it-means-for-you/freeform/136813575/",
+      "pubDate": "Thu, 17 Dec 2026 13:13:45 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "What we know about Andy Burnham's 10-year plan",
+      "desc": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+      "link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:10:05 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+      "desc": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying after recent losses supported the rally, while NAND pricing trends remained a key factor for the stock's outlook.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+      "pubDate": "Thu, 17 Dec 2026 12:07:09 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
     },
     {
       "title": "'Life saver' soft play centres close as costs rise",
@@ -96,26 +436,6 @@
       "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 06:22:05 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Rising food prices deepen pressure on families",
-      "desc": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
-      "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:15:52 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "'The moment I realised I couldn't feed my family'",
-      "desc": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
-      "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:09:28 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "global-markets",
@@ -152,26 +472,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "The Papers: 'Two-tier BBC tax' and 'Burnham's Big Call'",
-      "desc": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 05:29:45 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 05:13:55 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
       "title": "Micron stock surges on expanded Apple deal ahead of earnings",
       "desc": "Micron shares surge following an expanded $8.5 billion Apple partnership, alongside plans to expand Virginia manufacturing. AI-driven memory demand, supply shortages and upcoming earnings keep investors focused on growth prospects and chip pricing.",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
@@ -180,16 +480,6 @@
       "source": "Economic Times Markets",
       "section": "earnings-calls",
       "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 04:43:02 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
@@ -272,16 +562,6 @@
       "sectionLabel": "Earnings Calls"
     },
     {
-      "title": "India and EU sign trade deal covering 2 billion people",
-      "desc": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 03:35:09 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "desc": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&amp;at_campaign=rss",
@@ -300,16 +580,6 @@
       "source": "Economic Times Industry",
       "section": "business",
       "sectionLabel": "Business"
-    },
-    {
-      "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-      "desc": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
-      "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 03:09:13 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     },
     {
       "title": "Character.AI gets court approval to sell its business for $25 million",
@@ -472,7 +742,7 @@
       "sectionLabel": "Indian Economy"
     },
     {
-      "title": "Stock Market Live Updates: Sensex trades flat, Nifty below 25,600; tech stocks among top laggards",
+      "title": "Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
       "pubDate": "Thu, 17 Dec 2026 07:02:40 +0530",
@@ -492,14 +762,14 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "desc": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 01:02:48 +0000",
+      "title": "SpaceX developing in-house AI chip with Broadcom; Elon Musk denies report",
+      "desc": "SpaceX is reportedly working with Broadcom on a chip, though Elon Musk rejected the report. The plan could involve production from 2028, while design work may not finish until 2029. The chip would serve data centres on Earth, and TSMC may fabricate it, not Terafab. Broadcom supplies processors for cloud firms, while SpaceX uses Nvidia hardware and expanded chip commitments.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/articleshow/136812667.cms",
+      "pubDate": "Thu, 17 Dec 2026 06:33:18 +0530",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
     },
     {
       "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
@@ -522,50 +792,10 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:10:30 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "desc": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:07:29 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "desc": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "desc": "UK maritime agency reports &#039;multiple casualties&#039; but does not say who was behind the attack in the key waterway.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 23:57:32 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "desc": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 22:31:12 GMT",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "desc": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:01:02 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "global-markets",
@@ -602,26 +832,6 @@
       "sectionLabel": "Technology"
     },
     {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "desc": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "pubDate": "2026-12-16T13:30:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "pubDate": "2026-12-16T13:20:59-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
       "title": "From Helsinki to Brussels: The long road to India-EU trade pact",
       "desc": "India and the European Union signed a free trade agreement in Brussels on December 16, 2026. Negotiations began in 2007, stalled in 2013, and resumed in 2022 after disputes blocked progress. Leaders agreed to restart talks in 2021, paving the way for negotiations the following year. Talks covered goods, services, investment, procurement, intellectual property, customs and sustainable development among other subjects.",
       "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/from-helsinki-to-brussels-the-long-road-to-india-eu-trade-pact/articleshow/136799555.cms",
@@ -652,26 +862,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "desc": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "pubDate": "2026-12-16T11:33:19-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Messy politics of funding the BBC far from over",
-      "desc": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-      "link": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:01:41 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
       "title": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
       "desc": "Indian equities corrected sharply amid global risk aversion, technology stock weakness, inflation concerns and monetary tightening fears. Against this uncertain backdrop, analysts recommend five stocks for Thursday, including Lupin, Allied Blenders, Lotus Developers, Swan Corp and Britannia, with specified targets and stop-loss levels.",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
@@ -692,16 +882,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "desc": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Travelodge criticised for ending bookings for rough sleepers",
       "desc": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
       "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&amp;at_campaign=rss",
@@ -720,339 +900,69 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "desc": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 13:31:55 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
-      "desc": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a switch operation. The central bank reported prices ranging from 95.78 to 102.20 rupees, with shorter bonds priced at 100.12 to 101 rupees. The transaction spreads repayments as India prepares to borrow 16 trillion rupees this fiscal year.",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:58:42 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
-      "desc": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than using its current accounting approach. HSBC expects its capital ratio and shareholder payouts to remain largely unchanged, while reporting dividends and market-value gains or losses instead of its share of BoCom profits.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:56:58 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Veritas Finance shares drop nearly 11 pc in market debut trade",
-      "desc": "Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE, it settled at Rs 312.80. BSE trading saw a low of Rs 308.50. The lender’s Rs 1,183.57-crore IPO was subscribed 1.06 times after bidding closed Friday.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:54:33 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
-      "desc": "InCred Holdings shares ended higher on debut, recovering from an initial listing discount on both exchanges. The stock listed at Rs 129 on BSE and Rs 129.80 on NSE, below its Rs 130 issue price. It closed at Rs 139.70 on BSE and Rs 141.09 on NSE, rising 7.46 and 8.53 per cent respectively. The Rs 1,494-crore IPO was subscribed 4.41 times, with fresh shares and an offer for sale.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:51:47 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
-      "desc": "Mahindra Lifespace has leased 41.32 acres at its Chennai industrial park to Princeton Digital Group (PDG), expanding the company’s development footprint at Origins by Mahindra to more than 51 acres. The park is a joint venture between Mahindra World City Developers and Sumitomo Corporation. The deal supports PDG’s plans to grow its Chennai data-centre operations.",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:46:38 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
-      "desc": "Nexus Select Trust has agreed to buy Patna’s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on long-term lease. The deal involves acquiring shares in mall owner Utkarsh Sfatik, with payment planned in trust units or cash if a preferential allotment is not completed. Anarock advised on the transaction.",
-      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:43:16 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "Dow Jones Highlights: Nasdaq, S&amp;P surge 1% as semiconductor stocks lift US markets",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:32:52 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
-      "desc": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
-      "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 12:59:23 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Indian bonds fall, hit by higher oil prices, US yields",
-      "desc": "Indian government bond yields edged higher on Wednesday, ending a three-session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036 yield rose two basis points, while the newly issued 2036 bond yield ticked up. Brent gained after US inventory data, and the ten-year Treasury yield advanced after five declines. Upcoming state-owned borrowing and tighter liquidity added pressure, prompting an RBI two-trillion-rupee repo auction.",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:25:19 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Why cyber hacking is helping revive technology many thought obsolete",
-      "desc": "A family business is helping Kodak's return to the international microfilm market.",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 12:39:36 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here’s why",
-      "desc": "Indian gold ETFs attracted over $1 billion in November inflows, outperforming global peers as lower bullion prices encouraged bargain buying. Gold and silver ETFs together received over Rs 18,000 crore, amid rising fund manager interest and investor demand for precious metals.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
-      "pubDate": "Wed, 16 Dec 2026 18:07:05 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "What is happening to UK prices?",
-      "desc": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 12:28:25 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
-      "desc": "Five BSE 200 stocks, including Vishal Mega Mart, Jio Platforms and ONGC, hit fresh 52-week lows as the Sensex tumbled 922 points. Vishal Mega Mart plunged 17% in a month.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
-      "pubDate": "Wed, 16 Dec 2026 17:38:47 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "desc": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 12:01:59 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "How Sebi is rewriting market rules to attract foreign investors",
-      "desc": "Sebi is rolling out a series of reforms to make Indian markets more accessible to foreign investors. Changes include faster FPI registration, easier onboarding, relaxed settlement norms and wider investment access.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms",
-      "pubDate": "Wed, 16 Dec 2026 17:25:35 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
-      "desc": "The rupee slipped 12 paise to 92.11 per US dollar on Wednesday, pressured by rising oil prices, a firmer dollar and losses in domestic shares. Brent crude advanced 0.85 per cent and the dollar index climbed 0.47 per cent. Foreign institutional buying and optimism over a trade agreement softened the decline, though analysts expect US yields and dollar strength to weigh.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
-      "pubDate": "Wed, 16 Dec 2026 16:39:39 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Warren Buffett’s will explained: Who gets what from legendary investor’s fortune?",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms",
-      "pubDate": "Wed, 16 Dec 2026 16:22:01 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "India opens to free trade with developed world in historic policy pivot",
-      "desc": "India has moved closer to trade agreements with the US, Canada and the European Union within days, accelerating a broader shift away from decades of protectionism towards deeper integration with developed economies. The deals could initially raise imports and expose domestic firms to tougher competition, but New Delhi is betting that better access to high-income markets will lift exports, investment and manufacturing as it targets $2 trillion in annual exports by 2030-31.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-opens-to-free-trade-with-developed-world-in-historic-policy-pivot/articleshow/136785898.cms",
-      "pubDate": "Wed, 16 Dec 2026 15:38:14 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
-      "desc": "Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
-      "pubDate": "Wed, 16 Dec 2026 15:22:53 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Carlsberg India IPO: Is this beer stock worth a toast?",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
-      "pubDate": "Wed, 16 Dec 2026 15:11:01 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "desc": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 09:11:30 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "India-US trade deal to boost food processing, labour-intensive sector exports: TPCI",
-      "desc": "India’s deal with the United States is expected to boost food and labour-intensive exports. The deal places 70% of India’s exports within markets served by its FTA partners. Both countries target $500 billion trade by 2030, from nearly $250 billion in 2025. Export opportunities include processed foods, seafood, rice, spices, tea, coffee, oilseeds and selected fruits. India safeguarded dairy, meat, poultry, cereals, millets and genetically modified foods in the agreement.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-to-boost-food-processing-labour-intensive-sector-exports-tpci/articleshow/136783851.cms",
-      "pubDate": "Wed, 16 Dec 2026 14:23:47 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "The geopolitical stakes of a skills gap",
-      "desc": "India’s AI autonomy depends on workers combining expertise with critical thinking, analysis, innovation and judgement. India ranks 40th among 98 countries, while its human-skills course enrolment growth trails comparable global rates. Although AI training enrolments are rising, employers report shortages in GenAI deployment, governance, security and other applied fields.",
-      "link": "https://economictimes.indiatimes.com/news/economy/policy/the-geopolitical-stakes-of-a-skills-gap/articleshow/136781810.cms",
-      "pubDate": "Wed, 16 Dec 2026 13:20:58 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Tesco plans grocery deliveries by drone",
-      "desc": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 07:44:32 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-      "desc": "The companies supplied about 40% of the $11 billion in servers imported by TikTok owner ByteDance into Southeast Asia since Washington began restricting advanced chip exports to China in 2022, a Reuters analysis of shipping records found. Most shipments took place in 2024 and 2025.",
-      "link": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136781602.cms",
-      "pubDate": "Wed, 16 Dec 2026 13:12:53 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
-      "desc": "On December 4, the supermarket chain said hackers accessed personal data of 14 million Australian customers and members without authorisation, including first name and surname, date of birth, address, email and phone number",
-      "link": "https://economictimes.indiatimes.com/tech/technology/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year/articleshow/136781235.cms",
-      "pubDate": "Wed, 16 Dec 2026 12:44:56 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-17T06:57:10.171Z",
+    "generatedAt": "2026-12-17T14:08:19.024Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
       {
         "symbol": "NIFTY 50",
-        "price": 25633.2,
-        "change": -33.5,
-        "changePct": -0.13,
-        "timestamp": "2026-12-17T06:57:09.931Z",
+        "price": 25660.25,
+        "change": -6.45,
+        "changePct": -0.03,
+        "timestamp": "2026-12-17T14:08:18.620Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 83573.43,
-        "change": 36.11,
-        "changePct": 0.04,
-        "timestamp": "2026-12-17T06:57:09.986Z",
+        "price": 83527.41,
+        "change": -9.91,
+        "changePct": -0.01,
+        "timestamp": "2026-12-17T14:08:18.713Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "NIFTY BANK",
-        "price": 63546.25,
-        "change": 295.3,
-        "changePct": 0.47,
-        "timestamp": "2026-12-17T06:57:09.993Z",
+        "price": 63579.75,
+        "change": 328.8,
+        "changePct": 0.52,
+        "timestamp": "2026-12-17T14:08:18.761Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 92.18,
-        "change": 0.1,
-        "changePct": 0.11,
-        "timestamp": "2026-12-17T06:57:10.058Z",
+        "price": 92.28,
+        "change": 0.2,
+        "changePct": 0.22,
+        "timestamp": "2026-12-17T14:08:18.846Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 109729,
-        "change": 1888,
-        "changePct": 1.75,
-        "timestamp": "2026-12-17T06:57:10.104Z",
+        "price": 109602,
+        "change": 1644,
+        "changePct": 1.52,
+        "timestamp": "2026-12-17T14:08:18.893Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 128504,
-        "change": 4718,
-        "changePct": 3.81,
-        "timestamp": "2026-12-17T06:57:10.138Z",
+        "price": 129326,
+        "change": 5406,
+        "changePct": 4.36,
+        "timestamp": "2026-12-17T14:08:18.962Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7347,
-        "change": 125,
-        "changePct": 1.74,
-        "timestamp": "2026-12-17T06:57:10.171Z",
+        "price": 7417,
+        "change": 225,
+        "changePct": 3.13,
+        "timestamp": "2026-12-17T14:08:19.024Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
