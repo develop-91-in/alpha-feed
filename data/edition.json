@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-18T20:58:24.583Z",
+  "generatedAt": "2026-12-19T00:18:08.776Z",
   "articles": [
+    {
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "desc": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "pubDate": "Sat, 19 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "desc": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 22:43:57 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "pubDate": "2026-12-18T17:37:33-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "desc": "Small importers previously excluded from the government&#039;s electronic tariff refund system will now be given access.",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 22:14:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Gas bills to rise by £237 a year from January",
+      "desc": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 21:26:25 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US stocks rise for third day but Micron stalls chip rally",
+      "desc": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&amp;P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+      "pubDate": "Sat, 19 Dec 2026 02:47:41 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "desc": "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 20:53:31 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
       "desc": "Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.",
@@ -12,74 +82,104 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "desc": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 20:06:01 +0000",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "desc": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "pubDate": "Sat, 19 Dec 2026 00:00:00 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "desc": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 19:57:35 GMT",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "desc": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "pubDate": "2026-12-18T18:47:42-05:00",
       "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
     },
     {
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "desc": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 18:50:52 +0000",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "desc": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "pubDate": "2026-12-18T18:04:08-05:00",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
     },
     {
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "desc": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 18:23:18 +0000",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "desc": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 23:01:42 GMT",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "desc": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 15:38:16 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "desc": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 15:33:47 +0000",
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "desc": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 22:43:57 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 15:20:54 GMT",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "desc": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "pubDate": "2026-12-18T17:37:33-05:00",
       "image": "",
-      "source": "BBC Technology",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "desc": "Small importers previously excluded from the government&#039;s electronic tariff refund system will now be given access.",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 22:14:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Gas bills to rise by £237 a year from January",
+      "desc": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 21:26:25 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "US stocks rise for third day but Micron stalls chip rally",
+      "desc": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&amp;P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+      "pubDate": "Sat, 19 Dec 2026 02:47:41 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "desc": "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 20:53:31 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
@@ -152,26 +252,6 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "desc": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 15:38:16 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "desc": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 15:33:47 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss",
@@ -232,7 +312,7 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Dow Jones Live Updates: US stocks edge higher after Wall Street's blockbuster rally; S&amp;P 500 eyes weekly gains",
+      "title": "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers",
       "desc": "",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
       "pubDate": "Fri, 18 Dec 2026 18:39:10 +0530",
@@ -240,16 +320,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "pubDate": "2026-12-18T08:00:03-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "India bonds end week flat as oil spike spooks bulls",
@@ -280,16 +350,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "desc": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the space while [&#8230;]",
-      "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "pubDate": "2026-12-18T07:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "Leasehold rights and the limits of GST",
@@ -480,16 +540,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "'Judge me on the cost of living' says PM",
-      "desc": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
-      "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 06:00:23 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     },
     {
       "title": "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
@@ -730,50 +780,10 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "desc": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 00:17:57 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "desc": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 00:02:50 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "desc": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 00:01:55 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "desc": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 23:22:33 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-18T20:58:24.582Z",
+    "generatedAt": "2026-12-19T00:18:08.776Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -782,7 +792,7 @@
         "price": 25728.55,
         "change": 68.3,
         "changePct": 0.27,
-        "timestamp": "2026-12-18T20:58:24.094Z",
+        "timestamp": "2026-12-19T00:18:08.284Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -790,7 +800,7 @@
         "price": 83912.12,
         "change": 325.57,
         "changePct": 0.39,
-        "timestamp": "2026-12-18T20:58:24.210Z",
+        "timestamp": "2026-12-19T00:18:08.394Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -798,7 +808,7 @@
         "price": 63909.6,
         "change": 329.85,
         "changePct": 0.52,
-        "timestamp": "2026-12-18T20:58:24.284Z",
+        "timestamp": "2026-12-19T00:18:08.472Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -806,33 +816,33 @@
         "price": 92.3,
         "change": 0.01,
         "changePct": 0.01,
-        "timestamp": "2026-12-18T20:58:24.358Z",
+        "timestamp": "2026-12-19T00:18:08.552Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 108923,
-        "change": -1902,
-        "changePct": -1.72,
-        "timestamp": "2026-12-18T20:58:24.437Z",
+        "price": 109059,
+        "change": -1766,
+        "changePct": -1.59,
+        "timestamp": "2026-12-19T00:18:08.626Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 127603,
-        "change": -2143,
-        "changePct": -1.65,
-        "timestamp": "2026-12-18T20:58:24.509Z",
+        "price": 127915,
+        "change": -1831,
+        "changePct": -1.41,
+        "timestamp": "2026-12-19T00:18:08.699Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7474,
-        "change": 6,
-        "changePct": 0.07,
-        "timestamp": "2026-12-18T20:58:24.582Z",
+        "price": 7481,
+        "change": 13,
+        "changePct": 0.17,
+        "timestamp": "2026-12-19T00:18:08.776Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
