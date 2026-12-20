@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:38:25.278Z",
+  "generatedAt": "2026-12-20T15:59:08.412Z",
   "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
   "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
   "items": [
@@ -8,7 +8,7 @@
       "price": 25728.55,
       "change": 61.85,
       "changePct": 0.24,
-      "timestamp": "2026-12-20T10:38:24.997Z",
+      "timestamp": "2026-12-20T15:59:08.145Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
@@ -16,7 +16,7 @@
       "price": 83654.4,
       "change": 117.1,
       "changePct": 0.14,
-      "timestamp": "2026-12-20T10:38:25.051Z",
+      "timestamp": "2026-12-20T15:59:08.204Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
@@ -24,7 +24,7 @@
       "price": 63909.6,
       "change": 658.7,
       "changePct": 1.04,
-      "timestamp": "2026-12-20T10:38:25.097Z",
+      "timestamp": "2026-12-20T15:59:08.258Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
@@ -32,7 +32,7 @@
       "price": 92.31,
       "change": 0.03,
       "changePct": 0.03,
-      "timestamp": "2026-12-20T10:38:25.143Z",
+      "timestamp": "2026-12-20T15:59:08.295Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
@@ -40,7 +40,7 @@
       "price": 109154,
       "change": -1683,
       "changePct": -1.52,
-      "timestamp": "2026-12-20T10:38:25.189Z",
+      "timestamp": "2026-12-20T15:59:08.336Z",
       "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
       "unit": "₹/10g"
     },
@@ -49,7 +49,7 @@
       "price": 128029,
       "change": -1730,
       "changePct": -1.33,
-      "timestamp": "2026-12-20T10:38:25.232Z",
+      "timestamp": "2026-12-20T15:59:08.371Z",
       "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
       "unit": "₹/kg"
     },
@@ -58,7 +58,7 @@
       "price": 7448,
       "change": -20,
       "changePct": -0.27,
-      "timestamp": "2026-12-20T10:38:25.278Z",
+      "timestamp": "2026-12-20T15:59:08.412Z",
       "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
       "unit": "₹/bbl"
     }
