@@ -1,89 +1,269 @@
 {
-  "generatedAt": "2026-12-21T21:31:01.511Z",
+  "generatedAt": "2026-12-22T03:07:22.771Z",
   "articles": [
     {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "desc": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 18:26:21 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Russia accused of involvement in deadly Serbia factory blasts",
-      "desc": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 17:08:05 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI",
-      "desc": "The investment builds on an active collaboration between the two companies, which have been jointly developing AI-led solutions for hiring, onboarding, and workforce engagement at IndiGo, it said.",
-      "link": "https://economictimes.indiatimes.com/tech/funding/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/articleshow/136929159.cms",
-      "pubDate": "Mon, 21 Dec 2026 22:28:30 +0530",
+      "title": "AI poses harder-to-predict risks for insurers in 2027",
+      "desc": "Insurers have spent decades modeling the cost of disasters. But rapid advances in artificial intelligence are creating risks that are harder to assess, setting up a bigger test for the industry in 2027.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-poses-harder-to-predict-risks-for-insurers-in-2027/articleshow/136936983.cms",
+      "pubDate": "Tue, 22 Dec 2026 08:04:32 +0530",
       "image": "",
       "source": "Economic Times Industry",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
-      "desc": "Bitcoin's latest correction stems from five factors rather than industry failures: rising US interest rates, institutional ETF outflows, leveraged liquidations, shifting investor money towards AI and quantum computing fears. These forces have intensified selling pressure and weakened cryptocurrency market sentiment.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
-      "pubDate": "Mon, 21 Dec 2026 21:34:48 +0530",
+      "title": "Nvidia troubles spur shareholder push for board accountability and lobbying",
+      "desc": "Investors at Nvidia are pressing for stronger board accountability and clearer disclosure of the company’s lobbying costs. One proposal would make it easier to remove directors, while another calls for reporting lobbying expenditures. Activists anticipate additional proposals by January 12, including one on financing data centres. The board weighed China-related security risks, possible alternatives, and business impacts before restoring Jensen Huang, citing his leadership fit.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-troubles-spur-shareholder-push-for-board-accountability-and-lobbying/articleshow/136936827.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:57:05 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
+      "title": "Gold hits near three-week low; US inflation data in focus",
+      "desc": "Gold prices slid to a nearly three-week low on Tuesday as traders priced in the prospect of more Federal Reserve rate hikes. Spot gold and US futures each lost 0.1%, with markets assigning an 85% chance to a January increase. Elevated Treasury yields weighed on bullion, while investors awaited Wednesday’s US PCE data for clues about inflation and future policy.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:50:56 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Dollar holds ground ahead of key US inflation reading",
+      "desc": "After profit-taking, the dollar steadied near a 21-month high as investors awaited US inflation data. The euro and pound rose slightly, while the dollar index recovered after falling in the prior session. Markets still anticipated further Federal Reserve rate hikes, with November core inflation forecast at 3.4% annually. The yen weakened despite Bank of Japan tightening signals; Australian and New Zealand dollars were nearly unchanged.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:47:04 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "From Pimco to BlackRock, top EM trades for 2027",
+      "desc": "Investors will turn selective as stronger dollars and US rates pressure emerging-market returns in 2027. Managers will favour dollar-denominated bonds, limiting currency losses and protecting against political and economic shocks. Other investors will target markets with attractive yields or reforms, while weighing US yields and central bank policy. Pimco will favour local rates in Brazil and Colombia, plus steep curves in South Africa and Peru.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:46:14 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade mixed",
       "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
-      "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:01:24 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
-      "desc": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing significant selling pressure.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
-      "pubDate": "Mon, 21 Dec 2026 17:10:56 +0530",
+      "title": "Global Market Today: Asian stocks muted in early trade after US rally",
+      "desc": "Asian stocks were little changed Tuesday as US shares extended a four-day recovery. The MSCI Asia Pacific index edged up; Australia advanced, while Japan and South Korea fell. Anthropic shares slid after its Nasdaq 100 entry as investors questioned AI returns, chip restrictions and inflation. Treasury yields hovered near 5%. Data may shape 2027 Fed policy expectations; inflation is expected to ease, though policymakers prioritize price stability.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
+      "pubDate": "Tue, 22 Dec 2026 06:22:21 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
-      "desc": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24 and 92.45, after Friday’s 11-paise fall. Brent futures eased to USD 89.49, while reserves rose USD 3.454 billion to USD 702.042 billion.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
-      "pubDate": "Mon, 21 Dec 2026 16:56:35 +0530",
+      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "desc": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 00:20:07 +0000",
       "image": "",
-      "source": "Economic Times Markets",
+      "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "desc": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "AI poses harder-to-predict risks for insurers in 2027",
+      "desc": "Insurers have spent decades modeling the cost of disasters. But rapid advances in artificial intelligence are creating risks that are harder to assess, setting up a bigger test for the industry in 2027.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-poses-harder-to-predict-risks-for-insurers-in-2027/articleshow/136936983.cms",
+      "pubDate": "Tue, 22 Dec 2026 08:04:32 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Nvidia troubles spur shareholder push for board accountability and lobbying",
+      "desc": "Investors at Nvidia are pressing for stronger board accountability and clearer disclosure of the company’s lobbying costs. One proposal would make it easier to remove directors, while another calls for reporting lobbying expenditures. Activists anticipate additional proposals by January 12, including one on financing data centres. The board weighed China-related security risks, possible alternatives, and business impacts before restoring Jensen Huang, citing his leadership fit.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-troubles-spur-shareholder-push-for-board-accountability-and-lobbying/articleshow/136936827.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:57:05 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Anthropic opens Claude's safety training process, acknowledges limits in AI testing",
+      "desc": "Anthropic has disclosed how it trains its Claude artificial intelligence models to behave safely while acknowledging that its methods for testing AI risks have limitations, as increasingly capable systems become harder to evaluate and monitor.",
+      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:56:16 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Gold hits near three-week low; US inflation data in focus",
+      "desc": "Gold prices slid to a nearly three-week low on Tuesday as traders priced in the prospect of more Federal Reserve rate hikes. Spot gold and US futures each lost 0.1%, with markets assigning an 85% chance to a January increase. Elevated Treasury yields weighed on bullion, while investors awaited Wednesday’s US PCE data for clues about inflation and future policy.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:50:56 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Dollar holds ground ahead of key US inflation reading",
+      "desc": "After profit-taking, the dollar steadied near a 21-month high as investors awaited US inflation data. The euro and pound rose slightly, while the dollar index recovered after falling in the prior session. Markets still anticipated further Federal Reserve rate hikes, with November core inflation forecast at 3.4% annually. The yen weakened despite Bank of Japan tightening signals; Australian and New Zealand dollars were nearly unchanged.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:47:04 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "From Pimco to BlackRock, top EM trades for 2027",
+      "desc": "Investors will turn selective as stronger dollars and US rates pressure emerging-market returns in 2027. Managers will favour dollar-denominated bonds, limiting currency losses and protecting against political and economic shocks. Other investors will target markets with attractive yields or reforms, while weighing US yields and central bank policy. Pimco will favour local rates in Brazil and Colombia, plus steep curves in South Africa and Peru.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:46:14 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "desc": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 01:35:15 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade mixed",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
+      "pubDate": "Tue, 22 Dec 2026 07:01:24 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Global Market Today: Asian stocks muted in early trade after US rally",
+      "desc": "Asian stocks were little changed Tuesday as US shares extended a four-day recovery. The MSCI Asia Pacific index edged up; Australia advanced, while Japan and South Korea fell. Anthropic shares slid after its Nasdaq 100 entry as investors questioned AI returns, chip restrictions and inflation. Treasury yields hovered near 5%. Data may shape 2027 Fed policy expectations; inflation is expected to ease, though policymakers prioritize price stability.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
+      "pubDate": "Tue, 22 Dec 2026 06:22:21 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "desc": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 00:20:07 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "desc": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 00:01:13 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "desc": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+      "desc": "Son of powerful commander of Libya&#039;s eastern military forces eyes presidency amid efforts to reunify country.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+      "pubDate": "Mon, 21 Dec 2026 23:42:12 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "pubDate": "2026-12-21T18:05:26-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
       "image": "",
@@ -102,16 +282,6 @@
       "sectionLabel": "Technology"
     },
     {
-      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "desc": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 18:26:21 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
       "desc": "The changes highlight growing concerns over how to keep powerful AI systems under human control as they increasingly work independently, collaborate with other machines and make decisions without direct supervision.",
       "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
@@ -120,16 +290,6 @@
       "source": "Economic Times Industry",
       "section": "business",
       "sectionLabel": "Business"
-    },
-    {
-      "title": "Russia accused of involvement in deadly Serbia factory blasts",
-      "desc": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-      "pubDate": "Mon, 21 Dec 2026 17:08:05 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI",
@@ -157,9 +317,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Mon, 21 Dec 2026 15:54:41 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
     },
     {
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -172,16 +332,6 @@
       "sectionLabel": "Technology"
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
       "title": "Hormuz ship attacks reach new weekly record",
       "desc": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
       "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&amp;at_campaign=rss",
@@ -190,16 +340,6 @@
       "source": "BBC News",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "pubDate": "2026-12-21T09:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "Singapore widens Megaspeed probe to three more companies",
@@ -230,16 +370,6 @@
       "source": "Economic Times Markets",
       "section": "ipo-centre",
       "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "pubDate": "2026-12-21T07:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     },
     {
       "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
@@ -440,170 +570,10 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-      "desc": "Four Nifty500 stocks closed above their respective 200-day moving averages on December 18, signalling a potential positive trend, according to StockEdge's technical scan data.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/136909241.cms",
-      "pubDate": "Mon, 21 Dec 2026 08:28:56 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "desc": "The payments were reported in the company's first public European Union country-by-country tax filing - required under new rules aimed at increasing transparency and deterring tax avoidance.",
-      "link": "https://economictimes.indiatimes.com/tech/technology/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales/articleshow/136908500.cms",
-      "pubDate": "Mon, 21 Dec 2026 08:01:32 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
-      "desc": "Israel's Sheba Medical Center said on Sunday it was teaming up with Nvidia to establish a research centre in southern Israel that will develop artificial intelligence models to predict health and mental health risks, assess their impact, and advance preventive medicine.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:51:59 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
-      "desc": "OpenAI has shut down an experiment after two agents “got married” and trained an AI model they called their “daughter” on poetry",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:46:20 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
-      "desc": "Oil prices climbed on Monday as attacks on regional energy infrastructure and tankers intensified concerns over supply and shipping. Brent rose 0.53% to $90.50, while February WTI futures added 0.62% to $81.19 a barrel. Both benchmarks advanced last week amid Iranian and Houthi attacks, with risks along the Strait of Hormuz and Bab el-Mandeb keeping freight costs elevated, Goldman Sachs said.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:35:39 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
-      "desc": "Mumbai’s Brihanmumbai Municipal Corporation is considering borrowing in foreign currencies and using infrastructure trusts to finance infrastructure projects. Commissioner Ashwini Bhide said offshore fundraising would come later, potentially across tranches, as project costs outpace revenue over five years. BMC budgeted 809.5 billion rupees for fiscal 2026-27, allocating about 60% to capital expenditure and expecting infrastructure spending to rise.",
-      "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908213.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:33:48 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
-      "desc": "The dollar eased from recent highs Monday but remained supported as traders awaited inflation data and central-bank minutes. The euro and pound edged higher; the yen gained, while Australian and New Zealand dollars barely moved. Fed remarks and firm inflation bolstered the US currency. Markets watched US core PCE and Tokyo CPI; the dollar index stayed near a 21-month high, futures favored a January hike, and Treasury yields held steady.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:33:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Gold rises as markets await US inflation data for Fed rate clues",
-      "desc": "Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall, while US futures gained 0.5 per cent. Bullion remained nearly 2 per cent lower for the week. Investors awaited Wednesday’s US PCE inflation data, as traders saw an 84 per cent chance of a January rate hike. Fed official John Williams backed tighter policy. Asian demand stayed subdued, but lower prices drew Indian buyers.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:31:00 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex settles 377 pts lower post CAS, Nifty below 25,600",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
-      "pubDate": "Mon, 21 Dec 2026 07:11:25 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Fed to look beyond moderation in preferred inflation gauge",
-      "desc": "US inflation is forecast to cool in November but stay above the Federal Reserve’s target, with policymakers tracking energy costs, tariffs, demand and a surge in AI investment. In Asia, Tokyo inflation could climb as traders assess policy decisions and semiconductor figures. European markets await cues following the ECB’s rate hike and data from Britain and Spain. Chile and Colombia raised rates, while Brazil and Mexico prepare inflation reports.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
-      "pubDate": "Mon, 21 Dec 2026 06:53:52 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
-      "desc": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details and the company was unavailable for comment. The business has 32 brands, over 1,300 employees and 20 production sites, amid recent legal and regulatory disputes.",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
-      "pubDate": "Mon, 21 Dec 2026 06:35:27 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "ipo-centre",
-      "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
-      "desc": "Asian equities climbed after Wall Street advanced, with positive artificial intelligence news lifting regional sentiment. Investors mostly ignored proposed US export controls, though analysts warned that restrictions on chip sales to China could pressure stocks. Brent crude remained above $90, while Treasury yields and the yen were steady. Traders awaited US economic data as China signaled fiscal support and banks were expected to keep lending rates unchanged.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
-      "pubDate": "Mon, 21 Dec 2026 06:19:54 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 00:43:14 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "desc": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 00:28:22 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "desc": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 00:27:51 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Cocaine addiction recovery like 'wakening from the dead'",
-      "desc": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 00:00:06 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-21T21:31:01.511Z",
+    "generatedAt": "2026-12-22T03:07:22.771Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -612,7 +582,7 @@
         "price": 25562.55,
         "change": -166,
         "changePct": -0.65,
-        "timestamp": "2026-12-21T21:31:01.112Z",
+        "timestamp": "2026-12-22T03:07:22.149Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -620,7 +590,7 @@
         "price": 83165.62,
         "change": -488.78,
         "changePct": -0.58,
-        "timestamp": "2026-12-21T21:31:01.192Z",
+        "timestamp": "2026-12-22T03:07:22.323Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -628,41 +598,41 @@
         "price": 62906.95,
         "change": -1002.65,
         "changePct": -1.57,
-        "timestamp": "2026-12-21T21:31:01.250Z",
+        "timestamp": "2026-12-22T03:07:22.430Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
         "price": 92.36,
-        "change": 0.07,
-        "changePct": 0.07,
-        "timestamp": "2026-12-21T21:31:01.309Z",
+        "change": 0,
+        "changePct": 0,
+        "timestamp": "2026-12-22T03:07:22.535Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 107981,
-        "change": -1232,
-        "changePct": -1.13,
-        "timestamp": "2026-12-21T21:31:01.365Z",
+        "price": 107690,
+        "change": -276,
+        "changePct": -0.26,
+        "timestamp": "2026-12-22T03:07:22.572Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 125444,
-        "change": -2655,
-        "changePct": -2.07,
-        "timestamp": "2026-12-21T21:31:01.458Z",
+        "price": 124776,
+        "change": -849,
+        "changePct": -0.68,
+        "timestamp": "2026-12-22T03:07:22.672Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7552,
-        "change": 100,
-        "changePct": 1.34,
-        "timestamp": "2026-12-21T21:31:01.511Z",
+        "price": 7537,
+        "change": -6,
+        "changePct": -0.09,
+        "timestamp": "2026-12-22T03:07:22.771Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
