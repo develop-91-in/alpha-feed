@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-24T21:08:12.138Z",
+  "generatedAt": "2026-12-25T02:14:29.320Z",
   "articles": [
+    {
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "desc": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "pubDate": "Fri, 25 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "desc": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "pubDate": "Thu, 24 Dec 2026 23:28:18 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "desc": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 22:55:49 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "desc": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "pubDate": "Thu, 24 Dec 2026 22:08:21 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 20:56:02 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "desc": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 19:53:56 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "Why talk of US military action against Cuba is growing",
       "desc": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
@@ -22,64 +82,74 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-      "desc": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&amp;P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors also monitored AI chip volatility and inflation concerns.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "pubDate": "Thu, 24 Dec 2026 23:40:53 +0530",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "desc": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "pubDate": "Fri, 25 Dec 2026 00:00:00 +0000",
       "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "desc": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "desc": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "pubDate": "Thu, 24 Dec 2026 23:28:18 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "desc": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
       "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 18:08:52 GMT",
+      "pubDate": "Thu, 24 Dec 2026 22:55:49 GMT",
       "image": "",
       "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "desc": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "pubDate": "Thu, 24 Dec 2026 18:01:52 +0000",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "desc": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 22:54:03 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "desc": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "pubDate": "Thu, 24 Dec 2026 22:08:21 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "desc": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "pubDate": "2026-12-24T13:00:00-05:00",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 20:56:02 GMT",
       "image": "",
-      "source": "The Verge",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Yemen’s children take on the burden of feeding families as war rages",
-      "desc": "Yemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-      "pubDate": "Thu, 24 Dec 2026 17:38:04 +0000",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "desc": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 19:53:56 GMT",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Can India challenge China’s manufacturing dominance?",
-      "desc": "India&#039;s trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "pubDate": "Thu, 24 Dec 2026 17:00:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Why talk of US military action against Cuba is growing",
@@ -92,14 +162,14 @@
       "sectionLabel": "Global News"
     },
     {
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "desc": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
@@ -120,16 +190,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "desc": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 18:08:52 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
@@ -192,16 +252,6 @@
       "sectionLabel": "Business"
     },
     {
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "desc": "Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-      "pubDate": "Thu, 24 Dec 2026 16:04:11 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "Council seeks to reassure people over bank details request",
       "desc": "Colchester City Council has been contacting about 15,000 households about banking details.",
       "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&amp;at_campaign=rss",
@@ -217,9 +267,9 @@
       "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 15:28:06 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -242,26 +292,6 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "desc": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-      "pubDate": "Thu, 24 Dec 2026 14:39:19 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "desc": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-      "pubDate": "Thu, 24 Dec 2026 14:36:36 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "US and China agree to extend trade truce by six months",
       "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
@@ -270,16 +300,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster",
-      "desc": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     },
     {
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -370,16 +390,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "desc": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 12:22:55 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
@@ -506,16 +516,6 @@
       "desc": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
       "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 06:25:07 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Record numbers juggling two jobs, university says",
-      "desc": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 06:22:37 GMT",
       "image": "",
       "source": "BBC Business",
       "section": "global-markets",
@@ -680,60 +680,10 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-      "desc": "Oil prices retreated after Trump ruled out action against Iran, easing immediate supply fears: Brent fell 31 cents to $90.34 a barrel and WTI slipped 11 cents to $81.18. Both had shed over 3% Wednesday. However, Houthi-reported attacks in Saudi Arabia and drone strikes on three tankers near Basra kept risks in view; Libya reopened its Al-Hamada-Az Zawiya pipeline, while US crude inventories rose 828,000 barrels against forecasts.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
-      "pubDate": "Thu, 24 Dec 2026 07:41:31 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-      "desc": "Gold edged lower as persistent inflation strengthened expectations that the Federal Reserve may raise interest rates again next year. Spot prices slipped 0.2% to $3,615.88 an ounce, although February US futures gained 0.4% to $3,630.90. November PCE inflation eased to 3.8% from 3.9%, but stayed above the Fed’s 2% goal. Traders lifted January hike odds to 86%, weighing on bullion, while other precious metals were little changed.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
-      "pubDate": "Thu, 24 Dec 2026 07:39:37 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-      "pubDate": "Thu, 24 Dec 2026 06:57:02 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
-      "desc": "Bitcoin traders are bracing for heightened volatility as $9 billion in options contracts expire on Christmas Day. With US stock markets closed but crypto trading uninterrupted, price swings could intensify. Bitcoin’s rebound following Anthropic’s research has faded amid ETF outflows and weak demand. Put options cluster at $40,000 and $35,000, while January investor appetite and post-expiry moves may shape sentiment.",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-      "pubDate": "Thu, 24 Dec 2026 06:49:37 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
-      "desc": "Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and easing inflation supported sentiment, though traders still expected Federal Reserve rate hikes. Chip stocks rebounded, but export curbs and Chinese rare-earth controls unsettled investors. Oil hovered near $81; Nissan rose on renewed Honda merger reports.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
-      "pubDate": "Thu, 24 Dec 2026 06:19:50 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-24T21:08:12.138Z",
+    "generatedAt": "2026-12-25T02:14:29.320Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -742,7 +692,7 @@
         "price": 25280.4,
         "change": -245.6,
         "changePct": -0.96,
-        "timestamp": "2026-12-24T21:08:11.805Z",
+        "timestamp": "2026-12-25T02:14:28.744Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -750,7 +700,7 @@
         "price": 82141.19,
         "change": -824.14,
         "changePct": -0.99,
-        "timestamp": "2026-12-24T21:08:11.870Z",
+        "timestamp": "2026-12-25T02:14:28.869Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -758,15 +708,15 @@
         "price": 62977.1,
         "change": -13.4,
         "changePct": -0.02,
-        "timestamp": "2026-12-24T21:08:11.927Z",
+        "timestamp": "2026-12-25T02:14:28.968Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
         "price": 92.83,
-        "change": -0.01,
-        "changePct": -0.01,
-        "timestamp": "2026-12-24T21:08:12.008Z",
+        "change": 0,
+        "changePct": 0,
+        "timestamp": "2026-12-25T02:14:29.072Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -774,7 +724,7 @@
         "price": 108838,
         "change": 839,
         "changePct": 0.78,
-        "timestamp": "2026-12-24T21:08:12.040Z",
+        "timestamp": "2026-12-25T02:14:29.164Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
@@ -783,7 +733,7 @@
         "price": 127599,
         "change": 2823,
         "changePct": 2.26,
-        "timestamp": "2026-12-24T21:08:12.089Z",
+        "timestamp": "2026-12-25T02:14:29.254Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
@@ -792,7 +742,7 @@
         "price": 7513,
         "change": -33,
         "changePct": -0.44,
-        "timestamp": "2026-12-24T21:08:12.138Z",
+        "timestamp": "2026-12-25T02:14:29.320Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
