@@ -1,85 +1,235 @@
 {
-  "generatedAt": "2026-12-26T09:32:30.569Z",
+  "generatedAt": "2026-12-26T16:04:48.479Z",
   "articles": [
     {
-      "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-      "desc": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-      "pubDate": "Sat, 26 Dec 2026 14:26:56 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
-      "desc": "The rally in defence stocks comes amid a sharp rise in domestic production and exports.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
-      "pubDate": "Sat, 26 Dec 2026 14:13:23 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "desc": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
-      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 07:55:15 +0000",
+      "title": "Ukrainian war widow joins border guards after husband’s death",
+      "desc": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 15:27:40 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-      "desc": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from  December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
-      "pubDate": "Sat, 26 Dec 2026 12:30:41 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "desc": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 06:26:45 +0000",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "desc": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 13:13:59 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "desc": "US Navy warship Hershel &quot;Woody&quot; Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 05:16:38 +0000",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "desc": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 12:17:42 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "India-US trade deal: What India held on to",
-      "desc": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, while tariff concessions could support labour-intensive exports, investment and supply-chain diversification.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
-      "pubDate": "Sat, 26 Dec 2026 10:33:13 +0530",
+      "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
+      "desc": "The India–EU FTA is best known for its tariff cuts. Its quieter provisions on services, digital trade, intellectual property and customs may prove just as valuable.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
+      "pubDate": "Sat, 26 Dec 2026 16:05:15 +0530",
       "image": "",
       "source": "Economic Times Economy",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-      "desc": "Here are the biggest laggards that have dragged the index down this year.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-      "pubDate": "Sat, 26 Dec 2026 10:22:06 +0530",
+      "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
+      "desc": "Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra’s lower-duty MML category pressured mass IMFL brands, it said, adding that Telangana’s payment delays highlighted working capital risks.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+      "pubDate": "Sat, 26 Dec 2026 15:30:42 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:50:53 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "desc": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:48:32 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Ukrainian war widow joins border guards after husband’s death",
+      "desc": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 15:27:40 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "desc": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 13:45:48 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "desc": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 13:13:59 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+      "pubDate": "Sat, 26 Dec 2026 17:56:00 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "desc": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 12:17:42 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "desc": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "pubDate": "2026-12-26T07:00:00-05:00",
+      "image": "",
+      "source": "The Verge",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
+      "desc": "The India–EU FTA is best known for its tariff cuts. Its quieter provisions on services, digital trade, intellectual property and customs may prove just as valuable.",
+      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
+      "pubDate": "Sat, 26 Dec 2026 16:05:15 +0530",
+      "image": "",
+      "source": "Economic Times Economy",
+      "section": "indian-economy",
+      "sectionLabel": "Indian Economy"
+    },
+    {
+      "title": "Buying a laptop above ₹1 lakh? Here’s why Snapdragon deserves your attention",
+      "desc": "Snapdragon X2 Plus and X2 Elite power Lenovo Yoga Slim 7x and ASUS Zenbook A14, respectively. Both platforms provide 80 NPU TOPS, while selected Intel processors in the comparison provide 40 or 47. Yoga Slim 7x serves productivity tasks, while Zenbook A14 serves workloads requiring more computing resources. The article notes battery claims, portability, software compatibility and configurations as factors buyers should assess before choosing a device.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms",
+      "pubDate": "Sat, 26 Dec 2026 15:54:13 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
+      "desc": "Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra’s lower-duty MML category pressured mass IMFL brands, it said, adding that Telangana’s payment delays highlighted working capital risks.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+      "pubDate": "Sat, 26 Dec 2026 15:30:42 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "How to make money from unwanted Christmas presents",
+      "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:50:53 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:50:53 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "desc": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:48:32 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+      "desc": "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness. Analysts identify resistance at 25,750–26,000 and support around 25,000, with a break below that level risking further declines.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+      "pubDate": "Sat, 26 Dec 2026 15:07:44 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "desc": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:35:41 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
@@ -102,8 +252,8 @@
       "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "desc": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+      "desc": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan.",
       "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
       "pubDate": "Sat, 26 Dec 2026 07:55:15 +0000",
       "image": "",
@@ -130,26 +280,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "desc": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 06:26:45 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "desc": "US Navy warship Hershel &quot;Woody&quot; Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 05:16:38 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "India-US trade deal: What India held on to",
@@ -202,16 +332,6 @@
       "sectionLabel": "Business"
     },
     {
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "desc": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 03:26:31 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "EM stocks, currencies gain as US-China trade truce extended",
       "desc": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI’s emerging-market index gained 1%, while Taiwan’s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022. Turkey’s lira slipped amid slow-growth forecasts.",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
@@ -240,50 +360,10 @@
       "source": "BBC Technology",
       "section": "technology",
       "sectionLabel": "Technology"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "desc": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 14:55:53 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 14:01:20 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "desc": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
-      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "pubDate": "2026-12-25T08:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "pubDate": "2026-12-25T07:00:00-05:00",
-      "image": "",
-      "source": "The Verge",
-      "section": "technology",
-      "sectionLabel": "Technology"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-26T09:32:30.569Z",
+    "generatedAt": "2026-12-26T16:04:48.479Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -292,7 +372,7 @@
         "price": 25280.4,
         "change": -245.6,
         "changePct": -0.96,
-        "timestamp": "2026-12-26T09:32:30.219Z",
+        "timestamp": "2026-12-26T16:04:47.641Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -300,7 +380,7 @@
         "price": 82141.19,
         "change": -824.14,
         "changePct": -0.99,
-        "timestamp": "2026-12-26T09:32:30.291Z",
+        "timestamp": "2026-12-26T16:04:47.817Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -308,7 +388,7 @@
         "price": 62977.1,
         "change": -13.4,
         "changePct": -0.02,
-        "timestamp": "2026-12-26T09:32:30.362Z",
+        "timestamp": "2026-12-26T16:04:47.923Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -316,7 +396,7 @@
         "price": 92.93,
         "change": 0.1,
         "changePct": 0.11,
-        "timestamp": "2026-12-26T09:32:30.414Z",
+        "timestamp": "2026-12-26T16:04:48.034Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -324,7 +404,7 @@
         "price": 108955,
         "change": 840,
         "changePct": 0.78,
-        "timestamp": "2026-12-26T09:32:30.494Z",
+        "timestamp": "2026-12-26T16:04:48.143Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
@@ -333,7 +413,7 @@
         "price": 127736,
         "change": 2826,
         "changePct": 2.26,
-        "timestamp": "2026-12-26T09:32:30.543Z",
+        "timestamp": "2026-12-26T16:04:48.341Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
@@ -342,7 +422,7 @@
         "price": 7521,
         "change": -33,
         "changePct": -0.44,
-        "timestamp": "2026-12-26T09:32:30.569Z",
+        "timestamp": "2026-12-26T16:04:48.479Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
