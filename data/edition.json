@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-26T20:40:33.586Z",
+  "generatedAt": "2026-12-27T00:25:54.478Z",
   "articles": [
+    {
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "desc": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "pubDate": "Sun, 27 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 21:38:10 GMT",
+      "image": "",
+      "source": "BBC World",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "desc": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 21:25:48 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
       "desc": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
@@ -32,6 +62,16 @@
       "sectionLabel": "Top Stories"
     },
     {
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "desc": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 16:45:35 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
       "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
       "desc": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
       "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
@@ -42,44 +82,34 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "desc": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 15:27:40 +0000",
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "desc": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "pubDate": "Sun, 27 Dec 2026 00:00:00 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "desc": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 13:13:59 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 21:38:10 GMT",
       "image": "",
       "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "desc": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 12:17:42 +0000",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "desc": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "pubDate": "Sat, 26 Dec 2026 21:25:48 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -127,35 +157,15 @@
       "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 16:45:35 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
       "desc": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
       "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
       "pubDate": "Sat, 26 Dec 2026 16:39:26 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "desc": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 15:27:40 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "desc": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 13:13:59 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
@@ -180,16 +190,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "desc": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "pubDate": "Sat, 26 Dec 2026 12:17:42 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -360,20 +360,10 @@
       "source": "Economic Times Markets",
       "section": "earnings-calls",
       "sectionLabel": "Earnings Calls"
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "desc": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 00:15:05 GMT",
-      "image": "",
-      "source": "BBC Technology",
-      "section": "technology",
-      "sectionLabel": "Technology"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-26T20:40:33.586Z",
+    "generatedAt": "2026-12-27T00:25:54.478Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -382,15 +372,15 @@
         "price": 25280.4,
         "change": -245.6,
         "changePct": -0.96,
-        "timestamp": "2026-12-26T20:40:33.036Z",
+        "timestamp": "2026-12-27T00:25:54.166Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 82141.19,
-        "change": -824.14,
-        "changePct": -0.99,
-        "timestamp": "2026-12-26T20:40:33.151Z",
+        "price": 82179.2,
+        "change": -786.09,
+        "changePct": -0.95,
+        "timestamp": "2026-12-27T00:25:54.219Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -398,7 +388,7 @@
         "price": 62977.1,
         "change": -13.4,
         "changePct": -0.02,
-        "timestamp": "2026-12-26T20:40:33.221Z",
+        "timestamp": "2026-12-27T00:25:54.277Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -406,7 +396,7 @@
         "price": 92.93,
         "change": 0.1,
         "changePct": 0.11,
-        "timestamp": "2026-12-26T20:40:33.294Z",
+        "timestamp": "2026-12-27T00:25:54.322Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -414,7 +404,7 @@
         "price": 108955,
         "change": 840,
         "changePct": 0.78,
-        "timestamp": "2026-12-26T20:40:33.442Z",
+        "timestamp": "2026-12-27T00:25:54.377Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
@@ -423,16 +413,16 @@
         "price": 127736,
         "change": 2826,
         "changePct": 2.26,
-        "timestamp": "2026-12-26T20:40:33.514Z",
+        "timestamp": "2026-12-27T00:25:54.429Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7521,
-        "change": 0,
-        "changePct": 0,
-        "timestamp": "2026-12-26T20:40:33.586Z",
+        "price": 7493,
+        "change": -28,
+        "changePct": -0.37,
+        "timestamp": "2026-12-27T00:25:54.478Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
