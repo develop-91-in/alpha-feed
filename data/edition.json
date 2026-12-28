@@ -1,95 +1,355 @@
 {
-  "generatedAt": "2026-12-27T23:33:54.119Z",
+  "generatedAt": "2026-12-28T05:22:42.109Z",
   "articles": [
     {
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "desc": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 19:20:39 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "desc": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 17:54:48 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "desc": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:40:24 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Gaza’s displaced children share their wishes for 2027",
-      "desc": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:31:03 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "desc": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:17:30 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "desc": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 15:06:02 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
-      "desc": "India's exports are likely to sustain their growth momentum in the remaining months of FY27, supported by expanding market access through trade agreements, rising shipments of value-added products and measures to improve export financing and logistics, according to a PIB press release.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms",
-      "pubDate": "Sun, 27 Dec 2026 16:20:21 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
-      "desc": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex, AI, consumption, commodities and exports, alongside stock picks, market targets and portfolio allocation tips.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
-      "pubDate": "Sun, 27 Dec 2026 14:16:22 +0530",
+      "title": "South Korea shares slip on chip export curbs",
+      "desc": "South Korean shares fell Monday as chip restrictions dampened sentiment during the final trading week. The KOSPI fell 1.02%, while Samsung Electronics and SK Hynix shares declined amid export uncertainty. Trump said he would let legislation limiting China's AI chip access become law without signing. The won strengthened onshore on Monday, while three-year bond yields rose and 10-year benchmark yields declined. Foreigners sold 73.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
+      "pubDate": "Mon, 28 Dec 2026 10:22:44 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
+      "title": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
+      "desc": "On 24 December, the RSI Trending Up scan flagged four Nifty500 stocks that gained over 6%, based on StockEdge data. Jubilant Ingrevia had the highest reading, with RSI at 69.83 against 47.63 earlier, at Rs 662.4.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
+      "pubDate": "Mon, 28 Dec 2026 10:11:45 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+      "desc": "The rupee fell nine paise to 93.10 against the dollar in early Monday trade, pressured by dollar strength, weaker equities, elevated Treasury yields and thin holiday liquidity. The dollar index gained 0.28 per cent, while Brent crude was at USD 90.84 a barrel. Analysts saw USD/INR moving toward 93.50–93.75, with support near 92.40–92.50; foreign exchange reserves rose USD 3.454 billion to USD 702.042 billion after four weeks of declines.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
+      "pubDate": "Mon, 28 Dec 2026 10:10:26 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+      "desc": "Markets traded in a narrow range near year-end as rising crude prices and long-term bond yields fueled inflation and valuation concerns. Analysts nonetheless highlighted four short-term opportunities: HEG Advanced Materials, LIC Housing Finance, Eternal and Cipla. HEG's plan set entry at Rs 323, stop-loss at Rs 304 and target at Rs 360; LIC Housing Finance had levels of Rs 572, Rs 554 and Rs 605, respectively.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
+      "pubDate": "Mon, 28 Dec 2026 09:49:37 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
+      "desc": "Kirloskar Oil Engines showed the widest gap, closing at Rs 1,633.8 against a VWAP of Rs 1,684.3, about 3.0% below.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
+      "pubDate": "Mon, 28 Dec 2026 09:41:06 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "desc": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 03:55:21 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+      "desc": "Six Nifty200 stocks, including Mphasis, United Spirits, Wipro and Godrej Properties, closed below their respective 200-day moving averages (DMA) on December 24, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to assess a stock's long-term trend.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+      "pubDate": "Mon, 28 Dec 2026 08:35:47 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "D-Street's decade-long winning run at risk as AI hedge fades",
+      "desc": "Indian equities fell in December, placing their decade-long winning streak at risk of ending this year. Concerns about software exporters, dollar strength and semiconductor recovery weakened sentiment after November’s market rally. Foreign investors brought seventeen billion dollars into India since October, treating it as a hedge against AI volatility. Nifty must gain more than three percent before year-end, while historical data suggests limited odds of such a rise.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+      "pubDate": "Mon, 28 Dec 2026 08:05:01 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "South Korea shares slip on chip export curbs",
+      "desc": "South Korean shares fell Monday as chip restrictions dampened sentiment during the final trading week. The KOSPI fell 1.02%, while Samsung Electronics and SK Hynix shares declined amid export uncertainty. Trump said he would let legislation limiting China's AI chip access become law without signing. The won strengthened onshore on Monday, while three-year bond yields rose and 10-year benchmark yields declined. Foreigners sold 73.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
+      "pubDate": "Mon, 28 Dec 2026 10:22:44 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "desc": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 22:57:46 GMT",
+      "pubDate": "Mon, 28 Dec 2026 04:52:41 GMT",
       "image": "",
       "source": "BBC News",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
+      "desc": "On 24 December, the RSI Trending Up scan flagged four Nifty500 stocks that gained over 6%, based on StockEdge data. Jubilant Ingrevia had the highest reading, with RSI at 69.83 against 47.63 earlier, at Rs 662.4.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
+      "pubDate": "Mon, 28 Dec 2026 10:11:45 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+      "desc": "The rupee fell nine paise to 93.10 against the dollar in early Monday trade, pressured by dollar strength, weaker equities, elevated Treasury yields and thin holiday liquidity. The dollar index gained 0.28 per cent, while Brent crude was at USD 90.84 a barrel. Analysts saw USD/INR moving toward 93.50–93.75, with support near 92.40–92.50; foreign exchange reserves rose USD 3.454 billion to USD 702.042 billion after four weeks of declines.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
+      "pubDate": "Mon, 28 Dec 2026 10:10:26 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+      "desc": "Markets traded in a narrow range near year-end as rising crude prices and long-term bond yields fueled inflation and valuation concerns. Analysts nonetheless highlighted four short-term opportunities: HEG Advanced Materials, LIC Housing Finance, Eternal and Cipla. HEG's plan set entry at Rs 323, stop-loss at Rs 304 and target at Rs 360; LIC Housing Finance had levels of Rs 572, Rs 554 and Rs 605, respectively.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
+      "pubDate": "Mon, 28 Dec 2026 09:49:37 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
+      "desc": "Kirloskar Oil Engines showed the widest gap, closing at Rs 1,633.8 against a VWAP of Rs 1,684.3, about 3.0% below.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
+      "pubDate": "Mon, 28 Dec 2026 09:41:06 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "desc": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 03:55:21 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+      "desc": "Six Nifty200 stocks, including Mphasis, United Spirits, Wipro and Godrej Properties, closed below their respective 200-day moving averages (DMA) on December 24, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to assess a stock's long-term trend.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+      "pubDate": "Mon, 28 Dec 2026 08:35:47 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "desc": "The next-generation high-bandwidth memory (HBM) chips offer improvements in both performance and power efficiency, enabling AI processors to handle complex workloads faster and more efficiently.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+      "pubDate": "Mon, 28 Dec 2026 08:29:16 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "D-Street's decade-long winning run at risk as AI hedge fades",
+      "desc": "Indian equities fell in December, placing their decade-long winning streak at risk of ending this year. Concerns about software exporters, dollar strength and semiconductor recovery weakened sentiment after November’s market rally. Foreign investors brought seventeen billion dollars into India since October, treating it as a hedge against AI volatility. Nifty must gain more than three percent before year-end, while historical data suggests limited odds of such a rise.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+      "pubDate": "Mon, 28 Dec 2026 08:05:01 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "France's Mistral says security incident hit sandboxes",
+      "desc": "The incident was contained in a few hours and the company took measures to secure and strengthen its platform, Mistral said in a statement. The incident affected a limited number of the so-called sandboxes, controlled environments where researchers stress-test new models, it said",
+      "link": "https://economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:53:34 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Euro set for worst year since 2015; yen on intervention watch",
+      "desc": "The euro edged higher Monday but still headed for its worst annual fall against the dollar since 2015. Traders expected Fed hikes, while ECB officials were seen holding rates steady in February. The dollar index remained at 106.13, and markets assigned an 85% chance to a quarter-point Fed increase in January. The yen stayed near 162 per dollar; sterling, Australian and New Zealand dollars were poised for annual losses.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:46:15 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "desc": "Google DeepMind, an AI lab under Google, also said in a blog post that it will be updating its Generative AI Prohibited Use Policy to make it even more explicit that using their models to reduce the security of widely used encyrption software is prohibited. It did not specify any action against users who violated this policy.",
+      "link": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:44:40 +0530",
+      "image": "",
+      "source": "Economic Times Industry",
+      "section": "business",
+      "sectionLabel": "Business"
+    },
+    {
+      "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
+      "desc": "The rupee could trade between 92 and 93 this week as year-end activity slows. Bank dollar sales may limit losses, but oil prices and a stronger US dollar remain risks. Government bonds are expected to stay range-bound, although rising crude could revive inflation worries. Traders will watch India’s fiscal deficit and US jobless-claims data, both due December 31.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:42:39 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Gold slips as Fed rate-hike bets dampen appeal",
+      "desc": "Gold slid in Asia as inflation fueled Federal Reserve hike expectations. Ahead of Wednesday’s minutes, markets assigned an 85% probability to a January increase. Bullion fell for three weeks and was down over 16% this year, approaching its worst annual loss since 2013. Indian buyers stayed active as prices eased; Chinese trade was subdued, Japan’s inflation exceeded target for a fourth month, and other precious metals were broadly steady.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:41:51 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "desc": "The world&#039;s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 02:04:35 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,250; FMCG, IT stocks support bulls",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:18:19 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Rupee likely to navigate global storms with resilience in 2027",
+      "desc": "After a turbulent October in which the rupee weakened, it recovered in November to rank among Asia’s top performers. Analysts expect further strength in 2027, pointing to supportive domestic conditions, capital flows and trade relations. Yet the outlook is not without risks: changing sentiment toward artificial intelligence investments has shaken markets and affected investor behavior, while crude price swings and equity market moves could still influence the rupee’s trajectory.",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-navigate-global-storms-with-resilience-in-2027/articleshow/137094292.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:09:02 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Bullion braces for choppy holiday trade; focus on Fed rate outlook",
+      "desc": "Gold and silver could stay volatile this week as holiday-thinned trading leaves prices more sensitive to incoming news. Investors will track developments in West Asia, crude oil, US economic data, Chinese PMIs and Federal Reserve minutes due Thursday for clues on interest rates. Both metals fell in domestic futures during last week’s shortened schedule, as they did internationally. MCX opens January 1 morning trading but closes its evening session.",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/bullion-braces-for-choppy-holiday-trade-focus-on-fed-rate-outlook/articleshow/137094234.cms",
+      "pubDate": "Mon, 28 Dec 2026 07:01:49 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "China market players seek coordinated support: Report",
+      "desc": "China’s securities group has outlined a framework for coordinating state-backed stabilisation funds with central bank facilities during turbulent markets. It recommends reserving intervention for disorderly conditions or systemic threats, not routine price movements, and setting clearer rules on collateral, loan maturities and disclosure. As conditions improve, emergency support should be withdrawn in sequence: halt central bank operations first, then end stabilisation-fund purchases.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-market-players-seek-coordinated-support-report/articleshow/137094137.cms",
+      "pubDate": "Mon, 28 Dec 2026 06:54:28 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Four blind spots for investors in Indian stocks in 2027",
+      "desc": "India’s equity market has lagged peers despite growth, as currency weakness has reduced relative returns. AI could disrupt India’s software exports and outsourcing services, which depend on routine, hourly work. Job losses may curb consumer demand and weaken borrowers’ repayment capacity, creating risks for banks and businesses. Carbon rules, weak monsoon rains and mineral supply disruptions may constrain manufacturers, rural spending and clean-energy expansion.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
+      "pubDate": "Mon, 28 Dec 2026 06:50:48 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
+      "desc": "Stocks stumble at the start of final week of 2026 on chip worries. No respite for AI trade as US bill raises prospect of retaliation from China * Dollar steady ahead of Fed minutes, on pace for 8%",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+      "pubDate": "Mon, 28 Dec 2026 06:43:04 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "desc": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 00:45:30 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "desc": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT",
+      "image": "",
+      "source": "BBC Technology",
+      "section": "technology",
+      "sectionLabel": "Technology"
+    },
+    {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "desc": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 00:17:14 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "desc": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
@@ -112,42 +372,12 @@
       "sectionLabel": "Global Markets"
     },
     {
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "desc": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 17:54:48 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
       "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
       "desc": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
       "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sun, 27 Dec 2026 16:40:24 GMT",
       "image": "",
       "source": "BBC World",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Gaza’s displaced children share their wishes for 2027",
-      "desc": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:31:03 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "desc": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:17:30 +0000",
-      "image": "",
-      "source": "Al Jazeera",
       "section": "global-news",
       "sectionLabel": "Global News"
     },
@@ -160,16 +390,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "desc": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "pubDate": "Sun, 27 Dec 2026 15:06:02 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
@@ -230,99 +450,69 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-      "desc": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-      "pubDate": "Sun, 27 Dec 2026 10:00:00 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-      "desc": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks with market capitalisation below Rs 1,000 crore.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
-      "pubDate": "Sun, 27 Dec 2026 09:50:35 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-      "desc": "Sensex and Nifty remain down over 3% in 2026, but seven large-cap stocks with market capitalisations above Rs 50,000 crore have delivered multibagger returns. Laurus Labs, Ather Energy, Welspun Corp, Sona BLW, Cupid, Aegis Logistics and Aditya Infotech have more than doubled investor wealth this year.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-      "pubDate": "Sun, 27 Dec 2026 09:42:20 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-27T23:33:54.119Z",
+    "generatedAt": "2026-12-28T05:22:42.109Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
       {
         "symbol": "NIFTY 50",
-        "price": 25280.4,
-        "change": -245.6,
-        "changePct": -0.96,
-        "timestamp": "2026-12-27T23:33:53.900Z",
+        "price": 25357.55,
+        "change": 77.15,
+        "changePct": 0.3,
+        "timestamp": "2026-12-28T05:22:41.472Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "SENSEX",
-        "price": 82179.2,
-        "change": -786.09,
-        "changePct": -0.95,
-        "timestamp": "2026-12-27T23:33:53.967Z",
+        "price": 82380.83,
+        "change": 201.63,
+        "changePct": 0.24,
+        "timestamp": "2026-12-28T05:22:41.637Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "NIFTY BANK",
-        "price": 62977.1,
-        "change": -13.4,
-        "changePct": -0.02,
-        "timestamp": "2026-12-27T23:33:54.004Z",
+        "price": 63154.95,
+        "change": 177.85,
+        "changePct": 0.28,
+        "timestamp": "2026-12-28T05:22:41.712Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 92.93,
-        "change": 0.1,
-        "changePct": 0.11,
-        "timestamp": "2026-12-27T23:33:54.037Z",
+        "price": 93.2,
+        "change": 0.27,
+        "changePct": 0.29,
+        "timestamp": "2026-12-28T05:22:41.807Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 108934,
-        "change": -21,
-        "changePct": -0.02,
-        "timestamp": "2026-12-27T23:33:54.074Z",
+        "price": 108651,
+        "change": -620,
+        "changePct": -0.57,
+        "timestamp": "2026-12-28T05:22:41.912Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 127981,
-        "change": 245,
-        "changePct": 0.19,
-        "timestamp": "2026-12-27T23:33:54.109Z",
+        "price": 126810,
+        "change": -1297,
+        "changePct": -1.01,
+        "timestamp": "2026-12-28T05:22:42.006Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7475,
-        "change": -46,
-        "changePct": -0.6,
-        "timestamp": "2026-12-27T23:33:54.119Z",
+        "price": 7555,
+        "change": 12,
+        "changePct": 0.16,
+        "timestamp": "2026-12-28T05:22:42.109Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
