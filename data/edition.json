@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-30T23:08:09.558Z",
+  "generatedAt": "2026-12-31T00:55:18.774Z",
   "articles": [
+    {
+      "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+      "desc": "Asian equities edged lower in quiet year-end trading after Federal Reserve minutes indicated officials remained open to more rate hikes. The dollar retained its gains as regional markets moved unevenly, with several exchanges closed for holidays. Higher borrowing costs could weigh on technology companies expanding data-centre capacity and pressure global shares in 2027. US stocks fell for a third day amid concerns over AI chip curbs and Chinese retaliation.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
+      "pubDate": "Thu, 31 Dec 2026 06:10:09 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "desc": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:06:23 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "desc": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
     {
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -52,34 +82,34 @@
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-      "desc": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-      "pubDate": "Wed, 30 Dec 2026 17:00:00 +0000",
+      "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+      "desc": "Asian equities edged lower in quiet year-end trading after Federal Reserve minutes indicated officials remained open to more rate hikes. The dollar retained its gains as regional markets moved unevenly, with several exchanges closed for holidays. Higher borrowing costs could weigh on technology companies expanding data-centre capacity and pressure global shares in 2027. US stocks fell for a third day amid concerns over AI chip curbs and Chinese retaliation.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
+      "pubDate": "Thu, 31 Dec 2026 06:10:09 +0530",
       "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "desc": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:31:35 +0000",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "desc": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:06:23 +0000",
       "image": "",
       "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "desc": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
@@ -180,16 +210,6 @@
       "source": "BBC Business",
       "section": "global-markets",
       "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "desc": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:31:35 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
@@ -673,7 +693,7 @@
     }
   ],
   "market": {
-    "generatedAt": "2026-12-30T23:08:09.558Z",
+    "generatedAt": "2026-12-31T00:55:18.774Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -682,7 +702,7 @@
         "price": 25078.65,
         "change": -196.2,
         "changePct": -0.78,
-        "timestamp": "2026-12-30T23:08:08.780Z",
+        "timestamp": "2026-12-31T00:55:18.411Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -690,7 +710,7 @@
         "price": 81642.69,
         "change": -539.29,
         "changePct": -0.66,
-        "timestamp": "2026-12-30T23:08:08.936Z",
+        "timestamp": "2026-12-31T00:55:18.465Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -698,41 +718,41 @@
         "price": 62653.45,
         "change": -196.3,
         "changePct": -0.31,
-        "timestamp": "2026-12-30T23:08:09.041Z",
+        "timestamp": "2026-12-31T00:55:18.520Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
         "price": 93.67,
-        "change": 0.11,
-        "changePct": 0.12,
-        "timestamp": "2026-12-30T23:08:09.236Z",
+        "change": 0,
+        "changePct": 0,
+        "timestamp": "2026-12-31T00:55:18.580Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 106519,
+        "price": 106311,
         "change": 0,
         "changePct": 0,
-        "timestamp": "2026-12-30T23:08:09.351Z",
+        "timestamp": "2026-12-31T00:55:18.639Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 122420,
+        "price": 122164,
         "change": 0,
         "changePct": 0,
-        "timestamp": "2026-12-30T23:08:09.455Z",
+        "timestamp": "2026-12-31T00:55:18.698Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7253,
+        "price": 7235,
         "change": 0,
         "changePct": 0,
-        "timestamp": "2026-12-30T23:08:09.558Z",
+        "timestamp": "2026-12-31T00:55:18.774Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
