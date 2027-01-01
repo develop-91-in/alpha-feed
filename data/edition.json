@@ -1,85 +1,235 @@
 {
-  "generatedAt": "2026-12-31T22:30:27.931Z",
+  "generatedAt": "2027-01-01T03:36:12.063Z",
   "articles": [
     {
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "desc": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 20:46:16 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "desc": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 20:15:31 GMT",
-      "image": "",
-      "source": "BBC World",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "desc": "Tensions between Khartoum and Addis Ababa are surging.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Cuba deploys military vehicle in Havana after US strike",
-      "desc": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 18:16:35 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "desc": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 17:06:28 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "What’s next for the global economy in 2027?",
-      "desc": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
-    },
-    {
-      "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
-      "pubDate": "Thu, 31 Dec 2026 22:13:31 +0530",
+      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+      "desc": "Four Nifty500 stocks gained over 3% and closed above their respective 200-day moving averages on December 31, signalling a potential positive trend, according to StockEdge's technical scan data.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137214576.cms",
+      "pubDate": "Fri, 01 Jan 2027 08:23:35 +0530",
       "image": "",
       "source": "Economic Times Markets",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
     },
     {
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "desc": "Ukraine&#039;s military says three people killed while Russia reports a reduction in fighting along the front line.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 16:05:31 +0000",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "desc": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 02:18:25 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "top-stories",
       "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Dalal Street likely to open lower as GIFT Nifty signals weak start",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+      "pubDate": "Fri, 01 Jan 2027 07:27:46 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "SpiceJet delays overdue June-quarter results amid funding crisis",
+      "desc": "SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31. Kalyaniwalla &amp; Mistry LLP resigned on December 5, citing missing evidence and doubts about the airline’s future. SpiceJet seeks 55 billion rupees from investors, amid 55.46 billion rupees in June dues, suspended flights, unpaid salaries, lessor claims and mounting losses.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms",
+      "pubDate": "Fri, 01 Jan 2027 07:22:32 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "desc": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:41:26 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "desc": "Here is what you need to know about the payment that millions will receive from January.",
+      "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:36:19 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Four things to consider as energy prices soar",
+      "desc": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:34:37 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "desc": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:05:39 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+      "desc": "Four Nifty500 stocks gained over 3% and closed above their respective 200-day moving averages on December 31, signalling a potential positive trend, according to StockEdge's technical scan data.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137214576.cms",
+      "pubDate": "Fri, 01 Jan 2027 08:23:35 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "desc": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 02:18:25 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Dalal Street likely to open lower as GIFT Nifty signals weak start",
+      "desc": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+      "pubDate": "Fri, 01 Jan 2027 07:27:46 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "indian-markets",
+      "sectionLabel": "Indian Markets"
+    },
+    {
+      "title": "SpiceJet delays overdue June-quarter results amid funding crisis",
+      "desc": "SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31. Kalyaniwalla &amp; Mistry LLP resigned on December 5, citing missing evidence and doubts about the airline’s future. SpiceJet seeks 55 billion rupees from investors, amid 55.46 billion rupees in June dues, suspended flights, unpaid salaries, lessor claims and mounting losses.",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms",
+      "pubDate": "Fri, 01 Jan 2027 07:22:32 +0530",
+      "image": "",
+      "source": "Economic Times Markets",
+      "section": "earnings-calls",
+      "sectionLabel": "Earnings Calls"
+    },
+    {
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "desc": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:41:26 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "desc": "Here is what you need to know about the payment that millions will receive from January.",
+      "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:36:19 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Four things to consider as energy prices soar",
+      "desc": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:34:37 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "desc": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 01:05:39 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "desc": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:17:15 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+      "desc": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:16:17 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "desc": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:15:13 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "ipo-centre",
+      "sectionLabel": "IPO Centre"
+    },
+    {
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "desc": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:03:35 GMT",
+      "image": "",
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
+    },
+    {
+      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+      "desc": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
+      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:00:00 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 23:49:15 GMT",
+      "image": "",
+      "source": "BBC News",
+      "section": "top-stories",
+      "sectionLabel": "Top Stories"
+    },
+    {
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "desc": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "pubDate": "Thu, 31 Dec 2026 22:27:48 +0000",
+      "image": "",
+      "source": "Al Jazeera",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
@@ -106,36 +256,6 @@
       "desc": "Tensions between Khartoum and Addis Ababa are surging.",
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
       "pubDate": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "Cuba deploys military vehicle in Havana after US strike",
-      "desc": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 18:16:35 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "desc": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 17:06:28 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "What’s next for the global economy in 2027?",
-      "desc": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
       "image": "",
       "source": "Al Jazeera",
       "section": "global-news",
@@ -150,26 +270,6 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "desc": "Ukraine&#039;s military says three people killed while Russia reports a reduction in fighting along the front line.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 16:05:31 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
-    },
-    {
-      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "desc": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-      "pubDate": "Thu, 31 Dec 2026 16:03:24 +0000",
-      "image": "",
-      "source": "Al Jazeera",
-      "section": "global-news",
-      "sectionLabel": "Global News"
     },
     {
       "title": "Why has the US banned Chinese cars?",
@@ -257,9 +357,9 @@
       "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC World",
+      "section": "global-news",
+      "sectionLabel": "Global News"
     },
     {
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
@@ -320,16 +420,6 @@
       "source": "Economic Times Markets",
       "section": "ipo-centre",
       "sectionLabel": "IPO Centre"
-    },
-    {
-      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "desc": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:04:17 GMT",
-      "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
     },
     {
       "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
@@ -397,9 +487,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT",
       "image": "",
-      "source": "BBC News",
-      "section": "top-stories",
-      "sectionLabel": "Top Stories"
+      "source": "BBC Business",
+      "section": "global-markets",
+      "sectionLabel": "Global Markets"
     },
     {
       "title": "Meta stock outlook: What should investors watch next?",
@@ -520,120 +610,10 @@
       "source": "Economic Times Markets",
       "section": "indian-markets",
       "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Negative Breakout: These 4 stocks closed below their 200-DMAs",
-      "desc": "Four Nifty200 stocks closed below their 200-day moving averages (DMA) on December 30, according to StockEdge technical scan data. Trading below the 200 DMA is generally considered a negative signal, indicating weakness in a stock's long-term trend.",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/137186909.cms",
-      "pubDate": "Thu, 31 Dec 2026 08:41:45 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-      "desc": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this year, the currency has rebounded from record lows. Dealers expect RBI support below 94 per dollar, while higher Brent and year-end balance-sheet limits shape market activity.",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
-      "pubDate": "Thu, 31 Dec 2026 08:40:08 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
-      "desc": "US President Donald Trump has imposed a 15% tariff on refined copper imports from January 1, 2027, which will rise to 30% a year later. The move aims to boost domestic copper production and address national security concerns over import dependence.",
-      "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
-      "pubDate": "Thu, 31 Dec 2026 08:27:52 +0530",
-      "image": "",
-      "source": "Economic Times Economy",
-      "section": "indian-economy",
-      "sectionLabel": "Indian Economy"
-    },
-    {
-      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "desc": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Experts said this was the first disclosed theft of AI technology from a major Silicon Valley firm.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
-      "pubDate": "Thu, 31 Dec 2026 07:39:00 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "desc": "Oil prices rebounded after Houthi attacks triggered an alert in Riyadh, which ended minutes later. Brent and US futures climbed 2.4%, recovering after both benchmarks dropped 3% on Wednesday. The attacks come amid the US-Israeli war on Iran, which has disrupted shipping routes. Houthis claimed strikes on energy sites in Najran and Jazan, an Aramco pumping station, and Riyadh buildings; a tanker was reportedly hit near a refinery.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
-      "pubDate": "Thu, 31 Dec 2026 07:31:25 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-      "desc": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platinum fell, while palladium traded at $897.50.",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
-      "pubDate": "Thu, 31 Dec 2026 07:29:43 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-      "desc": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X, referring to a unit of measuring data in AI.",
-      "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
-      "pubDate": "Thu, 31 Dec 2026 07:23:22 +0530",
-      "image": "",
-      "source": "Economic Times Industry",
-      "section": "business",
-      "sectionLabel": "Business"
-    },
-    {
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex ends 703 points higher post CAS on final trading day of 2026; Nifty above 25,250",
-      "desc": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
-      "pubDate": "Thu, 31 Dec 2026 07:05:27 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
-      "desc": "Asian equities edged lower in quiet year-end trading after Federal Reserve minutes indicated officials remained open to more rate hikes. The dollar retained its gains as regional markets moved unevenly, with several exchanges closed for holidays. Higher borrowing costs could weigh on technology companies expanding data-centre capacity and pressure global shares in 2027. US stocks fell for a third day amid concerns over AI chip curbs and Chinese retaliation.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
-      "pubDate": "Thu, 31 Dec 2026 06:10:09 +0530",
-      "image": "",
-      "source": "Economic Times Markets",
-      "section": "indian-markets",
-      "sectionLabel": "Indian Markets"
-    },
-    {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "desc": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 00:07:05 GMT",
-      "image": "",
-      "source": "BBC Business",
-      "section": "global-markets",
-      "sectionLabel": "Global Markets"
     }
   ],
   "market": {
-    "generatedAt": "2026-12-31T22:30:27.931Z",
+    "generatedAt": "2027-01-01T03:36:12.063Z",
     "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
     "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
     "items": [
@@ -642,7 +622,7 @@
         "price": 25309.9,
         "change": 231.25,
         "changePct": 0.92,
-        "timestamp": "2026-12-31T22:30:27.402Z",
+        "timestamp": "2027-01-01T03:36:11.769Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -650,7 +630,7 @@
         "price": 82115.24,
         "change": 568.82,
         "changePct": 0.7,
-        "timestamp": "2026-12-31T22:30:27.545Z",
+        "timestamp": "2027-01-01T03:36:11.838Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
@@ -658,41 +638,41 @@
         "price": 62959.55,
         "change": 306.1,
         "changePct": 0.49,
-        "timestamp": "2026-12-31T22:30:27.636Z",
+        "timestamp": "2027-01-01T03:36:11.885Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "USD/INR",
-        "price": 93.58,
-        "change": -0.1,
-        "changePct": -0.1,
-        "timestamp": "2026-12-31T22:30:27.725Z",
+        "price": 93.69,
+        "change": 0.11,
+        "changePct": 0.12,
+        "timestamp": "2027-01-01T03:36:11.928Z",
         "source": "Yahoo Finance (unofficial, delayed)"
       },
       {
         "symbol": "MCX GOLD",
-        "price": 107978,
+        "price": 108105,
         "change": 0,
         "changePct": 0,
-        "timestamp": "2026-12-31T22:30:27.814Z",
+        "timestamp": "2027-01-01T03:36:11.974Z",
         "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/10g"
       },
       {
         "symbol": "MCX SILVER",
-        "price": 127989,
+        "price": 128139,
         "change": 0,
         "changePct": 0,
-        "timestamp": "2026-12-31T22:30:27.905Z",
+        "timestamp": "2027-01-01T03:36:12.017Z",
         "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/kg"
       },
       {
         "symbol": "MCX CRUDE",
-        "price": 7546,
+        "price": 7555,
         "change": 0,
         "changePct": 0,
-        "timestamp": "2026-12-31T22:30:27.931Z",
+        "timestamp": "2027-01-01T03:36:12.063Z",
         "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
         "unit": "₹/bbl"
       }
