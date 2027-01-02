@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:50:58.081Z",
+  "generatedAt": "2027-01-02T08:52:51.893Z",
   "source": "Yahoo Finance unofficial endpoint — no SLA, delayed, may change",
   "note": "NIFTY/SENSEX/BANK/USDINR: direct Yahoo. MCX Gold/Silver/Crude: derived from COMEX futures × USD/INR, approx — not official MCX feed. For official MCX, add a licensed feed.",
   "items": [
@@ -8,7 +8,7 @@
       "price": 25275.5,
       "change": -34.4,
       "changePct": -0.14,
-      "timestamp": "2027-01-02T01:50:57.727Z",
+      "timestamp": "2027-01-02T08:52:51.210Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
@@ -16,7 +16,7 @@
       "price": 82228.83,
       "change": -20.36,
       "changePct": -0.03,
-      "timestamp": "2027-01-02T01:50:57.794Z",
+      "timestamp": "2027-01-02T08:52:51.374Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
@@ -24,41 +24,41 @@
       "price": 62838,
       "change": -121.55,
       "changePct": -0.19,
-      "timestamp": "2027-01-02T01:50:57.847Z",
+      "timestamp": "2027-01-02T08:52:51.526Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
       "symbol": "USD/INR",
-      "price": 93.56,
+      "price": 93.55,
       "change": -0.03,
       "changePct": -0.03,
-      "timestamp": "2027-01-02T01:50:57.899Z",
+      "timestamp": "2027-01-02T08:52:51.620Z",
       "source": "Yahoo Finance (unofficial, delayed)"
     },
     {
       "symbol": "MCX GOLD",
-      "price": 107955,
+      "price": 107943,
       "change": 0,
       "changePct": 0,
-      "timestamp": "2027-01-02T01:50:57.958Z",
+      "timestamp": "2027-01-02T08:52:51.709Z",
       "source": "Derived from COMEX GC=F × USD/INR — approx, not official MCX feed",
       "unit": "₹/10g"
     },
     {
       "symbol": "MCX SILVER",
-      "price": 127961,
+      "price": 127948,
       "change": 0,
       "changePct": 0,
-      "timestamp": "2027-01-02T01:50:58.010Z",
+      "timestamp": "2027-01-02T08:52:51.802Z",
       "source": "Derived from COMEX SI=F × USD/INR — approx, not official MCX feed",
       "unit": "₹/kg"
     },
     {
       "symbol": "MCX CRUDE",
-      "price": 7545,
+      "price": 7544,
       "change": 0,
       "changePct": 0,
-      "timestamp": "2027-01-02T01:50:58.081Z",
+      "timestamp": "2027-01-02T08:52:51.893Z",
       "source": "Derived from WTI CL=F × USD/INR — approx, not official MCX feed",
       "unit": "₹/bbl"
     }
